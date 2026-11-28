@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "27.11.2026 18:50 UTC",
-      "source": "ACARS",
-      "flight": "N70416",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -17.3,
-      "label": "SA",
-      "msgno": "S37A",
-      "text": "0EV185050V"
-    },
-    {
-      "time": "27.11.2026 18:51 UTC",
-      "source": "ACARS",
-      "flight": "N70416",
-      "tail": "OH-ATH",
-      "freq": 131.725,
-      "level": -36.1,
-      "label": "B9",
-      "msgno": "L06A",
-      "text": "/EFHK.TI2/024EFHKAFE13"
-    },
-    {
       "time": "27.11.2026 18:51 UTC",
       "source": "ACARS",
       "flight": "N70416",
@@ -329,6 +307,28 @@
       "label": "H1",
       "msgno": "C29A",
       "text": ".1/FLR/FR2611281816  34361606MMR2   1,IR2,MMR1,IR1,IR3,AFS,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
+    },
+    {
+      "time": "28.11.2026 18:20 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5943",
+      "freq": 131.725,
+      "level": -34.5,
+      "label": "SA",
+      "msgno": "S26A",
+      "text": "0LS182014V"
+    },
+    {
+      "time": "28.11.2026 18:22 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5943",
+      "freq": 131.725,
+      "level": -33.4,
+      "label": "11",
+      "msgno": "M79A",
+      "text": "POS\r\nCAS 268,LAT N 61.770,LON E 27.514,ALT 35000,FOB 122800,UTC 182210,PD ----.--,WD 324,WS   38,TAT - 38"
     }
   ]
 }
