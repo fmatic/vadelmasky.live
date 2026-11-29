@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">29.11.2026 08:34 UTC</div>
+        <div class="value">29.11.2026 08:39 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,30 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN482</div>
+                    <div class="meta">ICAO 4601F7 · REG OH-ATJ · TYPE AT75</div>
+                </div>
+                <div class="alt-badge mid">22000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>263.4 kt</b></div>
+                    <div><span>Track</span><b>197.68°</b></div>
+                    <div><span>Position</span><b>62.1246, 26.0392</b></div>
+                    <div><span>Last seen</span><b>29.11.2026 08:39 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATJ" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -286,7 +310,7 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>29.11.2026 08:34 UTC</b></div>
+                    <div><span>Last seen</span><b>29.11.2026 08:38 UTC</b></div>
                 </div>
             </div>
 
@@ -363,30 +387,6 @@ footer {
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATL" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">FIN481</div>
-                    <div class="meta">ICAO 4601F7 · REG OH-ATJ · TYPE AT75</div>
-                </div>
-                <div class="alt-badge mid">24000 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>253.9 kt</b></div>
-                    <div><span>Track</span><b>19.08°</b></div>
-                    <div><span>Position</span><b>62.5488, 26.3523</b></div>
-                    <div><span>Last seen</span><b>29.11.2026 05:57 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATJ" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -943,7 +943,7 @@ DB </div>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "782377", "flight": "CKK215", "lat": 61.821667, "lon": 3.061667, "alt": 34000, "speed": 470.0, "last_seen": "29.11.2026 07:37 UTC"}, {"hex": "4601F9", "flight": "FIN5ET", "lat": 61.993652, "lon": 26.575928, "alt": 22000, "speed": 270.0, "last_seen": "29.11.2026 07:15 UTC"}, {"hex": "4601F7", "flight": "FIN481", "lat": 62.548797, "lon": 26.352293, "alt": 24000, "speed": 253.9, "last_seen": "29.11.2026 05:57 UTC"}];
+const aircraft = [{"hex": "4601F7", "flight": "FIN482", "lat": 62.124619, "lon": 26.039167, "alt": 22000, "speed": 263.4, "last_seen": "29.11.2026 08:39 UTC"}, {"hex": "782377", "flight": "CKK215", "lat": 61.821667, "lon": 3.061667, "alt": 34000, "speed": 470.0, "last_seen": "29.11.2026 07:37 UTC"}, {"hex": "4601F9", "flight": "FIN5ET", "lat": 61.993652, "lon": 26.575928, "alt": 22000, "speed": 270.0, "last_seen": "29.11.2026 07:15 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
