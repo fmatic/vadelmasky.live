@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">0</div>
+        <div class="value">1</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">29.11.2026 17:49 UTC</div>
+        <div class="value">29.11.2026 17:54 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,54 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">RU7B02</div>
+                    <div class="meta">ICAO 4677E7 · REG TWR · TYPE TWR</div>
+                </div>
+                <div class="alt-badge unknown">-</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>- kt</b></div>
+                    <div><span>Track</span><b>-°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>29.11.2026 17:54 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/TWR" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN9XG</div>
+                    <div class="meta">ICAO 461F9A · REG OH-LZE · TYPE A321</div>
+                </div>
+                <div class="alt-badge mid">24125 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>452.0 kt</b></div>
+                    <div><span>Track</span><b>188.09°</b></div>
+                    <div><span>Position</span><b>61.1247, 25.3785</b></div>
+                    <div><span>Last seen</span><b>29.11.2026 17:52 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZE" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -315,30 +363,6 @@ footer {
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LXK" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">RU7B02</div>
-                    <div class="meta">ICAO 4677E7 · REG TWR · TYPE TWR</div>
-                </div>
-                <div class="alt-badge unknown">-</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>- kt</b></div>
-                    <div><span>Track</span><b>-°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>29.11.2026 17:27 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/TWR" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -1114,30 +1138,6 @@ footer {
         <article class="aircraft-card">
             <div class="aircraft-top">
                 <div>
-                    <div class="flight">FIN7DX</div>
-                    <div class="meta">ICAO 461F9A · REG OH-LZE · TYPE A321</div>
-                </div>
-                <div class="alt-badge mid">14725 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>416.0 kt</b></div>
-                    <div><span>Track</span><b>185.1°</b></div>
-                    <div><span>Position</span><b>61.1247, 25.3785</b></div>
-                    <div><span>Last seen</span><b>29.11.2026 12:42 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZE" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
                     <div class="flight">FIN7WD</div>
                     <div class="meta">ICAO 4601F9 · REG OH-ATL · TYPE AT75</div>
                 </div>
@@ -1722,7 +1722,7 @@ N2,1.480,1.479,079.32,086.9,</div>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "780450", "flight": "CAO1159", "lat": 61.415, "lon": 26.03, "alt": 38000, "speed": "-", "last_seen": "29.11.2026 17:15 UTC"}, {"hex": "4601F5", "flight": "FIN8PK", "lat": 62.388797, "lon": 25.947383, "alt": 18000, "speed": 269.2, "last_seen": "29.11.2026 17:12 UTC"}, {"hex": "4601FB", "flight": "FIN6YP", "lat": 62.067352, "lon": 26.61487, "alt": 18025, "speed": 249.4, "last_seen": "29.11.2026 16:28 UTC"}, {"hex": "4601F7", "flight": "FIN7047", "lat": 62.46492, "lon": 26.176758, "alt": 18000, "speed": 269.9, "last_seen": "29.11.2026 16:00 UTC"}, {"hex": "461FA9", "flight": "FIN5YR", "lat": 61.21312, "lon": 25.10376, "alt": 27225, "speed": 411.5, "last_seen": "29.11.2026 15:56 UTC"}, {"hex": "78026E", "flight": "CAO3036", "lat": 61.962, "lon": 26.47, "alt": 37000, "speed": 476.0, "last_seen": "29.11.2026 15:23 UTC"}, {"hex": "461F69", "flight": "FIN7SM", "lat": 61.761932, "lon": 25.330059, "alt": 18850, "speed": 438.0, "last_seen": "29.11.2026 15:03 UTC"}, {"hex": "461F36", "flight": "FIN2PD", "lat": 61.150647, "lon": 25.285441, "alt": 17650, "speed": 423.0, "last_seen": "29.11.2026 15:02 UTC"}, {"hex": "781FF6", "flight": "CES257", "lat": 61.155814, "lon": 25.317485, "alt": 40000, "speed": 462.3, "last_seen": "29.11.2026 13:48 UTC"}, {"hex": "460561", "flight": "OHCAZ", "lat": 62.312731, "lon": 25.786602, "alt": 1325, "speed": 90.2, "last_seen": "29.11.2026 13:22 UTC"}, {"hex": "781DE5", "flight": "CES710", "lat": 61.091107, "lon": 26.060893, "alt": 37000, "speed": 491.8, "last_seen": "29.11.2026 13:18 UTC"}, {"hex": "461F6A", "flight": "FIN8JW", "lat": 60.9798, "lon": 25.788051, "alt": 19000, "speed": 404.1, "last_seen": "29.11.2026 13:18 UTC"}, {"hex": "78037B", "flight": "CAO3155", "lat": 61.243053, "lon": 25.335693, "alt": 38000, "speed": 428.0, "last_seen": "29.11.2026 13:18 UTC"}, {"hex": "78165E", "flight": "DKH1660", "lat": 61.875698, "lon": 27.099508, "alt": 35000, "speed": 494.0, "last_seen": "29.11.2026 12:57 UTC"}, {"hex": "781858", "flight": "CES250", "lat": 61.547039, "lon": 26.422221, "alt": 37000, "speed": 457.5, "last_seen": "29.11.2026 12:55 UTC"}, {"hex": "780005", "flight": "CAO3160", "lat": 61.878212, "lon": 27.148336, "alt": 35000, "speed": 473.6, "last_seen": "29.11.2026 12:53 UTC"}, {"hex": "7822F4", "flight": "CES202", "lat": 61.988308, "lon": 27.19106, "alt": 35000, "speed": 502.0, "last_seen": "29.11.2026 12:52 UTC"}, {"hex": "4601FA", "flight": "FIN3KC", "lat": 61.37596, "lon": 26.286214, "alt": 18000, "speed": 268.8, "last_seen": "29.11.2026 12:48 UTC"}, {"hex": "461F9A", "flight": "FIN7DX", "lat": 61.124718, "lon": 25.37852, "alt": 14725, "speed": 416.0, "last_seen": "29.11.2026 12:42 UTC"}, {"hex": "4601F9", "flight": "FIN7WD", "lat": 62.518753, "lon": 26.188049, "alt": 19975, "speed": 270.8, "last_seen": "29.11.2026 12:17 UTC"}, {"hex": "4601F8", "flight": "FIN286", "lat": 61.444159, "lon": 25.428975, "alt": 18000, "speed": 284.5, "last_seen": "29.11.2026 11:30 UTC"}, {"hex": "782377", "flight": "CKK215", "lat": 61.821667, "lon": 3.061667, "alt": 34000, "speed": 470.0, "last_seen": "29.11.2026 07:37 UTC"}];
+const aircraft = [{"hex": "461F9A", "flight": "FIN9XG", "lat": 61.124718, "lon": 25.37852, "alt": 24125, "speed": 452.0, "last_seen": "29.11.2026 17:52 UTC"}, {"hex": "780450", "flight": "CAO1159", "lat": 61.415, "lon": 26.03, "alt": 38000, "speed": "-", "last_seen": "29.11.2026 17:15 UTC"}, {"hex": "4601F5", "flight": "FIN8PK", "lat": 62.388797, "lon": 25.947383, "alt": 18000, "speed": 269.2, "last_seen": "29.11.2026 17:12 UTC"}, {"hex": "4601FB", "flight": "FIN6YP", "lat": 62.067352, "lon": 26.61487, "alt": 18025, "speed": 249.4, "last_seen": "29.11.2026 16:28 UTC"}, {"hex": "4601F7", "flight": "FIN7047", "lat": 62.46492, "lon": 26.176758, "alt": 18000, "speed": 269.9, "last_seen": "29.11.2026 16:00 UTC"}, {"hex": "461FA9", "flight": "FIN5YR", "lat": 61.21312, "lon": 25.10376, "alt": 27225, "speed": 411.5, "last_seen": "29.11.2026 15:56 UTC"}, {"hex": "78026E", "flight": "CAO3036", "lat": 61.962, "lon": 26.47, "alt": 37000, "speed": 476.0, "last_seen": "29.11.2026 15:23 UTC"}, {"hex": "461F69", "flight": "FIN7SM", "lat": 61.761932, "lon": 25.330059, "alt": 18850, "speed": 438.0, "last_seen": "29.11.2026 15:03 UTC"}, {"hex": "461F36", "flight": "FIN2PD", "lat": 61.150647, "lon": 25.285441, "alt": 17650, "speed": 423.0, "last_seen": "29.11.2026 15:02 UTC"}, {"hex": "781FF6", "flight": "CES257", "lat": 61.155814, "lon": 25.317485, "alt": 40000, "speed": 462.3, "last_seen": "29.11.2026 13:48 UTC"}, {"hex": "460561", "flight": "OHCAZ", "lat": 62.312731, "lon": 25.786602, "alt": 1325, "speed": 90.2, "last_seen": "29.11.2026 13:22 UTC"}, {"hex": "781DE5", "flight": "CES710", "lat": 61.091107, "lon": 26.060893, "alt": 37000, "speed": 491.8, "last_seen": "29.11.2026 13:18 UTC"}, {"hex": "461F6A", "flight": "FIN8JW", "lat": 60.9798, "lon": 25.788051, "alt": 19000, "speed": 404.1, "last_seen": "29.11.2026 13:18 UTC"}, {"hex": "78037B", "flight": "CAO3155", "lat": 61.243053, "lon": 25.335693, "alt": 38000, "speed": 428.0, "last_seen": "29.11.2026 13:18 UTC"}, {"hex": "78165E", "flight": "DKH1660", "lat": 61.875698, "lon": 27.099508, "alt": 35000, "speed": 494.0, "last_seen": "29.11.2026 12:57 UTC"}, {"hex": "781858", "flight": "CES250", "lat": 61.547039, "lon": 26.422221, "alt": 37000, "speed": 457.5, "last_seen": "29.11.2026 12:55 UTC"}, {"hex": "780005", "flight": "CAO3160", "lat": 61.878212, "lon": 27.148336, "alt": 35000, "speed": 473.6, "last_seen": "29.11.2026 12:53 UTC"}, {"hex": "7822F4", "flight": "CES202", "lat": 61.988308, "lon": 27.19106, "alt": 35000, "speed": 502.0, "last_seen": "29.11.2026 12:52 UTC"}, {"hex": "4601FA", "flight": "FIN3KC", "lat": 61.37596, "lon": 26.286214, "alt": 18000, "speed": 268.8, "last_seen": "29.11.2026 12:48 UTC"}, {"hex": "4601F9", "flight": "FIN7WD", "lat": 62.518753, "lon": 26.188049, "alt": 19975, "speed": 270.8, "last_seen": "29.11.2026 12:17 UTC"}, {"hex": "4601F8", "flight": "FIN286", "lat": 61.444159, "lon": 25.428975, "alt": 18000, "speed": 284.5, "last_seen": "29.11.2026 11:30 UTC"}, {"hex": "782377", "flight": "CKK215", "lat": 61.821667, "lon": 3.061667, "alt": 34000, "speed": 470.0, "last_seen": "29.11.2026 07:37 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
