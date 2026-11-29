@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">2</div>
+        <div class="value">1</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">29.11.2026 10:29 UTC</div>
+        <div class="value">29.11.2026 10:34 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -286,7 +286,7 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>29.11.2026 10:29 UTC</b></div>
+                    <div><span>Last seen</span><b>29.11.2026 10:34 UTC</b></div>
                 </div>
             </div>
 
@@ -301,16 +301,16 @@ footer {
                     <div class="flight">FIN6LE</div>
                     <div class="meta">ICAO 4601F8 · REG OH-ATK · TYPE AT75</div>
                 </div>
-                <div class="alt-badge low">2475 ft</div>
+                <div class="alt-badge low">2125 ft</div>
             </div>
 
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>153.0 kt</b></div>
-                    <div><span>Track</span><b>311.82°</b></div>
-                    <div><span>Position</span><b>62.3106, 25.8789</b></div>
-                    <div><span>Last seen</span><b>29.11.2026 10:29 UTC</b></div>
+                    <div><span>Speed</span><b>131.6 kt</b></div>
+                    <div><span>Track</span><b>316.23°</b></div>
+                    <div><span>Position</span><b>62.3248, 25.8474</b></div>
+                    <div><span>Last seen</span><b>29.11.2026 10:31 UTC</b></div>
                 </div>
             </div>
 
@@ -833,6 +833,42 @@ footer {
         <article class="acars-card">
             <div class="acars-head">
                 <div>
+                    <div class="acars-flight">N70285</div>
+                    <div class="acars-meta">
+                        ACARS · Tail OH-ATK · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">29.11.2026 10:31 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label Q0 · Msg S68A · Level -38.0 dB
+            </div>
+
+            <div class="acars-text">No text</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">N70285</div>
+                    <div class="acars-meta">
+                        ACARS · Tail OH-ATK · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">29.11.2026 10:31 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label Q0 · Msg S68A · Level -35.3 dB
+            </div>
+
+            <div class="acars-text">No text</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
                     <div class="acars-flight">CK0215</div>
                     <div class="acars-meta">
                         ACARS · Tail B-228C · 131.825 MHz
@@ -1013,57 +1049,12 @@ CAS 268,LAT N 61.770,LON E 27.514,ALT 35000,FOB 122800,UTC 182210,PD ----.--,WD 
             <div class="acars-text">.1/FLR/FR2611281816  34361606MMR2   1,IR2,MMR1,IR1,IR3,AFS,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD</div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">CA1153</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-6090 · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">28.11.2026 18:08 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label 10 · Msg M14A · Level -37.3 dB
-            </div>
-
-            <div class="acars-text">POS251808,N 61.743,E 27.530,1333,453500,,,35996,29280</div>
-        </article>
-        
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">CA1008</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-2091 · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">28.11.2026 17:06 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label H1 · Msg C89A · Level -37.3 dB
-            </div>
-
-            <div class="acars-text">EF 1 28NOV26 1706 CAB-2091 CAO1008 EGPK/ZSPD 311B-BCG-00W-19 L
-ATA 232701
-MSG 2371713 A
-DB DCMF IN LEFT AIMS
-MSG 2371712 A
-DB DCMF IN RIGHT AIMS
-MSG 2371711 A
-DB DCMF IN LEFT AIMS
-MSG 2371710 A
-DB </div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F8", "flight": "FIN6LE", "lat": 62.310636, "lon": 25.87893, "alt": 2475, "speed": 153.0, "last_seen": "29.11.2026 10:29 UTC"}, {"hex": "4601F9", "flight": "FIN7DP", "lat": 62.518753, "lon": 26.188049, "alt": 20000, "speed": 270.8, "last_seen": "29.11.2026 09:27 UTC"}, {"hex": "4601F7", "flight": "FIN482", "lat": 61.945862, "lon": 25.915865, "alt": 20775, "speed": 264.1, "last_seen": "29.11.2026 08:56 UTC"}, {"hex": "782377", "flight": "CKK215", "lat": 61.821667, "lon": 3.061667, "alt": 34000, "speed": 470.0, "last_seen": "29.11.2026 07:37 UTC"}];
+const aircraft = [{"hex": "4601F8", "flight": "FIN6LE", "lat": 62.324753, "lon": 25.847371, "alt": 2125, "speed": 131.6, "last_seen": "29.11.2026 10:31 UTC"}, {"hex": "4601F9", "flight": "FIN7DP", "lat": 62.518753, "lon": 26.188049, "alt": 20000, "speed": 270.8, "last_seen": "29.11.2026 09:27 UTC"}, {"hex": "4601F7", "flight": "FIN482", "lat": 61.945862, "lon": 25.915865, "alt": 20775, "speed": 264.1, "last_seen": "29.11.2026 08:56 UTC"}, {"hex": "782377", "flight": "CKK215", "lat": 61.821667, "lon": 3.061667, "alt": 34000, "speed": 470.0, "last_seen": "29.11.2026 07:37 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
