@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "28.11.2026 20:32 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5941",
-      "freq": 131.725,
-      "level": -35.6,
-      "label": "SA",
-      "msgno": "S39A",
-      "text": "0LS203242V"
-    },
-    {
-      "time": "28.11.2026 20:33 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5941",
-      "freq": 131.725,
-      "level": -40.5,
-      "label": "H1",
-      "msgno": "C14A",
-      "text": ".1/WRN/WN2611282033  345801006NAV GPS 2 FAULT"
-    },
-    {
-      "time": "28.11.2026 20:34 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5941",
-      "freq": 131.725,
-      "level": -33.7,
-      "label": "H1",
-      "msgno": "C16A",
-      "text": ".1/FLR/FR2611282033  34361606MMR2   1,IR3,IR2,IR1,AFS,MMR1,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
-    },
-    {
       "time": "29.11.2026 07:00 UTC",
       "source": "ACARS",
       "flight": "CK0215",
@@ -329,6 +296,39 @@
       "label": "11",
       "msgno": "M69A",
       "text": "POS\r\nCAS 271,LAT N 61.917,LON E 28.181,ALT 35000,FOB 119080,UTC 182051,PD ----.--,WD 315,WS   56,TAT - 39"
+    },
+    {
+      "time": "29.11.2026 21:53 UTC",
+      "source": "ACARS",
+      "flight": "CZ2518",
+      "tail": "B-226C",
+      "freq": 131.825,
+      "level": -39.5,
+      "label": "Q0",
+      "msgno": "S86A",
+      "text": "No text"
+    },
+    {
+      "time": "29.11.2026 21:54 UTC",
+      "source": "ACARS",
+      "flight": "CZ2518",
+      "tail": "B-226C",
+      "freq": 131.825,
+      "level": -41.9,
+      "label": "H1",
+      "msgno": "O79A",
+      "text": "SS0340C_311\r\nB-226C  CGS251EGPKZGGG291126215450ER\r\n27437004839-3713153873107BCG00A31A\r\n776610245 280291126 215448\r\n62)6))29) 2))\r\n62)6))30) 2))\r\n10000000000001111\r\n  37003\r\n      ) 0 02N    )16.)\r\n      ) 0"
+    },
+    {
+      "time": "29.11.2026 21:54 UTC",
+      "source": "ACARS",
+      "flight": "CZ2518",
+      "tail": "B-226C",
+      "freq": 131.825,
+      "level": -42.8,
+      "label": "H1",
+      "msgno": "O79B",
+      "text": "SS0340C_311\r\nB-226C  CGS251EGPKZGGG291126215450ER\r\n27437004839-3713153873107BCG00A31A\r\n776610245 280291126 215448\r\n62)6))29) 2))\r\n62)6))30) 2))\r\n10000000000001111\r\n  37003\r\n      ) 0 02N    )16.)\r\n      ) 0 02N    )16.)\r\n291126215450\r\n111111111111\r\n111111111111"
     }
   ]
 }
