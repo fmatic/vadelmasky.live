@@ -247,7 +247,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">1</div>
+        <div class="value">3</div>
         <div class="label">With position</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">29.11.2026 06:59 UTC</div>
+        <div class="value">29.11.2026 07:04 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -286,7 +286,7 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>29.11.2026 06:59 UTC</b></div>
+                    <div><span>Last seen</span><b>29.11.2026 07:04 UTC</b></div>
                 </div>
             </div>
 
@@ -307,10 +307,10 @@ footer {
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>262.7 kt</b></div>
-                    <div><span>Track</span><b>208.91°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>29.11.2026 06:59 UTC</b></div>
+                    <div><span>Speed</span><b>270.0 kt</b></div>
+                    <div><span>Track</span><b>209.51°</b></div>
+                    <div><span>Position</span><b>61.9937, 26.5759</b></div>
+                    <div><span>Last seen</span><b>29.11.2026 07:04 UTC</b></div>
                 </div>
             </div>
 
@@ -332,9 +332,9 @@ footer {
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
                     <div><span>Speed</span><b>470.0 kt</b></div>
-                    <div><span>Track</span><b>232.21°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>29.11.2026 06:59 UTC</b></div>
+                    <div><span>Track</span><b>231.86°</b></div>
+                    <div><span>Position</span><b>61.8217, 3.0617</b></div>
+                    <div><span>Last seen</span><b>29.11.2026 07:04 UTC</b></div>
                 </div>
             </div>
 
@@ -689,6 +689,43 @@ footer {
         <article class="acars-card">
             <div class="acars-head">
                 <div>
+                    <div class="acars-flight">CK0215</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-228C · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">29.11.2026 07:02 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label H1 · Msg O08A · Level -41.0 dB
+            </div>
+
+            <div class="acars-text">SB0122BA_B-228C  ZSPDEDDF714
+ 61388 0260240702 33996-620327060010IH-009011</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">CK0215</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-228C · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">29.11.2026 07:00 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label 16 · Msg M59A · Level -40.5 dB
+            </div>
+
+            <div class="acars-text">POSA1N61493E 26370,AGAMO  ,063831,340,SALLO  ,081323,-62, 64, 252,834</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
                     <div class="acars-flight">MU0708</div>
                     <div class="acars-meta">
                         ACARS · Tail B-5941 · 131.725 MHz
@@ -877,49 +914,12 @@ MSG 2371710 A
 DB </div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">N70482</div>
-                    <div class="acars-meta">
-                        ACARS · Tail OH-ATR · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">28.11.2026 08:39 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label 5V · Msg S83A · Level -33.1 dB
-            </div>
-
-            <div class="acars-text">No text</div>
-        </article>
-        
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">N70482</div>
-                    <div class="acars-meta">
-                        ACARS · Tail OH-ATR · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">28.11.2026 08:35 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label 80 · Msg M18A · Level -25.2 dB
-            </div>
-
-            <div class="acars-text">3701 INRANG 0482/28 EFKS/EFHK .OH-ATR
-/ETA 0900/ERT     </div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F7", "flight": "FIN481", "lat": 62.548797, "lon": 26.352293, "alt": 24000, "speed": 253.9, "last_seen": "29.11.2026 05:57 UTC"}];
+const aircraft = [{"hex": "4601F9", "flight": "FIN5ET", "lat": 61.993652, "lon": 26.575928, "alt": 22000, "speed": 270.0, "last_seen": "29.11.2026 07:04 UTC"}, {"hex": "782377", "flight": "CKK215", "lat": 61.821667, "lon": 3.061667, "alt": 34000, "speed": 470.0, "last_seen": "29.11.2026 07:04 UTC"}, {"hex": "4601F7", "flight": "FIN481", "lat": 62.548797, "lon": 26.352293, "alt": 24000, "speed": 253.9, "last_seen": "29.11.2026 05:57 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
