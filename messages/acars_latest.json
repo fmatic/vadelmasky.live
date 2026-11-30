@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "29.11.2026 13:15 UTC",
-      "source": "ACARS",
-      "flight": "CA3155",
-      "tail": "B-6093",
-      "freq": 131.825,
-      "level": -35.0,
-      "label": "Q0",
-      "msgno": "S13A",
-      "text": "No text"
-    },
-    {
-      "time": "29.11.2026 13:23 UTC",
-      "source": "ACARS",
-      "flight": "CA3157",
-      "tail": "B-6117",
-      "freq": 131.825,
-      "level": -40.4,
-      "label": "Q0",
-      "msgno": "S46A",
-      "text": "No text"
-    },
-    {
       "time": "29.11.2026 14:41 UTC",
       "source": "ACARS",
       "flight": "CZ2517",
@@ -329,6 +307,28 @@
       "label": "80",
       "msgno": "M06A",
       "text": "3A01 OPSCTL 0376/30 EFKU/EFHK .OH-ATH\r\nKIITOS. EI KAI SE TATA H\r\nUONOMPI VOI OLLA"
+    },
+    {
+      "time": "30.11.2026 04:02 UTC",
+      "source": "ACARS",
+      "flight": "N70376",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -42.8,
+      "label": "_d",
+      "msgno": "S26A",
+      "text": "No text"
+    },
+    {
+      "time": "30.11.2026 04:04 UTC",
+      "source": "ACARS",
+      "flight": "N70376",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -44.2,
+      "label": "80",
+      "msgno": "M08A",
+      "text": "3701 INRANG 0376/30 EFKU/EFHK .OH-ATH\r\n/ETA 0429/ERT     "
     }
   ]
 }
