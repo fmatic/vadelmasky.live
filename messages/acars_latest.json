@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "30.11.2026 12:34 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATI",
-      "freq": 131.725,
-      "level": -40.5,
-      "label": "5V",
-      "msgno": "S75A",
-      "text": "No text"
-    },
-    {
-      "time": "30.11.2026 12:34 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATI",
-      "freq": 131.825,
-      "level": -22.9,
-      "label": "5V",
-      "msgno": "S75A",
-      "text": "No text"
-    },
-    {
-      "time": "30.11.2026 18:02 UTC",
-      "source": "ACARS",
-      "flight": "N70488",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -42.4,
-      "label": "Q0",
-      "msgno": "M07A",
-      "text": "No text"
-    },
-    {
       "time": "30.11.2026 18:02 UTC",
       "source": "ACARS",
       "flight": "N70488",
@@ -329,6 +296,39 @@
       "label": "10",
       "msgno": "M87A",
       "text": "POS291405,N 61.824,E 27.920,1635,446875,,,40000,45080"
+    },
+    {
+      "time": "01.12.2026 14:12 UTC",
+      "source": "ACARS",
+      "flight": "CA3039",
+      "tail": "B-6092",
+      "freq": 131.825,
+      "level": -34.9,
+      "label": "SA",
+      "msgno": "S62A",
+      "text": "0LH141226VS"
+    },
+    {
+      "time": "01.12.2026 14:12 UTC",
+      "source": "ACARS",
+      "flight": "CA3039",
+      "tail": "B-6092",
+      "freq": 131.825,
+      "level": -34.9,
+      "label": "H1",
+      "msgno": "C34A",
+      "text": ".1/WRN/WN2612011412  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "01.12.2026 14:13 UTC",
+      "source": "ACARS",
+      "flight": "CA3039",
+      "tail": "B-6092",
+      "freq": 131.825,
+      "level": -33.7,
+      "label": "H1",
+      "msgno": "C35A",
+      "text": ".1/FLR/FR2612011412  34361606MMR1   1,,,,,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
     }
   ]
 }
