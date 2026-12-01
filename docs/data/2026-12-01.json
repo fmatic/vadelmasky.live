@@ -132,16 +132,16 @@
     },
     "461f64": {
       "hex": "461f64",
-      "flight": "FIN4MP",
+      "flight": "FIN2PD",
       "reg": "OH-LXC",
       "type": "A320",
-      "lat": null,
-      "lon": null,
-      "alt": 24450,
-      "speed": 428.0,
-      "track": 182.46,
+      "lat": 62.064972,
+      "lon": 25.646994,
+      "alt": 35000,
+      "speed": 473.1,
+      "track": 178.91,
       "seen_first": "2026-12-01T04:21:01.927378",
-      "last_seen": "2026-12-01T04:27:01.301005"
+      "last_seen": "2026-12-01T13:09:01.468629"
     },
     "78044f": {
       "hex": "78044f",
@@ -408,18 +408,31 @@
       "flight": "FIN5KR",
       "reg": "OH-LZF",
       "type": "A321",
+      "lat": 61.691165,
+      "lon": 25.631917,
+      "alt": 29750,
+      "speed": 442.0,
+      "track": 177.89,
+      "seen_first": "2026-12-01T13:04:01.397496",
+      "last_seen": "2026-12-01T13:09:01.468629"
+    },
+    "4632b2": {
+      "hex": "4632b2",
+      "flight": "OHTFE",
+      "reg": "OH-TFE",
+      "type": "E55P",
       "lat": null,
       "lon": null,
-      "alt": 34975,
-      "speed": 464.0,
-      "track": 177.71,
-      "seen_first": "2026-12-01T13:04:01.397496",
-      "last_seen": "2026-12-01T13:04:01.397496"
+      "alt": 43000,
+      "speed": null,
+      "track": null,
+      "seen_first": "2026-12-01T13:08:01.219390",
+      "last_seen": "2026-12-01T13:09:01.468629"
     }
   },
   "summary": {
-    "total_unique_aircraft": 32,
-    "last_seen_live": 1,
-    "updated": "2026-12-01T13:04:01.397496"
+    "total_unique_aircraft": 33,
+    "last_seen_live": 3,
+    "updated": "2026-12-01T13:09:01.468629"
   }
 }
