@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "02.12.2026 11:35 UTC",
-      "source": "ACARS",
-      "flight": "CK0215",
-      "tail": "B-228C",
-      "freq": 131.825,
-      "level": -46.1,
-      "label": "H1",
-      "msgno": "D37A",
-      "text": "ACM01ACM230FSB-228C  CKK215  ZSPDEDDF021226 146ER09434437489310ACKKSGY17\r\n5539018210A02\r\n9018230A02\r\n31998-29230383150306 5103\r\nB00167153  96501 116 795\r\nA00167144  96501  16 795\r\n 809 809 809 989 6262 8380"
-    },
-    {
-      "time": "02.12.2026 11:35 UTC",
-      "source": "ACARS",
-      "flight": "CK0215",
-      "tail": "B-228C",
-      "freq": 131.825,
-      "level": -44.0,
-      "label": "H1",
-      "msgno": "O16A",
-      "text": "SB0122BA_B-228C  ZSPDEDDF893\r\n 60829 0271071135 33999-550314041010IH-009011"
-    },
-    {
-      "time": "02.12.2026 11:58 UTC",
-      "source": "ACARS",
-      "flight": "N70285",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -42.5,
-      "label": "Q0",
-      "msgno": "S48A",
-      "text": "No text"
-    },
-    {
       "time": "02.12.2026 12:29 UTC",
       "source": "ACARS",
       "flight": "N70286",
@@ -328,6 +295,39 @@
       "level": -32.4,
       "label": "_d",
       "msgno": "S61A",
+      "text": "No text"
+    },
+    {
+      "time": "02.12.2026 12:40 UTC",
+      "source": "ACARS",
+      "flight": "N70286",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -36.4,
+      "label": "80",
+      "msgno": "M27A",
+      "text": "3701 INRANG 0286/02 EFJY/EFHK .OH-ATH\r\n/ETA 1308/ERT     "
+    },
+    {
+      "time": "02.12.2026 12:40 UTC",
+      "source": "ACARS",
+      "flight": "N70286",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -39.4,
+      "label": "_d",
+      "msgno": "S62A",
+      "text": "No text"
+    },
+    {
+      "time": "02.12.2026 12:40 UTC",
+      "source": "ACARS",
+      "flight": "N70286",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -41.4,
+      "label": "5V",
+      "msgno": "S63A",
       "text": "No text"
     }
   ]
