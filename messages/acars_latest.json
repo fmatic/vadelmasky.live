@@ -1,105 +1,6 @@
 {
   "messages": [
     {
-      "time": "01.12.2026 14:12 UTC",
-      "source": "ACARS",
-      "flight": "CA3039",
-      "tail": "B-6092",
-      "freq": 131.825,
-      "level": -34.9,
-      "label": "SA",
-      "msgno": "S62A",
-      "text": "0LH141226VS"
-    },
-    {
-      "time": "01.12.2026 14:12 UTC",
-      "source": "ACARS",
-      "flight": "CA3039",
-      "tail": "B-6092",
-      "freq": 131.825,
-      "level": -34.9,
-      "label": "H1",
-      "msgno": "C34A",
-      "text": ".1/WRN/WN2612011412  345800506NAV GPS 1 FAULT"
-    },
-    {
-      "time": "01.12.2026 14:13 UTC",
-      "source": "ACARS",
-      "flight": "CA3039",
-      "tail": "B-6092",
-      "freq": 131.825,
-      "level": -33.7,
-      "label": "H1",
-      "msgno": "C35A",
-      "text": ".1/FLR/FR2612011412  34361606MMR1   1,,,,,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
-    },
-    {
-      "time": "01.12.2026 14:34 UTC",
-      "source": "ACARS",
-      "flight": "CA1153",
-      "tail": "B-6090",
-      "freq": 131.825,
-      "level": -40.6,
-      "label": "B9",
-      "msgno": "M81A",
-      "text": "/ESSA.TI2/040ESSAAA22C"
-    },
-    {
-      "time": "01.12.2026 14:35 UTC",
-      "source": "ACARS",
-      "flight": "CA1153",
-      "tail": "B-6090",
-      "freq": 131.825,
-      "level": -43.4,
-      "label": "_d",
-      "msgno": "S19A",
-      "text": "No text"
-    },
-    {
-      "time": "01.12.2026 14:36 UTC",
-      "source": "ACARS",
-      "flight": "CA1153",
-      "tail": "B-6090",
-      "freq": 131.825,
-      "level": -35.8,
-      "label": "10",
-      "msgno": "M82A",
-      "text": "POS291436,N 61.734,E 27.489,1532,440250,,,35999,30800"
-    },
-    {
-      "time": "01.12.2026 14:46 UTC",
-      "source": "ACARS",
-      "flight": "CA1153",
-      "tail": "B-6090",
-      "freq": 131.825,
-      "level": -45.4,
-      "label": "Q0",
-      "msgno": "S20A",
-      "text": "No text"
-    },
-    {
-      "time": "01.12.2026 22:44 UTC",
-      "source": "ACARS",
-      "flight": "N70289",
-      "tail": "OH-ATN",
-      "freq": 131.825,
-      "level": -43.0,
-      "label": "Q0",
-      "msgno": "S97A",
-      "text": "No text"
-    },
-    {
-      "time": "02.12.2026 06:15 UTC",
-      "source": "ACARS",
-      "flight": "CA3159",
-      "tail": "B-6070",
-      "freq": 131.825,
-      "level": -38.9,
-      "label": "H1",
-      "msgno": "F06A",
-      "text": "REQPWI/TS061542,120226/WQ400.380.360.341:RUNGA.BABAP.TRS.EVBAS.AMRAK.WANZA/DQ380/WREHAM.EDDL3CB9"
-    },
-    {
       "time": "02.12.2026 06:16 UTC",
       "source": "ACARS",
       "flight": "CA3159",
@@ -329,6 +230,105 @@
       "label": "SA",
       "msgno": "S49A",
       "text": "0EV122958V"
+    },
+    {
+      "time": "02.12.2026 12:30 UTC",
+      "source": "ACARS",
+      "flight": "N70286",
+      "tail": "OH-ATH",
+      "freq": 131.725,
+      "level": -33.9,
+      "label": "80",
+      "msgno": "M21A",
+      "text": "3501 SUMMRY 0285/02 EFHK/EFJY .OH-ATH\r\n/OUT 1117/FOB 0020\r\n/OFF 1124/FOB 0019\r\n/ON  1158/FOB 0014\r\n/IN  1200/FOB 0016\r\n/TKO CAPT /CRW          \r\n/LND CAPT /CRW          \r\n/APP N  /RWY    /RVR     /ALT    \r\n/ERR"
+    },
+    {
+      "time": "02.12.2026 12:30 UTC",
+      "source": "ACARS",
+      "flight": "N70286",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -15.9,
+      "label": "80",
+      "msgno": "M21A",
+      "text": "3501 SUMMRY 0285/02 EFHK/EFJY .OH-ATH\r\n/OUT 1117/FOB 0020\r\n/OFF 1124/FOB 0019\r\n/ON  1158/FOB 0014\r\n/IN  1200/FOB 0016\r\n/TKO CAPT /CRW          \r\n/LND CAPT /CRW          \r\n/APP N  /RWY    /RVR     /ALT    \r\n/ERR"
+    },
+    {
+      "time": "02.12.2026 12:30 UTC",
+      "source": "ACARS",
+      "flight": "N70286",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -37.3,
+      "label": "80",
+      "msgno": "M21B",
+      "text": "3501 SUMMRY 0285/02 EFHK/EFJY .OH-ATH\r\n/OUT 1117/FOB 0020\r\n/OFF 1124/FOB 0019\r\n/ON  1158/FOB 0014\r\n/IN  1200/FOB 0016\r\n/TKO CAPT /CRW          \r\n/LND CAPT /CRW          \r\n/APP N  /RWY    /RVR     /ALT    \r\n/ERR    /ERR    /ERR    \r\n/CPT          /FO           \r\n/SO1          /SO2          \r\n/CHK          "
+    },
+    {
+      "time": "02.12.2026 12:30 UTC",
+      "source": "ACARS",
+      "flight": "N70286",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -37.1,
+      "label": "80",
+      "msgno": "M22A",
+      "text": "1201 ONRP   0285/02 EFHK/EFJY .OH-ATH\r\n/ON  1158/FOB 0014"
+    },
+    {
+      "time": "02.12.2026 12:30 UTC",
+      "source": "ACARS",
+      "flight": "N70286",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -25.3,
+      "label": "80",
+      "msgno": "M23A",
+      "text": "1301 INRP   0285/02 EFHK/EFJY .OH-ATH\r\n/ON  1158/IN  1200/FOB 0016"
+    },
+    {
+      "time": "02.12.2026 12:30 UTC",
+      "source": "ACARS",
+      "flight": "N70286",
+      "tail": "OH-ATH",
+      "freq": 131.725,
+      "level": -43.5,
+      "label": "80",
+      "msgno": "M23A",
+      "text": "1301 INRP   0285/02 EFHK/EFJY .OH-ATH\r\n/ON  1158/IN  1200/FOB 0016"
+    },
+    {
+      "time": "02.12.2026 12:30 UTC",
+      "source": "ACARS",
+      "flight": "N70286",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -32.6,
+      "label": "80",
+      "msgno": "M24A",
+      "text": "1001 OUTRP  0286/02 EFJY/EFHK .OH-ATH\r\n/OUT 1223/FOB 0015/BRD       /UNT LITERS  /TYP A "
+    },
+    {
+      "time": "02.12.2026 12:30 UTC",
+      "source": "ACARS",
+      "flight": "N70286",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -29.4,
+      "label": "80",
+      "msgno": "M25A",
+      "text": "1101 OFFRP  0286/02 EFJY/EFHK .OH-ATH\r\n/OUT 1223/OFF 1226/FOB 0015/ETA 1306"
+    },
+    {
+      "time": "02.12.2026 12:30 UTC",
+      "source": "ACARS",
+      "flight": "N70286",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -24.5,
+      "label": "H1",
+      "msgno": "D11A",
+      "text": "A15/ATR7250015,1,1/A1G-METER,REPORT/B1DATE,GMT,FLT/B2DEC02,1159,0285/C1GMT,ACC/C21124,.0.79,FLT/C31153,.1.38,FLT/C41157,.1.24,GND/D1VERT,ACC,.,VALID/E1LONG,ACC,.,VALID/F1LAT,ACC,.,VALID/"
     }
   ]
 }
