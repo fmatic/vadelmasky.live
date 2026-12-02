@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "02.12.2026 12:36 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATH",
-      "freq": 131.725,
-      "level": -44.8,
-      "label": "_d",
-      "msgno": "S56A",
-      "text": "No text"
-    },
-    {
-      "time": "02.12.2026 12:36 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -26.9,
-      "label": "_d",
-      "msgno": "S57A",
-      "text": "No text"
-    },
-    {
       "time": "02.12.2026 12:37 UTC",
       "source": "ACARS",
       "flight": "N70286",
@@ -329,6 +307,28 @@
       "label": "16",
       "msgno": "M54A",
       "text": "POSA1N61447E 27046,ALAMI  ,182524,290,KOKAT  ,191903,-42, 30, 771,820"
+    },
+    {
+      "time": "02.12.2026 19:06 UTC",
+      "source": "ACARS",
+      "flight": "CK0206",
+      "tail": "B-221S",
+      "freq": 131.825,
+      "level": -40.9,
+      "label": "H1",
+      "msgno": "O58A",
+      "text": "SS0340F_832\r\nB-221S  CKK206EHAMZSPD021226190631ER\r\n32228998828-1013160883168BSM79967A21\r\n7616101119 2801021226 190628\r\n  0 000  0  000)\r\n  0 000  0  000)\r\n10110111111111111\r\n  28998\r\n      ) 0 02N    )16.)\r"
+    },
+    {
+      "time": "02.12.2026 19:06 UTC",
+      "source": "ACARS",
+      "flight": "CK0206",
+      "tail": "B-221S",
+      "freq": 131.825,
+      "level": -40.1,
+      "label": "H1",
+      "msgno": "O58B",
+      "text": "SS0340F_832\r\nB-221S  CKK206EHAMZSPD021226190631ER\r\n32228998828-1013160883168BSM79967A21\r\n7616101119 2801021226 190628\r\n  0 000  0  000)\r\n  0 000  0  000)\r\n10110111111111111\r\n  28998\r\n      ) 0 02N    )16.)\r\n      ) 0 02N    )16.)\r\n021226190631\r\n111111111111\r\n111111111111"
     }
   ]
 }
