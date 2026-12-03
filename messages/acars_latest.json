@@ -6,17 +6,6 @@
       "flight": "MU0707",
       "tail": "B-5952",
       "freq": 131.825,
-      "level": -26.5,
-      "label": "B9",
-      "msgno": "J33A",
-      "text": "/EKCH.TI2/000EKCHA0475"
-    },
-    {
-      "time": "03.12.2026 15:08 UTC",
-      "source": "ACARS",
-      "flight": "MU0707",
-      "tail": "B-5952",
-      "freq": 131.825,
       "level": -28.1,
       "label": "_d",
       "msgno": "S78A",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "C09A",
       "text": ".1/FLR/FR2612032003  34123406AFS    1,,,,,,,ADIRU1(1FP1),HARD"
+    },
+    {
+      "time": "03.12.2026 20:16 UTC",
+      "source": "ACARS",
+      "flight": "CA1154",
+      "tail": "B-6070",
+      "freq": 131.825,
+      "level": -41.5,
+      "label": "H1",
+      "msgno": "C55A",
+      "text": ".1/WRN/WN2612032016  345204506NAV ADS-B RPTG 2 FAULT"
     }
   ]
 }
