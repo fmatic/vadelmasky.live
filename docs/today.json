@@ -202,11 +202,11 @@
       "type": "A321",
       "lat": null,
       "lon": null,
-      "alt": 17425,
+      "alt": 31975,
       "speed": 326.0,
       "track": 180.88,
       "seen_first": "2026-12-03T07:32:01.861619",
-      "last_seen": "2026-12-03T09:22:01.568034"
+      "last_seen": "2026-12-03T12:24:01.912855"
     },
     "461f67": {
       "hex": "461f67",
@@ -226,13 +226,13 @@
       "flight": "SVF680",
       "reg": "102003",
       "type": "GLF4",
-      "lat": null,
-      "lon": null,
-      "alt": 24200,
-      "speed": 382.0,
-      "track": 119.18,
+      "lat": 62.016379,
+      "lon": 27.403666,
+      "alt": 43000,
+      "speed": 452.8,
+      "track": 189.15,
       "seen_first": "2026-12-03T07:49:01.953579",
-      "last_seen": "2026-12-03T07:51:02.108365"
+      "last_seen": "2026-12-03T12:23:01.670793"
     },
     "461fa8": {
       "hex": "461fa8",
@@ -353,21 +353,47 @@
     },
     "461e16": {
       "hex": "461e16",
-      "flight": "",
+      "flight": "FIN6C",
       "reg": "OH-LKG",
       "type": "E190",
       "lat": null,
       "lon": null,
+      "alt": 26050,
+      "speed": 414.0,
+      "track": 181.05,
+      "seen_first": "2026-12-03T12:18:01.981106",
+      "last_seen": "2026-12-03T12:24:01.912855"
+    },
+    "48d852": {
+      "hex": "48d852",
+      "flight": "ZD0001",
+      "reg": "023",
+      "type": "C295",
+      "lat": 61.75,
+      "lon": 27.325,
       "alt": null,
       "speed": null,
       "track": null,
-      "seen_first": "2026-12-03T12:18:01.981106",
-      "last_seen": "2026-12-03T12:18:01.981106"
+      "seen_first": "2026-12-03T12:23:01.670793",
+      "last_seen": "2026-12-03T12:24:01.912855"
+    },
+    "86e7a2": {
+      "hex": "86e7a2",
+      "flight": "JAL47",
+      "reg": "JA872J",
+      "type": "B789",
+      "lat": null,
+      "lon": null,
+      "alt": 36225,
+      "speed": 496.0,
+      "track": 168.75,
+      "seen_first": "2026-12-03T12:24:01.912855",
+      "last_seen": "2026-12-03T12:24:01.912855"
     }
   },
   "summary": {
-    "total_unique_aircraft": 28,
-    "last_seen_live": 0,
-    "updated": "2026-12-03T12:19:01.222117"
+    "total_unique_aircraft": 30,
+    "last_seen_live": 4,
+    "updated": "2026-12-03T12:24:01.912855"
   }
 }
