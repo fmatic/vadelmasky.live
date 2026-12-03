@@ -1,83 +1,6 @@
 {
   "messages": [
     {
-      "time": "02.12.2026 12:37 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -30.9,
-      "label": "_d",
-      "msgno": "S60A",
-      "text": "No text"
-    },
-    {
-      "time": "02.12.2026 12:37 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -32.4,
-      "label": "_d",
-      "msgno": "S61A",
-      "text": "No text"
-    },
-    {
-      "time": "02.12.2026 12:40 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -36.4,
-      "label": "80",
-      "msgno": "M27A",
-      "text": "3701 INRANG 0286/02 EFJY/EFHK .OH-ATH\r\n/ETA 1308/ERT     "
-    },
-    {
-      "time": "02.12.2026 12:40 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -39.4,
-      "label": "_d",
-      "msgno": "S62A",
-      "text": "No text"
-    },
-    {
-      "time": "02.12.2026 12:40 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -41.4,
-      "label": "5V",
-      "msgno": "S63A",
-      "text": "No text"
-    },
-    {
-      "time": "02.12.2026 12:52 UTC",
-      "source": "ACARS",
-      "flight": "CA1159",
-      "tail": "B-6115",
-      "freq": 131.825,
-      "level": -47.7,
-      "label": "B9",
-      "msgno": "M89A",
-      "text": "/ESSA.TI2/040ESSAAA22C"
-    },
-    {
-      "time": "02.12.2026 13:03 UTC",
-      "source": "ACARS",
-      "flight": "CA1159",
-      "tail": "B-6115",
-      "freq": 131.825,
-      "level": -31.6,
-      "label": "Q0",
-      "msgno": "S29A",
-      "text": "No text"
-    },
-    {
       "time": "02.12.2026 13:03 UTC",
       "source": "ACARS",
       "flight": "CA1159",
@@ -329,6 +252,83 @@
       "label": "11",
       "msgno": "M65A",
       "text": "POS\r\nCAS 251,LAT N 62.178,LON E 26.070,ALT 35995,FOB 57200,UTC 035412,PD ----.--,WD 229,WS   88,TAT - 36"
+    },
+    {
+      "time": "03.12.2026 03:57 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -33.4,
+      "label": "Q0",
+      "msgno": "S01A",
+      "text": "No text"
+    },
+    {
+      "time": "03.12.2026 03:58 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -37.3,
+      "label": "80",
+      "msgno": "M00A",
+      "text": "1001 OUTRP  0290/03 EFJY/EFHK .OH-ATE\r\n/OUT 0352/FOB 0018/BRD       /UNT LITERS  /TYP A "
+    },
+    {
+      "time": "03.12.2026 03:59 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -41.0,
+      "label": "H1",
+      "msgno": "D00A",
+      "text": "A15/ATR7250015,1,1/A1G-METER,REPORT/B1DATE,GMT,FLT/B2DEC02,2235,0289/C1GMT,ACC/C22230,.0.83,FLT/C32157,.1.27,FLT/C42233,.1.16,GND/D1VERT,ACC,.,VALID/E1LONG,ACC,.,VALID/F1LAT,ACC,.,VALID/"
+    },
+    {
+      "time": "03.12.2026 03:59 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -35.8,
+      "label": "H1",
+      "msgno": "D01C",
+      "text": "ISK,02838/E8HP,REAR,COVER,02838/E9AIR,SEAL,03548/F0LP,DISK,02829/F11ST,PT,DISK,02837/F22ND,PT,DISK,02837/H1REMAINING,LIFE/H2ESN1,ESN2/H3ED1996,ED2146/H403199,LP,IMP,12160/H503199,HP,IMP,12160/H610422,HP,FRO"
+    },
+    {
+      "time": "03.12.2026 03:59 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -33.5,
+      "label": "B9",
+      "msgno": "L00A",
+      "text": "/EFHK.TI2/024EFHKAFE13"
+    },
+    {
+      "time": "03.12.2026 03:59 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -37.2,
+      "label": "_d",
+      "msgno": "S03A",
+      "text": "No text"
+    },
+    {
+      "time": "03.12.2026 03:59 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -34.8,
+      "label": "_d",
+      "msgno": "S04A",
+      "text": "No text"
     }
   ]
 }
