@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "03.12.2026 12:51 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATI",
-      "freq": 131.825,
-      "level": -25.9,
-      "label": "_d",
-      "msgno": "S42A",
-      "text": "No text"
-    },
-    {
-      "time": "03.12.2026 12:51 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATI",
-      "freq": 131.825,
-      "level": -27.1,
-      "label": "_d",
-      "msgno": "S43A",
-      "text": "No text"
-    },
-    {
       "time": "03.12.2026 12:53 UTC",
       "source": "ACARS",
       "flight": "N70286",
@@ -329,6 +307,28 @@
       "label": "H1",
       "msgno": "D24E",
       "text": "2.5,-00.2,-00.0,002.7,004049,216147,32.0\r\nX4,-00.1,-00.1,-00.1,-00.1,-00.1,-00.1,000.0,000.0,0047.8\r\nX5,-00.1,-00.1,-00.1,-00.0,-00.0,-00.1,000.0,000.0,0047.7\r\nX6,-00.5,000.9,026,-015,0.802\r\nX7,-00.6,000.9,"
+    },
+    {
+      "time": "03.12.2026 16:15 UTC",
+      "source": "ACARS",
+      "flight": "N70415",
+      "tail": "OH-ATN",
+      "freq": 131.825,
+      "level": -34.4,
+      "label": "H1",
+      "msgno": "D00B",
+      "text": "L/F2082.5,082.0,096.2/F3082.5,082.0,094.5/G1NH,ITT,FF,IG/G2096.0,0668.0,402,0081/G3095.8,0663.9,382,0084/H1HPL,HPR,N.H,ACL,ACR/H21,1,1,0,0/I1WGT/I222.22/**.,EOT,...,/"
+    },
+    {
+      "time": "03.12.2026 16:15 UTC",
+      "source": "ACARS",
+      "flight": "N70415",
+      "tail": "OH-ATN",
+      "freq": 131.825,
+      "level": -32.0,
+      "label": "5V",
+      "msgno": "S13A",
+      "text": "No text"
     }
   ]
 }
