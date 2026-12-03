@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "03.12.2026 15:10 UTC",
-      "source": "ACARS",
-      "flight": "MU0707",
-      "tail": "B-5952",
-      "freq": 131.825,
-      "level": -25.6,
-      "label": "11",
-      "msgno": "M87A",
-      "text": "POS\r\nCAS 255,LAT N 61.883,LON E 26.317,ALT 37996,FOB 43280,UTC 151036,PD ----.--,WD 302,WS   29,TAT - 21"
-    },
-    {
       "time": "03.12.2026 15:16 UTC",
       "source": "ACARS",
       "flight": "MU0707",
@@ -329,6 +318,17 @@
       "label": "11",
       "msgno": "M18A",
       "text": "POS\r\nCAS 275,LAT N 61.559,LON E 27.260,ALT 34998,FOB 120280,UTC 203457,PD ----.--,WD 331,WS   39,TAT - 19"
+    },
+    {
+      "time": "03.12.2026 20:36 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5952",
+      "freq": 131.825,
+      "level": -30.2,
+      "label": "SA",
+      "msgno": "S29A",
+      "text": "0LS203643V"
     }
   ]
 }
