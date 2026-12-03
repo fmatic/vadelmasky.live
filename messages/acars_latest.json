@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "03.12.2026 15:08 UTC",
-      "source": "ACARS",
-      "flight": "MU0707",
-      "tail": "B-5952",
-      "freq": 131.825,
-      "level": -28.1,
-      "label": "_d",
-      "msgno": "S78A",
-      "text": "No text"
-    },
-    {
-      "time": "03.12.2026 15:08 UTC",
-      "source": "ACARS",
-      "flight": "MU0707",
-      "tail": "B-5952",
-      "freq": 131.825,
-      "level": -28.4,
-      "label": "_d",
-      "msgno": "S79A",
-      "text": "No text"
-    },
-    {
-      "time": "03.12.2026 15:08 UTC",
-      "source": "ACARS",
-      "flight": "MU0707",
-      "tail": "B-5952",
-      "freq": 131.825,
-      "level": -25.7,
-      "label": "_d",
-      "msgno": "S80A",
-      "text": "No text"
-    },
-    {
-      "time": "03.12.2026 15:08 UTC",
-      "source": "ACARS",
-      "flight": "MU0707",
-      "tail": "B-5952",
-      "freq": 131.825,
-      "level": -24.9,
-      "label": "_d",
-      "msgno": "S81A",
-      "text": "No text"
-    },
-    {
       "time": "03.12.2026 15:10 UTC",
       "source": "ACARS",
       "flight": "MU0707",
@@ -329,6 +285,50 @@
       "label": "H1",
       "msgno": "C55A",
       "text": ".1/WRN/WN2612032016  345204506NAV ADS-B RPTG 2 FAULT"
+    },
+    {
+      "time": "03.12.2026 20:33 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5952",
+      "freq": 131.825,
+      "level": -32.7,
+      "label": "H1",
+      "msgno": "C23A",
+      "text": ".1/WRN/WN2612032033  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "03.12.2026 20:33 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5952",
+      "freq": 131.825,
+      "level": -30.7,
+      "label": "H1",
+      "msgno": "C24A",
+      "text": ".1/WRN/WN2612032033  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "03.12.2026 20:34 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5952",
+      "freq": 131.825,
+      "level": -31.9,
+      "label": "H1",
+      "msgno": "C25A",
+      "text": ".1/FLR/FR2612032033  34361606MMR1   1,IR1,IR3,IR2,MMR2,AFS,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
+    },
+    {
+      "time": "03.12.2026 20:34 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5952",
+      "freq": 131.825,
+      "level": -31.2,
+      "label": "11",
+      "msgno": "M18A",
+      "text": "POS\r\nCAS 275,LAT N 61.559,LON E 27.260,ALT 34998,FOB 120280,UTC 203457,PD ----.--,WD 331,WS   39,TAT - 19"
     }
   ]
 }
