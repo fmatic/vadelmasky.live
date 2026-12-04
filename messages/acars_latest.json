@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "03.12.2026 20:04 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5943",
-      "freq": 131.725,
-      "level": -27.7,
-      "label": "H1",
-      "msgno": "C08A",
-      "text": ".1/FLR/FR2612032003  34361606MMR1   1,,,,,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
-    },
-    {
-      "time": "03.12.2026 20:04 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5943",
-      "freq": 131.725,
-      "level": -27.7,
-      "label": "H1",
-      "msgno": "C09A",
-      "text": ".1/FLR/FR2612032003  34123406AFS    1,,,,,,,ADIRU1(1FP1),HARD"
-    },
-    {
       "time": "03.12.2026 20:16 UTC",
       "source": "ACARS",
       "flight": "CA1154",
@@ -329,6 +307,28 @@
       "label": "Q0",
       "msgno": "S72A",
       "text": "No text"
+    },
+    {
+      "time": "04.12.2026 11:50 UTC",
+      "source": "ACARS",
+      "flight": "CZ2516",
+      "tail": "B-2073",
+      "freq": 131.825,
+      "level": -30.7,
+      "label": "18",
+      "msgno": "M06A",
+      "text": "POX,CSG2516   ,04DEC26,115018,EGPK,ZGGG,N061.77,E0028.01,369, 632,826,  68.7,  -6.9,054,-55.6,204918, 31840,"
+    },
+    {
+      "time": "04.12.2026 11:52 UTC",
+      "source": "ACARS",
+      "flight": "CZ2516",
+      "tail": "B-2073",
+      "freq": 131.825,
+      "level": -37.1,
+      "label": "H1",
+      "msgno": "O66A",
+      "text": "SB0122BA_B-2073  EGPKZGGG731\r\n 61779 0283471151 36999-550355050010NXW011013"
     }
   ]
 }
