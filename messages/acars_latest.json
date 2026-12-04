@@ -1,83 +1,6 @@
 {
   "messages": [
     {
-      "time": "04.12.2026 04:01 UTC",
-      "source": "ACARS",
-      "flight": "CZ2515",
-      "tail": "B-2073",
-      "freq": 131.825,
-      "level": -34.8,
-      "label": "18",
-      "msgno": "M66A",
-      "text": "POX,CSG2515   ,04DEC26,040608,ZGGG,EGPK,N061.60,E0028.58,334, 313,835,-111.8, -26.2,065,-49.8,063808, 30880,"
-    },
-    {
-      "time": "04.12.2026 11:43 UTC",
-      "source": "ACARS",
-      "flight": "CZ2516",
-      "tail": "B-2073",
-      "freq": 131.825,
-      "level": -26.6,
-      "label": "_d",
-      "msgno": "S66A",
-      "text": "No text"
-    },
-    {
-      "time": "04.12.2026 11:43 UTC",
-      "source": "ACARS",
-      "flight": "CZ2516",
-      "tail": "B-2073",
-      "freq": 131.825,
-      "level": -23.9,
-      "label": "_d",
-      "msgno": "S67A",
-      "text": "No text"
-    },
-    {
-      "time": "04.12.2026 11:45 UTC",
-      "source": "ACARS",
-      "flight": "CZ2516",
-      "tail": "B-2073",
-      "freq": 131.825,
-      "level": -24.3,
-      "label": "_d",
-      "msgno": "S68A",
-      "text": "No text"
-    },
-    {
-      "time": "04.12.2026 11:45 UTC",
-      "source": "ACARS",
-      "flight": "CZ2516",
-      "tail": "B-2073",
-      "freq": 131.825,
-      "level": -26.7,
-      "label": "_d",
-      "msgno": "S69A",
-      "text": "No text"
-    },
-    {
-      "time": "04.12.2026 11:45 UTC",
-      "source": "ACARS",
-      "flight": "CZ2516",
-      "tail": "B-2073",
-      "freq": 131.825,
-      "level": -24.5,
-      "label": "_d",
-      "msgno": "S70A",
-      "text": "No text"
-    },
-    {
-      "time": "04.12.2026 11:46 UTC",
-      "source": "ACARS",
-      "flight": "CZ2516",
-      "tail": "B-2073",
-      "freq": 131.825,
-      "level": -26.6,
-      "label": "_d",
-      "msgno": "S71A",
-      "text": "No text"
-    },
-    {
       "time": "04.12.2026 11:47 UTC",
       "source": "ACARS",
       "flight": "CZ2516",
@@ -329,6 +252,83 @@
       "label": "H1",
       "msgno": "C59A",
       "text": ".1/FLR/FR2612041842  34361606MMR2   1,IR3,IR2,IR1,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
+    },
+    {
+      "time": "04.12.2026 18:45 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -33.7,
+      "label": "11",
+      "msgno": "M63A",
+      "text": "POS\r\nCAS 276,LAT N 61.674,LON E 27.158,ALT 35002,FOB 124600,UTC 184530,PD ----.--,WD 351,WS   77,TAT - 34"
+    },
+    {
+      "time": "04.12.2026 18:46 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -33.2,
+      "label": "H1",
+      "msgno": "C60A",
+      "text": ".1/WRN/WN2612041845  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "04.12.2026 18:46 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -33.9,
+      "label": "_d",
+      "msgno": "S54A",
+      "text": "No text"
+    },
+    {
+      "time": "04.12.2026 18:47 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -35.4,
+      "label": "_d",
+      "msgno": "S55A",
+      "text": "No text"
+    },
+    {
+      "time": "04.12.2026 18:47 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -36.2,
+      "label": "_d",
+      "msgno": "S56A",
+      "text": "No text"
+    },
+    {
+      "time": "04.12.2026 18:47 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -35.9,
+      "label": "_d",
+      "msgno": "S57A",
+      "text": "No text"
+    },
+    {
+      "time": "04.12.2026 18:49 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -37.4,
+      "label": "11",
+      "msgno": "M64A",
+      "text": "POS\r\nCAS 277,LAT N 61.900,LON E 28.040,ALT 35004,FOB 123680,UTC 184930,PD ----.--,WD 354,WS   77,TAT - 34"
     }
   ]
 }
