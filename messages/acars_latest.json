@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "04.12.2026 03:39 UTC",
-      "source": "ACARS",
-      "flight": "N70376",
-      "tail": "OH-ATM",
-      "freq": 131.825,
-      "level": -29.8,
-      "label": "Q0",
-      "msgno": "M21A",
-      "text": "No text"
-    },
-    {
-      "time": "04.12.2026 03:39 UTC",
-      "source": "ACARS",
-      "flight": "N70376",
-      "tail": "OH-ATM",
-      "freq": 131.825,
-      "level": -30.9,
-      "label": "SA",
-      "msgno": "S06A",
-      "text": "0EV033956V"
-    },
-    {
-      "time": "04.12.2026 03:40 UTC",
-      "source": "ACARS",
-      "flight": "N70376",
-      "tail": "OH-ATM",
-      "freq": 131.825,
-      "level": -26.8,
-      "label": "80",
-      "msgno": "M22A",
-      "text": "3701 INRANG 0376/04 EFKU/EFHK .OH-ATM\r\n/ETA 0405/ERT     "
-    },
-    {
       "time": "04.12.2026 03:40 UTC",
       "source": "ACARS",
       "flight": "N70376",
@@ -329,6 +296,39 @@
       "label": "H1",
       "msgno": "C18A",
       "text": ".1/FLR/FR2612041433  34363106IR3    1,IR2,IR1,,,,,MMR1-GPSSU1(40RT1-1SN1) MMR2-GPSSU2(40RT2-1SN2),HARD"
+    },
+    {
+      "time": "04.12.2026 16:50 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -36.7,
+      "label": "Q0",
+      "msgno": "S19A",
+      "text": "No text"
+    },
+    {
+      "time": "04.12.2026 16:51 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -32.3,
+      "label": "14",
+      "msgno": "M70A",
+      "text": "POS\r\n04DEC,1651,253,37996,N 61.882,E 26.389,  986,  54,187"
+    },
+    {
+      "time": "04.12.2026 16:52 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -32.9,
+      "label": "14",
+      "msgno": "M70A",
+      "text": "POS\r\n04DEC,1651,253,37996,N 61.882,E 26.389,  986,  54,187"
     }
   ]
 }
