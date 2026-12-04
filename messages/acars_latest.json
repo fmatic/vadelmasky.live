@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "04.12.2026 13:36 UTC",
-      "source": "ACARS",
-      "flight": "XA0000",
-      "tail": "DCBAY",
-      "freq": 131.825,
-      "level": -42.1,
-      "label": "_d",
-      "msgno": "M56A",
-      "text": "No text"
-    },
-    {
       "time": "04.12.2026 13:41 UTC",
       "source": "ACARS",
       "flight": "XA0000",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "C10D",
       "text": "RECEIVER (RIGHT)\r\nMSG 3453013 A 1922 04DEC26 ER H PL\r\nDB MULTI-MODE RECEIVER (RIGHT)\r\nEOR\r\n"
+    },
+    {
+      "time": "04.12.2026 19:44 UTC",
+      "source": "ACARS",
+      "flight": "CK0606",
+      "tail": "B-222V",
+      "freq": 131.825,
+      "level": -34.4,
+      "label": "16",
+      "msgno": "M63A",
+      "text": "POSA1N61996E 27107,DOD-11 ,191024,350,KOKAT  ,200043,-61, 69, 612,830"
     }
   ]
 }
