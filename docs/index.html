@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">1</div>
+        <div class="value">0</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">04.12.2026 06:24 UTC</div>
+        <div class="value">04.12.2026 06:29 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,30 +270,6 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">FIN481</div>
-                    <div class="meta">ICAO 4601FF · REG OH-ATR · TYPE AT76</div>
-                </div>
-                <div class="alt-badge mid">16000 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>214.6 kt</b></div>
-                    <div><span>Track</span><b>16.24°</b></div>
-                    <div><span>Position</span><b>62.4052, 26.2846</b></div>
-                    <div><span>Last seen</span><b>04.12.2026 06:24 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATR" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -310,11 +286,35 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>04.12.2026 06:16 UTC</b></div>
+                    <div><span>Last seen</span><b>04.12.2026 06:27 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/TWR" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN481</div>
+                    <div class="meta">ICAO 4601FF · REG OH-ATR · TYPE AT76</div>
+                </div>
+                <div class="alt-badge mid">16000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>214.6 kt</b></div>
+                    <div><span>Track</span><b>16.24°</b></div>
+                    <div><span>Position</span><b>62.4922, 26.3344</b></div>
+                    <div><span>Last seen</span><b>04.12.2026 06:27 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATR" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -1076,7 +1076,7 @@ footer {
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601FF", "flight": "FIN481", "lat": 62.405228, "lon": 26.284587, "alt": 16000, "speed": 214.6, "last_seen": "04.12.2026 06:24 UTC"}, {"hex": "7805A9", "flight": "CSG2515", "lat": 61.01, "lon": 2.143, "alt": 34000, "speed": "-", "last_seen": "04.12.2026 04:38 UTC"}, {"hex": "4601F5", "flight": "FIN8KH", "lat": 61.098788, "lon": 25.385234, "alt": 16000, "speed": 352.4, "last_seen": "04.12.2026 04:12 UTC"}];
+const aircraft = [{"hex": "4601FF", "flight": "FIN481", "lat": 62.49219, "lon": 26.33444, "alt": 16000, "speed": 214.6, "last_seen": "04.12.2026 06:27 UTC"}, {"hex": "7805A9", "flight": "CSG2515", "lat": 61.01, "lon": 2.143, "alt": 34000, "speed": "-", "last_seen": "04.12.2026 04:38 UTC"}, {"hex": "4601F5", "flight": "FIN8KH", "lat": 61.098788, "lon": 25.385234, "alt": 16000, "speed": 352.4, "last_seen": "04.12.2026 04:12 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
