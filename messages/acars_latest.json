@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "04.12.2026 03:44 UTC",
-      "source": "ACARS",
-      "flight": "N70376",
-      "tail": "OH-ATM",
-      "freq": 131.825,
-      "level": -33.6,
-      "label": "5V",
-      "msgno": "S10A",
-      "text": "No text"
-    },
-    {
-      "time": "04.12.2026 04:00 UTC",
-      "source": "ACARS",
-      "flight": "CZ2515",
-      "tail": "B-2073",
-      "freq": 131.825,
-      "level": -39.0,
-      "label": "SA",
-      "msgno": "S44A",
-      "text": "0LS040526V"
-    },
-    {
       "time": "04.12.2026 04:01 UTC",
       "source": "ACARS",
       "flight": "CZ2515",
@@ -329,6 +307,28 @@
       "label": "SA",
       "msgno": "S53A",
       "text": "0LS180106VH"
+    },
+    {
+      "time": "04.12.2026 18:42 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -40.2,
+      "label": "H1",
+      "msgno": "C58A",
+      "text": ".1/WRN/WN2612041842  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "04.12.2026 18:43 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -39.4,
+      "label": "H1",
+      "msgno": "C59A",
+      "text": ".1/FLR/FR2612041842  34361606MMR2   1,IR3,IR2,IR1,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
     }
   ]
 }
