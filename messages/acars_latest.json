@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "03.12.2026 20:33 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5952",
-      "freq": 131.825,
-      "level": -30.7,
-      "label": "H1",
-      "msgno": "C24A",
-      "text": ".1/WRN/WN2612032033  345801006NAV GPS 2 FAULT"
-    },
-    {
-      "time": "03.12.2026 20:34 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5952",
-      "freq": 131.825,
-      "level": -31.9,
-      "label": "H1",
-      "msgno": "C25A",
-      "text": ".1/FLR/FR2612032033  34361606MMR1   1,IR1,IR3,IR2,MMR2,AFS,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
-    },
-    {
-      "time": "03.12.2026 20:34 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5952",
-      "freq": 131.825,
-      "level": -31.2,
-      "label": "11",
-      "msgno": "M18A",
-      "text": "POS\r\nCAS 275,LAT N 61.559,LON E 27.260,ALT 34998,FOB 120280,UTC 203457,PD ----.--,WD 331,WS   39,TAT - 19"
-    },
-    {
       "time": "03.12.2026 20:36 UTC",
       "source": "ACARS",
       "flight": "MU0708",
@@ -328,6 +295,39 @@
       "level": -35.7,
       "label": "_d",
       "msgno": "M59A",
+      "text": "No text"
+    },
+    {
+      "time": "04.12.2026 13:51 UTC",
+      "source": "ACARS",
+      "flight": "XA0000",
+      "tail": "DCBAY",
+      "freq": 131.825,
+      "level": -41.1,
+      "label": "Q0",
+      "msgno": "M62A",
+      "text": "No text"
+    },
+    {
+      "time": "04.12.2026 13:52 UTC",
+      "source": "ACARS",
+      "flight": "XA0000",
+      "tail": "DCBAY",
+      "freq": 131.825,
+      "level": -38.7,
+      "label": "43",
+      "msgno": "M63A",
+      "text": "ATI02,N89595W153240,430,LIBD,EFRO,EFRO"
+    },
+    {
+      "time": "04.12.2026 13:53 UTC",
+      "source": "ACARS",
+      "flight": "XA0000",
+      "tail": "DCBAY",
+      "freq": 131.825,
+      "level": -35.8,
+      "label": "_d",
+      "msgno": "M65A",
       "text": "No text"
     }
   ]
