@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "05.12.2026 07:01 UTC",
-      "source": "ACARS",
-      "flight": "N70362",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -43.3,
-      "label": "_d",
-      "msgno": "S85A",
-      "text": "No text"
-    },
-    {
-      "time": "05.12.2026 07:02 UTC",
-      "source": "ACARS",
-      "flight": "N70362",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -37.7,
-      "label": "5V",
-      "msgno": "S87A",
-      "text": "No text"
-    },
-    {
-      "time": "05.12.2026 07:31 UTC",
-      "source": "ACARS",
-      "flight": "CK0215",
-      "tail": "B-221S",
-      "freq": 131.825,
-      "level": -36.8,
-      "label": "H1",
-      "msgno": "O56A",
-      "text": "SS0340F_848\r\nB-221S  CKK215ZSPDEDDF051226073102ER\r\n28933998828-2862523693168BSM79967A21\r\n2096101637 2501051226 073053\r\n  0 000  0  000)\r\n  0 000  0  000)\r\n10110111111111111\r\n  34001\r\n      ) 0 02N    )16.)\r"
-    },
-    {
-      "time": "05.12.2026 07:31 UTC",
-      "source": "ACARS",
-      "flight": "CK0215",
-      "tail": "B-221S",
-      "freq": 131.825,
-      "level": -39.0,
-      "label": "H1",
-      "msgno": "O56B",
-      "text": "SS0340F_848\r\nB-221S  CKK215ZSPDEDDF051226073102ER\r\n28933998828-2862523693168BSM79967A21\r\n2096101637 2501051226 073053\r\n  0 000  0  000)\r\n  0 000  0  000)\r\n10110111111111111\r\n  34001\r\n      ) 0 02N    )16.)\r\n      ) 0 02N    )16.)\r\n051226073102\r\n111111111111\r\n111111111111"
-    },
-    {
       "time": "05.12.2026 09:23 UTC",
       "source": "ACARS",
       "flight": "CA3157",
@@ -329,6 +285,50 @@
       "label": "_d",
       "msgno": "S28A",
       "text": "No text"
+    },
+    {
+      "time": "05.12.2026 19:40 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -27.4,
+      "label": "SA",
+      "msgno": "S27A",
+      "text": "0LS194059V"
+    },
+    {
+      "time": "05.12.2026 19:42 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -26.4,
+      "label": "H1",
+      "msgno": "C96A",
+      "text": ".1/WRN/WN2612051942  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "05.12.2026 19:42 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -25.9,
+      "label": "H1",
+      "msgno": "C97A",
+      "text": ".1/WRN/WN2612051942  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "05.12.2026 19:43 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-5942",
+      "freq": 131.725,
+      "level": -25.9,
+      "label": "H1",
+      "msgno": "C98A",
+      "text": ".1/FLR/FR2612051942  34361606MMR2   1,IR1,MMR1,IR3,IR2,AFS,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
     }
   ]
 }
