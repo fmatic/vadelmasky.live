@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "05.12.2026 03:32 UTC",
-      "source": "ACARS",
-      "flight": "BR0071",
-      "tail": "B-16716",
-      "freq": 131.725,
-      "level": -40.7,
-      "label": "H1",
-      "msgno": "O60A",
-      "text": "SB0122BA_B-16716 RCTPEDDM596\r\n 61104 0272370332 35998-63035908009005Z019025"
-    },
-    {
       "time": "05.12.2026 03:55 UTC",
       "source": "ACARS",
       "flight": "N70290",
@@ -329,6 +318,17 @@
       "label": "_d",
       "msgno": "S72A",
       "text": "No text"
+    },
+    {
+      "time": "05.12.2026 14:33 UTC",
+      "source": "ACARS",
+      "flight": "CA3120",
+      "tail": "B-6090",
+      "freq": 131.825,
+      "level": -33.9,
+      "label": "10",
+      "msgno": "M73A",
+      "text": "POS051433,N 61.555,E 26.129,2213,470000,,,35000,118320"
     }
   ]
 }
