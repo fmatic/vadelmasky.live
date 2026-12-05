@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "05.12.2026 15:13 UTC",
-      "source": "ACARS",
-      "flight": "MU0216",
-      "tail": "B-5941",
-      "freq": 131.725,
-      "level": -29.3,
-      "label": "11",
-      "msgno": "M30A",
-      "text": "POS\r\nCAS 271,LAT N 61.752,LON E 25.866,ALT 35003,FOB 124440,UTC 151336,PD ----.--,WD 304,WS   36,TAT - 32"
-    },
-    {
-      "time": "05.12.2026 15:17 UTC",
-      "source": "ACARS",
-      "flight": "MU0216",
-      "tail": "B-5941",
-      "freq": 131.725,
-      "level": -23.7,
-      "label": "11",
-      "msgno": "M31A",
-      "text": "POS\r\nCAS 272,LAT N 61.947,LON E 26.901,ALT 35006,FOB 123600,UTC 151737,PD ----.--,WD 310,WS   37,TAT - 32"
-    },
-    {
-      "time": "05.12.2026 15:30 UTC",
-      "source": "ACARS",
-      "flight": "MU0289",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -29.6,
-      "label": "B9",
-      "msgno": "J86A",
-      "text": "/ESSA.TI2/000ESSAA63EA"
-    },
-    {
       "time": "05.12.2026 15:30 UTC",
       "source": "ACARS",
       "flight": "MU0289",
@@ -329,6 +296,39 @@
       "label": "SA",
       "msgno": "S39A",
       "text": "0LS202901VH"
+    },
+    {
+      "time": "05.12.2026 20:30 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5921",
+      "freq": 131.725,
+      "level": -32.9,
+      "label": "SA",
+      "msgno": "S43A",
+      "text": "0LH203028VS"
+    },
+    {
+      "time": "05.12.2026 20:31 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5921",
+      "freq": 131.725,
+      "level": -33.4,
+      "label": "80",
+      "msgno": "M35A",
+      "text": "TXT\r\nCOPY,,,,,,,"
+    },
+    {
+      "time": "05.12.2026 20:33 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5921",
+      "freq": 131.725,
+      "level": -32.5,
+      "label": "11",
+      "msgno": "M36A",
+      "text": "POS\r\nCAS 277,LAT N 61.643,LON E 27.544,ALT 35004,FOB 126320,UTC 203354,PD ----.--,WD 320,WS   39,TAT - 30"
     }
   ]
 }
