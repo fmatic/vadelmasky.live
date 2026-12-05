@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "05.12.2026 15:32 UTC",
-      "source": "ACARS",
-      "flight": "MU0289",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -26.3,
-      "label": "11",
-      "msgno": "M54A",
-      "text": "POS\r\nCAS 253,LAT N 61.801,LON E 26.302,ALT 38001,FOB 34640,UTC 153200,PD ----.--,WD 328,WS   38,TAT - 38"
-    },
-    {
-      "time": "05.12.2026 15:44 UTC",
-      "source": "ACARS",
-      "flight": "CK0204",
-      "tail": "B-220F",
-      "freq": 131.825,
-      "level": -35.2,
-      "label": "H1",
-      "msgno": "O11A",
-      "text": "SS0340F_740\r\nB-220F  CKK204LFPGZSPD010231144418ER\r\n30930997831-1900193263168BSM79967A21\r\n8806101951 2701051226 154355\r\n  0 000  0  000)\r\n  0 000  0  000)\r\n11110111111111111\r\n  30996\r\n      ) 0 02N    )16.)\r"
-    },
-    {
       "time": "05.12.2026 15:44 UTC",
       "source": "ACARS",
       "flight": "CK0204",
@@ -329,6 +307,28 @@
       "label": "SA",
       "msgno": "S16A",
       "text": "0LH210435VS"
+    },
+    {
+      "time": "05.12.2026 21:11 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -25.2,
+      "label": "SA",
+      "msgno": "S17A",
+      "text": "0LS211153V"
+    },
+    {
+      "time": "05.12.2026 21:13 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -27.4,
+      "label": "SA",
+      "msgno": "S20A",
+      "text": "0LS211305V"
     }
   ]
 }
