@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "05.12.2026 15:30 UTC",
-      "source": "ACARS",
-      "flight": "MU0289",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -29.7,
-      "label": "_d",
-      "msgno": "S82A",
-      "text": "No text"
-    },
-    {
-      "time": "05.12.2026 15:30 UTC",
-      "source": "ACARS",
-      "flight": "MU0289",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -29.2,
-      "label": "_d",
-      "msgno": "S83A",
-      "text": "No text"
-    },
-    {
-      "time": "05.12.2026 15:31 UTC",
-      "source": "ACARS",
-      "flight": "MU0289",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -27.6,
-      "label": "B9",
-      "msgno": "J87A",
-      "text": "/ESSA.TI2/000ESSAA63EA"
-    },
-    {
-      "time": "05.12.2026 15:31 UTC",
-      "source": "ACARS",
-      "flight": "MU0289",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -26.6,
-      "label": "_d",
-      "msgno": "S84A",
-      "text": "No text"
-    },
-    {
       "time": "05.12.2026 15:31 UTC",
       "source": "ACARS",
       "flight": "MU0289",
@@ -329,6 +285,50 @@
       "label": "11",
       "msgno": "M36A",
       "text": "POS\r\nCAS 277,LAT N 61.643,LON E 27.544,ALT 35004,FOB 126320,UTC 203354,PD ----.--,WD 320,WS   39,TAT - 30"
+    },
+    {
+      "time": "05.12.2026 20:35 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5921",
+      "freq": 131.725,
+      "level": -30.0,
+      "label": "H1",
+      "msgno": "C43A",
+      "text": ".1/WRN/WN2612052035  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "05.12.2026 20:35 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5921",
+      "freq": 131.725,
+      "level": -34.0,
+      "label": "H1",
+      "msgno": "C44A",
+      "text": ".1/WRN/WN2612052035  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "05.12.2026 20:35 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5921",
+      "freq": 131.725,
+      "level": -33.3,
+      "label": "SA",
+      "msgno": "S47A",
+      "text": "0LS203555VH"
+    },
+    {
+      "time": "05.12.2026 20:35 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5921",
+      "freq": 131.725,
+      "level": -34.0,
+      "label": "H1",
+      "msgno": "C45A",
+      "text": ".1/FLR/FR2612052034  34361606MMR2   1,IR2,IR1,IR3,AFS,MMR1,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
     }
   ]
 }
