@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "04.12.2026 18:47 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -35.9,
-      "label": "_d",
-      "msgno": "S57A",
-      "text": "No text"
-    },
-    {
-      "time": "04.12.2026 18:49 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -37.4,
-      "label": "11",
-      "msgno": "M64A",
-      "text": "POS\r\nCAS 277,LAT N 61.900,LON E 28.040,ALT 35004,FOB 123680,UTC 184930,PD ----.--,WD 354,WS   77,TAT - 34"
-    },
-    {
-      "time": "04.12.2026 19:25 UTC",
-      "source": "ACARS",
-      "flight": "CK0206",
-      "tail": "B-2077",
-      "freq": 131.825,
-      "level": -45.0,
-      "label": "Q0",
-      "msgno": "S25A",
-      "text": "No text"
-    },
-    {
       "time": "04.12.2026 19:25 UTC",
       "source": "ACARS",
       "flight": "CK0206",
@@ -329,6 +296,39 @@
       "label": "B9",
       "msgno": "L12A",
       "text": "/EFHK.TI2/024EFHKAFE13"
+    },
+    {
+      "time": "05.12.2026 07:00 UTC",
+      "source": "ACARS",
+      "flight": "N70362",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -40.9,
+      "label": "_d",
+      "msgno": "S81A",
+      "text": "No text"
+    },
+    {
+      "time": "05.12.2026 07:01 UTC",
+      "source": "ACARS",
+      "flight": "N70362",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -43.3,
+      "label": "_d",
+      "msgno": "S85A",
+      "text": "No text"
+    },
+    {
+      "time": "05.12.2026 07:02 UTC",
+      "source": "ACARS",
+      "flight": "N70362",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -37.7,
+      "label": "5V",
+      "msgno": "S87A",
+      "text": "No text"
     }
   ]
 }
