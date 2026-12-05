@@ -1,61 +1,6 @@
 {
   "messages": [
     {
-      "time": "04.12.2026 17:54 UTC",
-      "source": "ACARS",
-      "flight": "JD0463",
-      "tail": "B-32FE",
-      "freq": 131.825,
-      "level": -36.3,
-      "label": "Q0",
-      "msgno": "S50A",
-      "text": "No text"
-    },
-    {
-      "time": "04.12.2026 17:58 UTC",
-      "source": "ACARS",
-      "flight": "JD0463",
-      "tail": "B-32FE",
-      "freq": 131.825,
-      "level": -36.4,
-      "label": "14",
-      "msgno": "M25A",
-      "text": "POS\r\n04DEC,1758,259,38004,N 61.888,E 25.686,  634,  46,220"
-    },
-    {
-      "time": "04.12.2026 18:01 UTC",
-      "source": "ACARS",
-      "flight": "JD0463",
-      "tail": "B-32FE",
-      "freq": 131.825,
-      "level": -41.1,
-      "label": "SA",
-      "msgno": "S53A",
-      "text": "0LS180106VH"
-    },
-    {
-      "time": "04.12.2026 18:42 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -40.2,
-      "label": "H1",
-      "msgno": "C58A",
-      "text": ".1/WRN/WN2612041842  345801006NAV GPS 2 FAULT"
-    },
-    {
-      "time": "04.12.2026 18:43 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -39.4,
-      "label": "H1",
-      "msgno": "C59A",
-      "text": ".1/FLR/FR2612041842  34361606MMR2   1,IR3,IR2,IR1,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
-    },
-    {
       "time": "04.12.2026 18:45 UTC",
       "source": "ACARS",
       "flight": "MU0230",
@@ -329,6 +274,61 @@
       "label": "H1",
       "msgno": "D00A",
       "text": "A15/ATR7250015,1,1/A1G-METER,REPORT/B1DATE,GMT,FLT/B2DEC04,2249,0289/C1GMT,ACC/C22244,.0.85,FLT/C32242,.1.25,FLT/C42247,.1.44,GND/D1VERT,ACC,.,VALID/E1LONG,ACC,.,VALID/F1LAT,ACC,.,VALID/"
+    },
+    {
+      "time": "05.12.2026 04:00 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATI",
+      "freq": 131.825,
+      "level": -37.5,
+      "label": "_d",
+      "msgno": "S04A",
+      "text": "No text"
+    },
+    {
+      "time": "05.12.2026 04:00 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATI",
+      "freq": 131.825,
+      "level": -40.5,
+      "label": "_d",
+      "msgno": "S05A",
+      "text": "No text"
+    },
+    {
+      "time": "05.12.2026 04:00 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATI",
+      "freq": 131.825,
+      "level": -40.5,
+      "label": "_d",
+      "msgno": "S06A",
+      "text": "No text"
+    },
+    {
+      "time": "05.12.2026 04:01 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATI",
+      "freq": 131.825,
+      "level": -40.2,
+      "label": "Q0",
+      "msgno": "S09A",
+      "text": "No text"
+    },
+    {
+      "time": "05.12.2026 04:01 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATI",
+      "freq": 131.825,
+      "level": -40.4,
+      "label": "SA",
+      "msgno": "S10A",
+      "text": "0EV040154V"
     }
   ]
 }
