@@ -6,17 +6,6 @@
       "flight": "N70290",
       "tail": "OH-ATI",
       "freq": 131.825,
-      "level": -32.0,
-      "label": "Q0",
-      "msgno": "S00A",
-      "text": "No text"
-    },
-    {
-      "time": "05.12.2026 03:55 UTC",
-      "source": "ACARS",
-      "flight": "N70290",
-      "tail": "OH-ATI",
-      "freq": 131.825,
       "level": -34.1,
       "label": "B9",
       "msgno": "L00A",
@@ -329,6 +318,17 @@
       "label": "10",
       "msgno": "M73A",
       "text": "POS051433,N 61.555,E 26.129,2213,470000,,,35000,118320"
+    },
+    {
+      "time": "05.12.2026 15:13 UTC",
+      "source": "ACARS",
+      "flight": "MU0216",
+      "tail": "B-5941",
+      "freq": 131.725,
+      "level": -29.3,
+      "label": "11",
+      "msgno": "M30A",
+      "text": "POS\r\nCAS 271,LAT N 61.752,LON E 25.866,ALT 35003,FOB 124440,UTC 151336,PD ----.--,WD 304,WS   36,TAT - 32"
     }
   ]
 }
