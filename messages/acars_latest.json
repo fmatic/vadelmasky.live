@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "05.12.2026 06:59 UTC",
-      "source": "ACARS",
-      "flight": "N70362",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -36.9,
-      "label": "B9",
-      "msgno": "L12A",
-      "text": "/EFHK.TI2/024EFHKAFE13"
-    },
-    {
-      "time": "05.12.2026 07:00 UTC",
-      "source": "ACARS",
-      "flight": "N70362",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -40.9,
-      "label": "_d",
-      "msgno": "S81A",
-      "text": "No text"
-    },
-    {
       "time": "05.12.2026 07:01 UTC",
       "source": "ACARS",
       "flight": "N70362",
@@ -328,6 +306,28 @@
       "level": -30.8,
       "label": "Q0",
       "msgno": "S27A",
+      "text": "No text"
+    },
+    {
+      "time": "05.12.2026 19:05 UTC",
+      "source": "ACARS",
+      "flight": "CK0206",
+      "tail": "B-226V",
+      "freq": 131.825,
+      "level": -30.2,
+      "label": "H1",
+      "msgno": "O52A",
+      "text": "SB0122BA_B-226V  EHAMZSPD433\r\n 61792 0275051904 31000-500311032010YY,009013"
+    },
+    {
+      "time": "05.12.2026 19:06 UTC",
+      "source": "ACARS",
+      "flight": "CK0206",
+      "tail": "B-226V",
+      "freq": 131.825,
+      "level": -38.7,
+      "label": "_d",
+      "msgno": "S28A",
       "text": "No text"
     }
   ]
