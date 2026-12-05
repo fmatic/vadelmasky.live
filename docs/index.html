@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">3</div>
+        <div class="value">0</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">05.12.2026 05:49 UTC</div>
+        <div class="value">05.12.2026 05:54 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -285,12 +285,36 @@ footer {
                 <div class="aircraft-data">
                     <div><span>Speed</span><b>249.5 kt</b></div>
                     <div><span>Track</span><b>18.22°</b></div>
-                    <div><span>Position</span><b>62.4776, 26.4809</b></div>
-                    <div><span>Last seen</span><b>05.12.2026 05:49 UTC</b></div>
+                    <div><span>Position</span><b>62.5177, 26.5097</b></div>
+                    <div><span>Last seen</span><b>05.12.2026 05:50 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATN" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN541</div>
+                    <div class="meta">ICAO 461F62 · REG OH-LXA · TYPE A320</div>
+                </div>
+                <div class="alt-badge high">36375 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>378.0 kt</b></div>
+                    <div><span>Track</span><b>0.18°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>05.12.2026 05:50 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LXA" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -315,30 +339,6 @@ footer {
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATE" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">FIN541</div>
-                    <div class="meta">ICAO 461F62 · REG OH-LXA · TYPE A320</div>
-                </div>
-                <div class="alt-badge high">36250 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>378.0 kt</b></div>
-                    <div><span>Track</span><b>0.18°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>05.12.2026 05:49 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LXA" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -761,6 +761,24 @@ footer {
         <article class="acars-card">
             <div class="acars-head">
                 <div>
+                    <div class="acars-flight">N70361</div>
+                    <div class="acars-meta">
+                        ACARS · Tail OH-ATE · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">05.12.2026 05:50 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label Q0 · Msg S55A · Level -38.3 dB
+            </div>
+
+            <div class="acars-text">No text</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
                     <div class="acars-flight">N70290</div>
                     <div class="acars-meta">
                         ACARS · Tail OH-ATI · 131.825 MHz
@@ -958,30 +976,12 @@ footer {
             <div class="acars-text">/EFHK.TI2/024EFHKAFE13</div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">N70290</div>
-                    <div class="acars-meta">
-                        ACARS · Tail OH-ATI · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">05.12.2026 03:55 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label B9 · Msg L00A · Level -34.1 dB
-            </div>
-
-            <div class="acars-text">/EFJY.TI2/024EFJYDA5C7</div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601FB", "flight": "FIN481", "lat": 62.477554, "lon": 26.480916, "alt": 16000, "speed": 249.5, "last_seen": "05.12.2026 05:49 UTC"}, {"hex": "4601F2", "flight": "FIN3PJ", "lat": 61.911962, "lon": 26.893311, "alt": 17000, "speed": 250.5, "last_seen": "05.12.2026 05:49 UTC"}, {"hex": "461F6D", "flight": "FIN8PN", "lat": 61.625666, "lon": 25.077413, "alt": 33675, "speed": 392.0, "last_seen": "05.12.2026 05:47 UTC"}, {"hex": "4601F6", "flight": "FIN8KH", "lat": 61.420045, "lon": 25.509644, "alt": 16000, "speed": 309.3, "last_seen": "05.12.2026 04:19 UTC"}, {"hex": "461E14", "flight": "FIN8MC", "lat": 61.297007, "lon": 25.189006, "alt": 16300, "speed": 426.1, "last_seen": "05.12.2026 04:08 UTC"}, {"hex": "78165E", "flight": "DKH1661", "lat": 61.08161, "lon": 24.653829, "alt": 37975, "speed": 491.5, "last_seen": "05.12.2026 03:57 UTC"}];
+const aircraft = [{"hex": "4601FB", "flight": "FIN481", "lat": 62.517747, "lon": 26.509693, "alt": 16000, "speed": 249.5, "last_seen": "05.12.2026 05:50 UTC"}, {"hex": "4601F2", "flight": "FIN3PJ", "lat": 61.911962, "lon": 26.893311, "alt": 17000, "speed": 250.5, "last_seen": "05.12.2026 05:49 UTC"}, {"hex": "461F6D", "flight": "FIN8PN", "lat": 61.625666, "lon": 25.077413, "alt": 33675, "speed": 392.0, "last_seen": "05.12.2026 05:47 UTC"}, {"hex": "4601F6", "flight": "FIN8KH", "lat": 61.420045, "lon": 25.509644, "alt": 16000, "speed": 309.3, "last_seen": "05.12.2026 04:19 UTC"}, {"hex": "461E14", "flight": "FIN8MC", "lat": 61.297007, "lon": 25.189006, "alt": 16300, "speed": 426.1, "last_seen": "05.12.2026 04:08 UTC"}, {"hex": "78165E", "flight": "DKH1661", "lat": 61.08161, "lon": 24.653829, "alt": 37975, "speed": 491.5, "last_seen": "05.12.2026 03:57 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
