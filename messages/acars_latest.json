@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "05.12.2026 14:33 UTC",
-      "source": "ACARS",
-      "flight": "CA3120",
-      "tail": "B-6090",
-      "freq": 131.825,
-      "level": -33.9,
-      "label": "10",
-      "msgno": "M73A",
-      "text": "POS051433,N 61.555,E 26.129,2213,470000,,,35000,118320"
-    },
-    {
       "time": "05.12.2026 15:13 UTC",
       "source": "ACARS",
       "flight": "MU0216",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "C45A",
       "text": ".1/WRN/WN2612052018  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "05.12.2026 20:29 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5921",
+      "freq": 131.725,
+      "level": -35.0,
+      "label": "SA",
+      "msgno": "S39A",
+      "text": "0LS202901VH"
     }
   ]
 }
