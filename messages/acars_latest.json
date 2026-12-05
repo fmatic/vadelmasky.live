@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "05.12.2026 10:51 UTC",
-      "source": "ACARS",
-      "flight": "CA1153",
-      "tail": "B-6117",
-      "freq": 131.825,
-      "level": -32.5,
-      "label": "_d",
-      "msgno": "S72A",
-      "text": "No text"
-    },
-    {
       "time": "05.12.2026 14:33 UTC",
       "source": "ACARS",
       "flight": "CA3120",
@@ -329,6 +318,17 @@
       "label": "SA",
       "msgno": "S65A",
       "text": "0LH201356VS"
+    },
+    {
+      "time": "05.12.2026 20:18 UTC",
+      "source": "ACARS",
+      "flight": "CA1154",
+      "tail": "B-6117",
+      "freq": 131.825,
+      "level": -38.2,
+      "label": "H1",
+      "msgno": "C45A",
+      "text": ".1/WRN/WN2612052018  345801006NAV GPS 2 FAULT"
     }
   ]
 }
