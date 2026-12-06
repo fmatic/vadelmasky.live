@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "06.12.2026 02:49 UTC",
-      "source": "ACARS",
-      "flight": "HO1659",
-      "tail": "B-20D1",
-      "freq": 131.825,
-      "level": -38.6,
-      "label": "SA",
-      "msgno": "S19A",
-      "text": "0EV024923VSH/"
-    },
-    {
       "time": "06.12.2026 02:50 UTC",
       "source": "ACARS",
       "flight": "HO1659",
@@ -329,6 +318,17 @@
       "label": "10",
       "msgno": "M12A",
       "text": "POS061233,N 62.240,E 26.843,2022,500375,,,37005,107560"
+    },
+    {
+      "time": "06.12.2026 17:51 UTC",
+      "source": "ACARS",
+      "flight": "CZ2517",
+      "tail": "B-2080",
+      "freq": 131.825,
+      "level": -37.6,
+      "label": "18",
+      "msgno": "M74A",
+      "text": "POX,CSG2517   ,06DEC26,175115,ZUCK,EGPK,N061.64,E0028.89,320, 358,839,-114.4, -47.7,044,-50.0,203315, 38280,"
     }
   ]
 }
