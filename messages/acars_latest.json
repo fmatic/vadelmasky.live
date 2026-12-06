@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "05.12.2026 23:08 UTC",
-      "source": "ACARS",
-      "flight": "N70375",
-      "tail": "OH-ATM",
-      "freq": 131.825,
-      "level": -33.6,
-      "label": "_d",
-      "msgno": "S17A",
-      "text": "No text"
-    },
-    {
-      "time": "06.12.2026 02:48 UTC",
-      "source": "ACARS",
-      "flight": "HO1659",
-      "tail": "B-20D1",
-      "freq": 131.825,
-      "level": -39.3,
-      "label": "5V",
-      "msgno": "S16A",
-      "text": "No text"
-    },
-    {
-      "time": "06.12.2026 02:49 UTC",
-      "source": "ACARS",
-      "flight": "HO1659",
-      "tail": "B-20D1",
-      "freq": 131.825,
-      "level": -37.6,
-      "label": "Q0",
-      "msgno": "S18A",
-      "text": "No text"
-    },
-    {
       "time": "06.12.2026 02:49 UTC",
       "source": "ACARS",
       "flight": "HO1659",
@@ -329,6 +296,39 @@
       "label": "5V",
       "msgno": "S09A",
       "text": "No text"
+    },
+    {
+      "time": "06.12.2026 12:30 UTC",
+      "source": "ACARS",
+      "flight": "CA3036",
+      "tail": "B-6115",
+      "freq": 131.825,
+      "level": -29.9,
+      "label": "H1",
+      "msgno": "C04A",
+      "text": ".1/FLR/FR2612061229  34363106IR1    1,IR2,,,,,,MMR1-GPSSU1(40RT1-1SN1) MMR2-GPSSU2(40RT2-1SN2),INTERMITTENT"
+    },
+    {
+      "time": "06.12.2026 12:32 UTC",
+      "source": "ACARS",
+      "flight": "CA3036",
+      "tail": "B-6115",
+      "freq": 131.825,
+      "level": -18.7,
+      "label": "H1",
+      "msgno": "C05A",
+      "text": ".1/FLR/FR2612061231  34363106IR3    1,,,,,,,MMR1-GPSSU1(40RT1-1SN1) MMR2-GPSSU2(40RT2-1SN2),HARD"
+    },
+    {
+      "time": "06.12.2026 12:33 UTC",
+      "source": "ACARS",
+      "flight": "CA3036",
+      "tail": "B-6115",
+      "freq": 131.825,
+      "level": -27.7,
+      "label": "10",
+      "msgno": "M12A",
+      "text": "POS061233,N 62.240,E 26.843,2022,500375,,,37005,107560"
     }
   ]
 }
