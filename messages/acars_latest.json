@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "05.12.2026 19:42 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -25.9,
-      "label": "H1",
-      "msgno": "C97A",
-      "text": ".1/WRN/WN2612051942  345800506NAV GPS 1 FAULT"
-    },
-    {
-      "time": "05.12.2026 19:43 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -25.9,
-      "label": "H1",
-      "msgno": "C98A",
-      "text": ".1/FLR/FR2612051942  34361606MMR2   1,IR1,MMR1,IR3,IR2,AFS,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
-    },
-    {
-      "time": "05.12.2026 19:46 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5942",
-      "freq": 131.725,
-      "level": -33.9,
-      "label": "_d",
-      "msgno": "S30A",
-      "text": "No text"
-    },
-    {
       "time": "05.12.2026 19:46 UTC",
       "source": "ACARS",
       "flight": "MU0290",
@@ -329,6 +296,39 @@
       "label": "_d",
       "msgno": "S17A",
       "text": "No text"
+    },
+    {
+      "time": "06.12.2026 02:48 UTC",
+      "source": "ACARS",
+      "flight": "HO1659",
+      "tail": "B-20D1",
+      "freq": 131.825,
+      "level": -39.3,
+      "label": "5V",
+      "msgno": "S16A",
+      "text": "No text"
+    },
+    {
+      "time": "06.12.2026 02:49 UTC",
+      "source": "ACARS",
+      "flight": "HO1659",
+      "tail": "B-20D1",
+      "freq": 131.825,
+      "level": -37.6,
+      "label": "Q0",
+      "msgno": "S18A",
+      "text": "No text"
+    },
+    {
+      "time": "06.12.2026 02:49 UTC",
+      "source": "ACARS",
+      "flight": "HO1659",
+      "tail": "B-20D1",
+      "freq": 131.825,
+      "level": -38.6,
+      "label": "SA",
+      "msgno": "S19A",
+      "text": "0EV024923VSH/"
     }
   ]
 }
