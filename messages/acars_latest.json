@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "05.12.2026 21:04 UTC",
-      "source": "ACARS",
-      "flight": "JD0677",
-      "tail": "B-32MG",
-      "freq": 131.825,
-      "level": -35.4,
-      "label": "SA",
-      "msgno": "S16A",
-      "text": "0LH210435VS"
-    },
-    {
       "time": "05.12.2026 21:11 UTC",
       "source": "ACARS",
       "flight": "JD0677",
@@ -329,6 +318,17 @@
       "label": "Q0",
       "msgno": "S90A",
       "text": "No text"
+    },
+    {
+      "time": "06.12.2026 12:03 UTC",
+      "source": "ACARS",
+      "flight": "CA3160",
+      "tail": "B-6093",
+      "freq": 131.825,
+      "level": -34.5,
+      "label": "H1",
+      "msgno": "C20A",
+      "text": ".1/WRN/WN2612061203  345801006NAV GPS 2 FAULT"
     }
   ]
 }
