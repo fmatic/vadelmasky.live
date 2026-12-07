@@ -6,17 +6,6 @@
       "flight": "N70286",
       "tail": "OH-ATJ",
       "freq": 131.825,
-      "level": -26.3,
-      "label": "52",
-      "msgno": "M28A",
-      "text": "No text"
-    },
-    {
-      "time": "07.12.2026 12:30 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATJ",
-      "freq": 131.825,
       "level": -26.5,
       "label": "52",
       "msgno": "M29A",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "C38A",
       "text": ".1/WRN/WN2612072029  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "07.12.2026 20:30 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5961",
+      "freq": 131.725,
+      "level": -33.2,
+      "label": "H1",
+      "msgno": "C39A",
+      "text": ".1/WRN/WN2612072029  345800506NAV GPS 1 FAULT"
     }
   ]
 }
