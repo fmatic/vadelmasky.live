@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "07.12.2026 12:29 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATJ",
-      "freq": 131.825,
-      "level": -28.2,
-      "label": "52",
-      "msgno": "M27A",
-      "text": "No text"
-    },
-    {
-      "time": "07.12.2026 12:30 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATJ",
-      "freq": 131.725,
-      "level": -42.0,
-      "label": "52",
-      "msgno": "M28A",
-      "text": "No text"
-    },
-    {
       "time": "07.12.2026 12:30 UTC",
       "source": "ACARS",
       "flight": "N70286",
@@ -329,6 +307,28 @@
       "label": "11",
       "msgno": "M73A",
       "text": "POS\r\nCAS 269,LAT N 62.295,LON E 29.383,ALT 34995,FOB 121520,UTC 201705,PD ----.--,WD 281,WS   24,TAT - 21"
+    },
+    {
+      "time": "07.12.2026 20:25 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5961",
+      "freq": 131.725,
+      "level": -33.0,
+      "label": "80",
+      "msgno": "M13A",
+      "text": "TXT\r\nMU708,FL330,EEP/2043,ETP/2148,EXP/2309,,,"
+    },
+    {
+      "time": "07.12.2026 20:29 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5961",
+      "freq": 131.725,
+      "level": -32.5,
+      "label": "H1",
+      "msgno": "C38A",
+      "text": ".1/WRN/WN2612072029  345801006NAV GPS 2 FAULT"
     }
   ]
 }
