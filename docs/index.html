@@ -247,7 +247,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">0</div>
+        <div class="value">1</div>
         <div class="label">With position</div>
     </div>
 
@@ -257,12 +257,12 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">492.0 kt</div>
+        <div class="value">498.0 kt</div>
         <div class="label">Max speed</div>
     </div>
 
     <div class="card">
-        <div class="value">07.12.2026 01:34 UTC</div>
+        <div class="value">07.12.2026 01:39 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -283,14 +283,38 @@ footer {
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>492.0 kt</b></div>
-                    <div><span>Track</span><b>86.31°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>07.12.2026 01:34 UTC</b></div>
+                    <div><span>Speed</span><b>498.0 kt</b></div>
+                    <div><span>Track</span><b>86.84°</b></div>
+                    <div><span>Position</span><b>61.0127, 2.1138</b></div>
+                    <div><span>Last seen</span><b>07.12.2026 01:39 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-2080" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">RU7B02</div>
+                    <div class="meta">ICAO 4677E7 · REG TWR · TYPE TWR</div>
+                </div>
+                <div class="alt-badge unknown">-</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>- kt</b></div>
+                    <div><span>Track</span><b>-°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>07.12.2026 01:38 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/TWR" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -319,36 +343,30 @@ footer {
             </a>
         </article>
         
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">RU7B02</div>
-                    <div class="meta">ICAO 4677E7 · REG TWR · TYPE TWR</div>
-                </div>
-                <div class="alt-badge unknown">-</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>- kt</b></div>
-                    <div><span>Track</span><b>-°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>07.12.2026 00:37 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/TWR" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
     </div>
 </section>
 
 <section>
     <h2>Latest ACARS messages</h2>
     <div class="acars-grid">
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">CZ2518</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-2080 · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">07.12.2026 01:35 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label 18 · Msg M13A · Level -27.3 dB
+            </div>
+
+            <div class="acars-text">POX,CSG2518   ,07DEC26,013555,EGPK,ZGGG,N061.76,E0026.83,369, 650,827,  70.0, -32.4,046,-54.0,103755, 32880,</div>
+        </article>
         
         <article class="acars-card">
             <div class="acars-head">
@@ -548,30 +566,12 @@ footer {
             <div class="acars-text">No text</div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">N70486</div>
-                    <div class="acars-meta">
-                        ACARS · Tail OH-ATJ · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">06.12.2026 12:20 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label _d · Msg S07A · Level -28.1 dB
-            </div>
-
-            <div class="acars-text">No text</div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [];
+const aircraft = [{"hex": "7807BB", "flight": "CSG2518", "lat": 61.012667, "lon": 2.113833, "alt": 37000, "speed": 498.0, "last_seen": "07.12.2026 01:39 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
