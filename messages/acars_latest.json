@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "07.12.2026 20:05 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5941",
-      "freq": 131.725,
-      "level": -27.7,
-      "label": "_d",
-      "msgno": "S20A",
-      "text": "No text"
-    },
-    {
-      "time": "07.12.2026 20:08 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5941",
-      "freq": 131.725,
-      "level": -27.0,
-      "label": "H1",
-      "msgno": "C99A",
-      "text": ".1/WRN/WN2612072008  345800506NAV GPS 1 FAULT"
-    },
-    {
       "time": "07.12.2026 20:08 UTC",
       "source": "ACARS",
       "flight": "MU0290",
@@ -329,6 +307,28 @@
       "label": "16",
       "msgno": "M81A",
       "text": "POSA1N61840E 26977,AGIVU  ,063919,340,NISIX  ,072642,-48, 20, 248,833"
+    },
+    {
+      "time": "08.12.2026 07:19 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-222H",
+      "freq": 131.825,
+      "level": -34.4,
+      "label": "B9",
+      "msgno": "L09A",
+      "text": "/EDDF.TI2/046EDDFA3A23"
+    },
+    {
+      "time": "08.12.2026 07:19 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-222H",
+      "freq": 131.825,
+      "level": -35.2,
+      "label": "_d",
+      "msgno": "S87A",
+      "text": "No text"
     }
   ]
 }
