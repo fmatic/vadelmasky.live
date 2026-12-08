@@ -237,12 +237,12 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">16</div>
+        <div class="value">17</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
     <div class="card">
-        <div class="value">1</div>
+        <div class="value">2</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">08.12.2026 05:24 UTC</div>
+        <div class="value">08.12.2026 05:29 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -277,7 +277,7 @@ footer {
                     <div class="flight">FIN448</div>
                     <div class="meta">ICAO 461F69 · REG OH-LXH · TYPE A320</div>
                 </div>
-                <div class="alt-badge high">25275 ft</div>
+                <div class="alt-badge mid">20650 ft</div>
             </div>
 
             <div class="aircraft-body">
@@ -286,11 +286,35 @@ footer {
                     <div><span>Speed</span><b>472.0 kt</b></div>
                     <div><span>Track</span><b>181.23°</b></div>
                     <div><span>Position</span><b>61.6912, 25.2985</b></div>
-                    <div><span>Last seen</span><b>08.12.2026 05:24 UTC</b></div>
+                    <div><span>Last seen</span><b>08.12.2026 05:29 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LXH" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">Unknown</div>
+                    <div class="meta">ICAO 472601 · REG HA-FAI · TYPE E120</div>
+                </div>
+                <div class="alt-badge mid">18000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>- kt</b></div>
+                    <div><span>Track</span><b>-°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>08.12.2026 05:29 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/HA-FAI" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -310,7 +334,7 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>08.12.2026 05:22 UTC</b></div>
+                    <div><span>Last seen</span><b>08.12.2026 05:28 UTC</b></div>
                 </div>
             </div>
 
@@ -887,7 +911,7 @@ KIITOS TIEDOSTA.</div>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "461F69", "flight": "FIN448", "lat": 61.691208, "lon": 25.298473, "alt": 25275, "speed": 472.0, "last_seen": "08.12.2026 05:24 UTC"}, {"hex": "467894", "flight": "T45", "lat": 61.37883, "lon": 25.380086, "alt": 18000, "speed": 278.1, "last_seen": "08.12.2026 05:10 UTC"}, {"hex": "4601F9", "flight": "FIN8KH", "lat": 61.413574, "lon": 25.41748, "alt": 18000, "speed": 305.8, "last_seen": "08.12.2026 04:16 UTC"}, {"hex": "4601F6", "flight": "FIN9D", "lat": 60.747505, "lon": 25.501426, "alt": 17825, "speed": 284.4, "last_seen": "08.12.2026 04:11 UTC"}];
+const aircraft = [{"hex": "461F69", "flight": "FIN448", "lat": 61.691208, "lon": 25.298473, "alt": 20650, "speed": 472.0, "last_seen": "08.12.2026 05:29 UTC"}, {"hex": "467894", "flight": "T45", "lat": 61.37883, "lon": 25.380086, "alt": 18000, "speed": 278.1, "last_seen": "08.12.2026 05:10 UTC"}, {"hex": "4601F9", "flight": "FIN8KH", "lat": 61.413574, "lon": 25.41748, "alt": 18000, "speed": 305.8, "last_seen": "08.12.2026 04:16 UTC"}, {"hex": "4601F6", "flight": "FIN9D", "lat": 60.747505, "lon": 25.501426, "alt": 17825, "speed": 284.4, "last_seen": "08.12.2026 04:11 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
