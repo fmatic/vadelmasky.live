@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">2</div>
+        <div class="value">1</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">08.12.2026 04:09 UTC</div>
+        <div class="value">08.12.2026 04:14 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -274,43 +274,19 @@ footer {
         <article class="aircraft-card">
             <div class="aircraft-top">
                 <div>
-                    <div class="flight">FIN9D</div>
-                    <div class="meta">ICAO 4601F6 · REG OH-ATI · TYPE AT75</div>
-                </div>
-                <div class="alt-badge mid">17825 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>315.5 kt</b></div>
-                    <div><span>Track</span><b>200.79°</b></div>
-                    <div><span>Position</span><b>60.8615, 25.6073</b></div>
-                    <div><span>Last seen</span><b>08.12.2026 04:09 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATI" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
                     <div class="flight">FIN8KH</div>
                     <div class="meta">ICAO 4601F9 · REG OH-ATL · TYPE AT75</div>
                 </div>
-                <div class="alt-badge mid">16850 ft</div>
+                <div class="alt-badge mid">18000 ft</div>
             </div>
 
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>233.8 kt</b></div>
-                    <div><span>Track</span><b>190.35°</b></div>
-                    <div><span>Position</span><b>61.8828, 25.5806</b></div>
-                    <div><span>Last seen</span><b>08.12.2026 04:09 UTC</b></div>
+                    <div><span>Speed</span><b>304.6 kt</b></div>
+                    <div><span>Track</span><b>188.87°</b></div>
+                    <div><span>Position</span><b>61.5054, 25.4470</b></div>
+                    <div><span>Last seen</span><b>08.12.2026 04:14 UTC</b></div>
                 </div>
             </div>
 
@@ -334,11 +310,35 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>08.12.2026 03:50 UTC</b></div>
+                    <div><span>Last seen</span><b>08.12.2026 04:12 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/TWR" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN9D</div>
+                    <div class="meta">ICAO 4601F6 · REG OH-ATI · TYPE AT75</div>
+                </div>
+                <div class="alt-badge mid">17825 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>284.4 kt</b></div>
+                    <div><span>Track</span><b>206.29°</b></div>
+                    <div><span>Position</span><b>60.7475, 25.5014</b></div>
+                    <div><span>Last seen</span><b>08.12.2026 04:11 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATI" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -791,7 +791,7 @@ KIITOS TIEDOSTA.</div>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F6", "flight": "FIN9D", "lat": 60.861511, "lon": 25.607267, "alt": 17825, "speed": 315.5, "last_seen": "08.12.2026 04:09 UTC"}, {"hex": "4601F9", "flight": "FIN8KH", "lat": 61.882828, "lon": 25.580586, "alt": 16850, "speed": 233.8, "last_seen": "08.12.2026 04:09 UTC"}];
+const aircraft = [{"hex": "4601F9", "flight": "FIN8KH", "lat": 61.505356, "lon": 25.446984, "alt": 18000, "speed": 304.6, "last_seen": "08.12.2026 04:14 UTC"}, {"hex": "4601F6", "flight": "FIN9D", "lat": 60.747505, "lon": 25.501426, "alt": 17825, "speed": 284.4, "last_seen": "08.12.2026 04:11 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
