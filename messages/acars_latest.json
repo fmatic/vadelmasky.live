@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "07.12.2026 20:08 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5941",
-      "freq": 131.725,
-      "level": -28.4,
-      "label": "H1",
-      "msgno": "C01A",
-      "text": ".1/WRN/WN2612072008  345801006NAV GPS 2 FAULT"
-    },
-    {
-      "time": "07.12.2026 20:09 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5941",
-      "freq": 131.725,
-      "level": -26.6,
-      "label": "H1",
-      "msgno": "C02A",
-      "text": ".1/FLR/FR2612072008  34361606MMR1   1,IR3,IR1,IR2,AFS,MMR2,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
-    },
-    {
-      "time": "07.12.2026 20:17 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5941",
-      "freq": 131.725,
-      "level": -39.4,
-      "label": "11",
-      "msgno": "M73A",
-      "text": "POS\r\nCAS 269,LAT N 62.295,LON E 29.383,ALT 34995,FOB 121520,UTC 201705,PD ----.--,WD 281,WS   24,TAT - 21"
-    },
-    {
       "time": "07.12.2026 20:25 UTC",
       "source": "ACARS",
       "flight": "MU0708",
@@ -329,6 +296,39 @@
       "label": "_d",
       "msgno": "S87A",
       "text": "No text"
+    },
+    {
+      "time": "08.12.2026 07:20 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-222H",
+      "freq": 131.825,
+      "level": -32.1,
+      "label": "_d",
+      "msgno": "S88A",
+      "text": "No text"
+    },
+    {
+      "time": "08.12.2026 07:20 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-222H",
+      "freq": 131.825,
+      "level": -33.7,
+      "label": "H1",
+      "msgno": "O36A",
+      "text": "SB0122BA_B-222H  ZSPDEDDF356\r\n 61865 0274470720 34004-480348021010PSZ009011"
+    },
+    {
+      "time": "08.12.2026 07:22 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-222H",
+      "freq": 131.825,
+      "level": -31.1,
+      "label": "16",
+      "msgno": "M21A",
+      "text": "POSA1N61754E 27077,AGAMO  ,070429,340,SALLO  ,083427,-48, 20, 260,834"
     }
   ]
 }
