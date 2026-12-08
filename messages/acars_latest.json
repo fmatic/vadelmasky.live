@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "08.12.2026 03:56 UTC",
-      "source": "ACARS",
-      "flight": "N70376",
-      "tail": "OH-ATI",
-      "freq": 131.825,
-      "level": -30.6,
-      "label": "_d",
-      "msgno": "S24A",
-      "text": "No text"
-    },
-    {
-      "time": "08.12.2026 04:16 UTC",
-      "source": "ACARS",
-      "flight": "CA3157",
-      "tail": "B-6090",
-      "freq": 131.825,
-      "level": -29.4,
-      "label": "Q0",
-      "msgno": "S52A",
-      "text": "No text"
-    },
-    {
       "time": "08.12.2026 06:04 UTC",
       "source": "ACARS",
       "flight": "CA3035",
@@ -329,6 +307,28 @@
       "label": "81",
       "msgno": "M74A",
       "text": "FREE\r\nFL380EXIT EDTOETA 1512ZLDG FUEL 9.8T"
+    },
+    {
+      "time": "08.12.2026 12:40 UTC",
+      "source": "ACARS",
+      "flight": "JD0671",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -33.4,
+      "label": "14",
+      "msgno": "M75A",
+      "text": "POS\r\n08DEC,1240,258,38005,N 61.894,E 24.818,35895,  33,214"
+    },
+    {
+      "time": "08.12.2026 12:42 UTC",
+      "source": "ACARS",
+      "flight": "CK0205",
+      "tail": "B-222V",
+      "freq": 131.825,
+      "level": -28.7,
+      "label": "16",
+      "msgno": "M89A",
+      "text": "POSA1N61821E 27118,AGIVU  ,123104,340,NISIX  ,131142,-50, 30, 261,830"
     }
   ]
 }
