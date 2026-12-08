@@ -237,7 +237,7 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">12</div>
+        <div class="value">13</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">08.12.2026 04:14 UTC</div>
+        <div class="value">08.12.2026 04:19 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -274,23 +274,23 @@ footer {
         <article class="aircraft-card">
             <div class="aircraft-top">
                 <div>
-                    <div class="flight">FIN8KH</div>
-                    <div class="meta">ICAO 4601F9 · REG OH-ATL · TYPE AT75</div>
+                    <div class="flight">CAO3157</div>
+                    <div class="meta">ICAO 780092 · REG B-6090 · TYPE A332</div>
                 </div>
-                <div class="alt-badge mid">18000 ft</div>
+                <div class="alt-badge high">38000 ft</div>
             </div>
 
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>304.6 kt</b></div>
-                    <div><span>Track</span><b>188.87°</b></div>
-                    <div><span>Position</span><b>61.5054, 25.4470</b></div>
-                    <div><span>Last seen</span><b>08.12.2026 04:14 UTC</b></div>
+                    <div><span>Speed</span><b>- kt</b></div>
+                    <div><span>Track</span><b>-°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>08.12.2026 04:19 UTC</b></div>
                 </div>
             </div>
 
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATL" target="_blank" rel="noopener">
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-6090" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -310,11 +310,35 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>08.12.2026 04:12 UTC</b></div>
+                    <div><span>Last seen</span><b>08.12.2026 04:17 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/TWR" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN8KH</div>
+                    <div class="meta">ICAO 4601F9 · REG OH-ATL · TYPE AT75</div>
+                </div>
+                <div class="alt-badge mid">18000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>305.8 kt</b></div>
+                    <div><span>Track</span><b>189.03°</b></div>
+                    <div><span>Position</span><b>61.4136, 25.4175</b></div>
+                    <div><span>Last seen</span><b>08.12.2026 04:16 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATL" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -569,6 +593,24 @@ footer {
         <article class="acars-card">
             <div class="acars-head">
                 <div>
+                    <div class="acars-flight">CA3157</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-6090 · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">08.12.2026 04:16 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label Q0 · Msg S52A · Level -29.4 dB
+            </div>
+
+            <div class="acars-text">No text</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
                     <div class="acars-flight">N70376</div>
                     <div class="acars-meta">
                         ACARS · Tail OH-ATI · 131.825 MHz
@@ -768,30 +810,12 @@ KIITOS TIEDOSTA.</div>
             <div class="acars-text">0EV035440V</div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">N70376</div>
-                    <div class="acars-meta">
-                        ACARS · Tail OH-ATI · 131.725 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">08.12.2026 03:54 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label Q0 · Msg M02A · Level -42.0 dB
-            </div>
-
-            <div class="acars-text">No text</div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F9", "flight": "FIN8KH", "lat": 61.505356, "lon": 25.446984, "alt": 18000, "speed": 304.6, "last_seen": "08.12.2026 04:14 UTC"}, {"hex": "4601F6", "flight": "FIN9D", "lat": 60.747505, "lon": 25.501426, "alt": 17825, "speed": 284.4, "last_seen": "08.12.2026 04:11 UTC"}];
+const aircraft = [{"hex": "4601F9", "flight": "FIN8KH", "lat": 61.413574, "lon": 25.41748, "alt": 18000, "speed": 305.8, "last_seen": "08.12.2026 04:16 UTC"}, {"hex": "4601F6", "flight": "FIN9D", "lat": 60.747505, "lon": 25.501426, "alt": 17825, "speed": 284.4, "last_seen": "08.12.2026 04:11 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
