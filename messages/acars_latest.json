@@ -1,72 +1,6 @@
 {
   "messages": [
     {
-      "time": "09.12.2026 03:25 UTC",
-      "source": "ACARS",
-      "flight": "HO1661",
-      "tail": "B-20D1",
-      "freq": 131.825,
-      "level": -29.0,
-      "label": "Q0",
-      "msgno": "S89A",
-      "text": "No text"
-    },
-    {
-      "time": "09.12.2026 03:25 UTC",
-      "source": "ACARS",
-      "flight": "HO1661",
-      "tail": "B-20D1",
-      "freq": 131.825,
-      "level": -30.1,
-      "label": "SA",
-      "msgno": "S90A",
-      "text": "0EV032534VS/"
-    },
-    {
-      "time": "09.12.2026 03:27 UTC",
-      "source": "ACARS",
-      "flight": "HO1661",
-      "tail": "B-20D1",
-      "freq": 131.825,
-      "level": -26.9,
-      "label": "H1",
-      "msgno": "D03A",
-      "text": "<ENG>   091226 032706 COPY NO: 405\r\n 91.4 104.4  766.7    79.43  99.53 15.34  6179 0.13  0.15   1.00  0.20\r\n 91.4 104.4  773.1    84.44  95.73 15.43  6251 0.05  0.09   2.00  0.13\r\n58899.3  0.00\r\n59347.7  0."
-    },
-    {
-      "time": "09.12.2026 03:27 UTC",
-      "source": "ACARS",
-      "flight": "HO1661",
-      "tail": "B-20D1",
-      "freq": 131.825,
-      "level": -29.9,
-      "label": "H1",
-      "msgno": "D03B",
-      "text": "<ENG>   091226 032706 COPY NO: 405\r\n 91.4 104.4  766.7    79.43  99.53 15.34  6179 0.13  0.15   1.00  0.20\r\n 91.4 104.4  773.1    84.44  95.73 15.43  6251 0.05  0.09   2.00  0.13\r\n58899.3  0.00\r\n59347.7  0.00"
-    },
-    {
-      "time": "09.12.2026 03:27 UTC",
-      "source": "ACARS",
-      "flight": "HO1661",
-      "tail": "B-20D1",
-      "freq": 131.825,
-      "level": -26.7,
-      "label": "5V",
-      "msgno": "S91A",
-      "text": "No text"
-    },
-    {
-      "time": "09.12.2026 03:27 UTC",
-      "source": "ACARS",
-      "flight": "HO1661",
-      "tail": "B-20D1",
-      "freq": 131.725,
-      "level": -42.9,
-      "label": "5V",
-      "msgno": "S91A",
-      "text": "No text"
-    },
-    {
       "time": "09.12.2026 03:28 UTC",
       "source": "ACARS",
       "flight": "HO1661",
@@ -328,6 +262,72 @@
       "level": -34.3,
       "label": "5V",
       "msgno": "S31A",
+      "text": "No text"
+    },
+    {
+      "time": "09.12.2026 04:00 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATO",
+      "freq": 131.825,
+      "level": -29.6,
+      "label": "Q0",
+      "msgno": "S00A",
+      "text": "No text"
+    },
+    {
+      "time": "09.12.2026 04:01 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATO",
+      "freq": 131.825,
+      "level": -25.0,
+      "label": "Q0",
+      "msgno": "S00A",
+      "text": "No text"
+    },
+    {
+      "time": "09.12.2026 04:01 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATO",
+      "freq": 131.825,
+      "level": -21.6,
+      "label": "H1",
+      "msgno": "D00A",
+      "text": "A15/ATR7250015,1,1/A1G-METER,REPORT/B1DATE,GMT,FLT/B2DEC08,2323,0289/C1GMT,ACC/C22243,.0.62,FLT/C32243,.1.47,FLT/C42321,.1.23,GND/D1VERT,ACC,.,VALID/E1LONG,ACC,.,VALID/F1LAT,ACC,.,VALID/"
+    },
+    {
+      "time": "09.12.2026 04:01 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATO",
+      "freq": 131.825,
+      "level": -25.9,
+      "label": "H1",
+      "msgno": "D01A",
+      "text": "A24/ATR7250024,1,1/A1INSTANT,FLIGHT,CMC,REPORT/B1DATE,GMT,FLT/B2DEC08,2321,0289/C1/C223.21.15,MC/C323.21.15,ENG/C4ENG,1,LO,PITCH/C5MFC1B.1UA1.,.,PIN,AC-05A/C6CHK,PEC,FAULT,CODES/C723.21.15,MC/C823.21.15,ENG"
+    },
+    {
+      "time": "09.12.2026 04:02 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATO",
+      "freq": 131.825,
+      "level": -29.4,
+      "label": "H1",
+      "msgno": "D01B",
+      "text": "A24/ATR7250024,1,1/A1INSTANT,FLIGHT,CMC,REPORT/B1DATE,GMT,FLT/B2DEC08,2321,0289/C1/C223.21.15,MC/C323.21.15,ENG/C4ENG,1,LO,PITCH/C5MFC1B.1UA1.,.,PIN,AC-05A/C6CHK,PEC,FAULT,CODES/C723.21.15,MC/C823.21.15,ENG/C9ENG,2,LO,PITCH/C0MFC1B.1UA1.,.,PIN,AC-05B/D1CHK,PEC,FAULT,CODES,/"
+    },
+    {
+      "time": "09.12.2026 04:04 UTC",
+      "source": "ACARS",
+      "flight": "N70290",
+      "tail": "OH-ATO",
+      "freq": 131.825,
+      "level": -30.2,
+      "label": "5V",
+      "msgno": "S01A",
       "text": "No text"
     }
   ]
