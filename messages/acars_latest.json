@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "09.12.2026 03:52 UTC",
-      "source": "ACARS",
-      "flight": "N7EFKU",
-      "tail": "OH-ATK",
-      "freq": 131.825,
-      "level": -38.2,
-      "label": "H1",
-      "msgno": "D01B",
-      "text": "A02/ATR7250002,1,1/A1ATR72,PW127F,REPORT02/B1RT,RC,RV,MODE,AC/B2.ENG,SCR,A,2,009/C1FLT,DATE,GMT,TYP/C20376,091226,0351,09/D1ENGINE,S.N/D2ESN1,ED2134/D3ESN2,EB0310/E1IAS,ALT,TAT/E2215,.17990,-023/F1TORQ,NP,NL/F2079.9,082.0,095.4/F3079.9,082.0,095.4/G1NH,ITT,FF,IG/G2095.8,0675.2,365,0082/G3097.3,0668.5,384,0070/H1HPL,HPR,N.H,ACL,ACR/H21,1,1,0,0/I1WGT/I220.75/**.,EOT,...,/"
-    },
-    {
-      "time": "09.12.2026 03:53 UTC",
-      "source": "ACARS",
-      "flight": "N7EFKU",
-      "tail": "OH-ATK",
-      "freq": 131.825,
-      "level": -33.5,
-      "label": "B9",
-      "msgno": "L02A",
-      "text": "/EFHK.TI2/024EFHKAFE13"
-    },
-    {
       "time": "09.12.2026 03:53 UTC",
       "source": "ACARS",
       "flight": "N7EFKU",
@@ -329,6 +307,28 @@
       "label": "5V",
       "msgno": "S79A",
       "text": "No text"
+    },
+    {
+      "time": "09.12.2026 06:02 UTC",
+      "source": "ACARS",
+      "flight": "CZ2517",
+      "tail": "B-2072",
+      "freq": 131.825,
+      "level": -37.5,
+      "label": "18",
+      "msgno": "M79A",
+      "text": "POX,CSG2517   ,09DEC26,060727,ZUCK,EGPK,N061.47,E0027.72,339, 339,829,-113.1,  15.2,063,-58.1,084427, 36320,"
+    },
+    {
+      "time": "09.12.2026 06:04 UTC",
+      "source": "ACARS",
+      "flight": "CZ2517",
+      "tail": "B-2072",
+      "freq": 131.825,
+      "level": -33.3,
+      "label": "SA",
+      "msgno": "S74A",
+      "text": "0LS060929V"
     }
   ]
 }
