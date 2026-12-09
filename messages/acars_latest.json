@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "09.12.2026 05:55 UTC",
-      "source": "ACARS",
-      "flight": "N70361",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -40.8,
-      "label": "5V",
-      "msgno": "S79A",
-      "text": "No text"
-    },
-    {
-      "time": "09.12.2026 06:02 UTC",
-      "source": "ACARS",
-      "flight": "CZ2517",
-      "tail": "B-2072",
-      "freq": 131.825,
-      "level": -37.5,
-      "label": "18",
-      "msgno": "M79A",
-      "text": "POX,CSG2517   ,09DEC26,060727,ZUCK,EGPK,N061.47,E0027.72,339, 339,829,-113.1,  15.2,063,-58.1,084427, 36320,"
-    },
-    {
       "time": "09.12.2026 06:04 UTC",
       "source": "ACARS",
       "flight": "CZ2517",
@@ -329,6 +307,28 @@
       "label": "10",
       "msgno": "M69A",
       "text": "POS050949,N 61.518,E 26.489,1203,489750,,,36001,42400"
+    },
+    {
+      "time": "09.12.2026 10:07 UTC",
+      "source": "ACARS",
+      "flight": "N70413",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -25.7,
+      "label": "Q0",
+      "msgno": "M02A",
+      "text": "No text"
+    },
+    {
+      "time": "09.12.2026 10:07 UTC",
+      "source": "ACARS",
+      "flight": "N70413",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -24.5,
+      "label": "SA",
+      "msgno": "S30A",
+      "text": "0EV100721V"
     }
   ]
 }
