@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "09.12.2026 05:51 UTC",
-      "source": "ACARS",
-      "flight": "N70361",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -33.4,
-      "label": "_d",
-      "msgno": "S70A",
-      "text": "No text"
-    },
-    {
-      "time": "09.12.2026 05:51 UTC",
-      "source": "ACARS",
-      "flight": "N70361",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -31.7,
-      "label": "_d",
-      "msgno": "S71A",
-      "text": "No text"
-    },
-    {
       "time": "09.12.2026 05:52 UTC",
       "source": "ACARS",
       "flight": "N70361",
@@ -329,6 +307,28 @@
       "label": "H1",
       "msgno": "D08B",
       "text": "A02/ATR7250002,1,1/A1ATR72,PW127F,REPORT02/B1RT,RC,RV,MODE,AC/B2.ENG,SCR,A,2,009/C1FLT,DATE,GMT,TYP/C20362,091226,0653,09/D1ENGINE,S.N/D2ESN1,ED1499/D3ESN2,ED2152/E1IAS,ALT,TAT/E2216,.18002,-022/F1TORQ,NP,NL/F2079.7,082.0,095.4/F3079.6,082.0,094.5/G1NH,ITT,FF,IG/G2096.9,0670.4,376,0077/G3095.6,0650.1,358,0067/H1HPL,HPR,N.H,ACL,ACR/H21,1,1,0,0/I1WGT/I220.28/**.,EOT,...,/"
+    },
+    {
+      "time": "09.12.2026 06:55 UTC",
+      "source": "ACARS",
+      "flight": "CK0203",
+      "tail": "B-220E",
+      "freq": 131.825,
+      "level": -29.6,
+      "label": "16",
+      "msgno": "M82A",
+      "text": "POSA1N61919E 27221,AGIVU  ,064043,320,NISIX  ,072441,-59, 89, 299,826"
+    },
+    {
+      "time": "09.12.2026 06:56 UTC",
+      "source": "ACARS",
+      "flight": "N70362",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -25.6,
+      "label": "5V",
+      "msgno": "S97A",
+      "text": "No text"
     }
   ]
 }
