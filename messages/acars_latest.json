@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "10.12.2026 15:06 UTC",
-      "source": "ACARS",
-      "flight": "MU0216",
-      "tail": "B-5937",
-      "freq": 131.725,
-      "level": -27.5,
-      "label": "11",
-      "msgno": "M24A",
-      "text": "POS\r\nCAS 277,LAT N 61.944,LON E 26.976,ALT 35003,FOB 124240,UTC 150655,PD ----.--,WD 169,WS   17,TAT - 35"
-    },
-    {
       "time": "10.12.2026 15:07 UTC",
       "source": "ACARS",
       "flight": "CK0216",
@@ -329,6 +318,17 @@
       "label": "_d",
       "msgno": "S65A",
       "text": "No text"
+    },
+    {
+      "time": "10.12.2026 20:18 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -42.8,
+      "label": "SA",
+      "msgno": "S60A",
+      "text": "0LS201855V"
     }
   ]
 }
