@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "10.12.2026 04:04 UTC",
-      "source": "ACARS",
-      "flight": "N70290",
-      "tail": "OH-ATL",
-      "freq": 131.825,
-      "level": -24.8,
-      "label": "5V",
-      "msgno": "S01A",
-      "text": "No text"
-    },
-    {
       "time": "10.12.2026 04:18 UTC",
       "source": "ACARS",
       "flight": "CA3055",
@@ -329,6 +318,17 @@
       "label": "SA",
       "msgno": "S52A",
       "text": "0EV122935V"
+    },
+    {
+      "time": "10.12.2026 15:02 UTC",
+      "source": "ACARS",
+      "flight": "MU0216",
+      "tail": "B-5937",
+      "freq": 131.725,
+      "level": -31.0,
+      "label": "11",
+      "msgno": "M22A",
+      "text": "POS\r\nCAS 275,LAT N 61.749,LON E 25.960,ALT 35004,FOB 125360,UTC 150255,PD ----.--,WD 181,WS   25,TAT - 34"
     }
   ]
 }
