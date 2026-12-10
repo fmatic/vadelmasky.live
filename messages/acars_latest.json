@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "09.12.2026 14:09 UTC",
-      "source": "ACARS",
-      "flight": "CZ2518",
-      "tail": "B-2072",
-      "freq": 131.825,
-      "level": -40.8,
-      "label": "H1",
-      "msgno": "O74B",
-      "text": "SS0340C_ 10\r\nB-2072  CSG251EGPKZGGG091226140940ER\r\n27237019834-3338196213107BCG00A31A\r\n803610125 290091226 140938\r\n64)6))74) 2))\r\n67)6))57) 2))\r\n10000000000001111\r\n  37018\r\n  3699)12 06N3276)16.)\r\n  3699)12 06N3276)16.)\r\n091226140940\r\n091226140940\r\n091226140940"
-    },
-    {
-      "time": "09.12.2026 14:10 UTC",
-      "source": "ACARS",
-      "flight": "CZ2518",
-      "tail": "B-2072",
-      "freq": 131.825,
-      "level": -43.2,
-      "label": "_d",
-      "msgno": "S04A",
-      "text": "No text"
-    },
-    {
       "time": "09.12.2026 14:10 UTC",
       "source": "ACARS",
       "flight": "CZ2518",
@@ -329,6 +307,28 @@
       "label": "B0",
       "msgno": "L47A",
       "text": "/EFES.AFN/FMHEVA071,B-16708,8990D7,032402/FPON61105E027130,1/FCOADS,01/FCOATC,01F62B"
+    },
+    {
+      "time": "10.12.2026 03:26 UTC",
+      "source": "ACARS",
+      "flight": "BR0071",
+      "tail": "B-16708",
+      "freq": 131.725,
+      "level": -37.2,
+      "label": "H1",
+      "msgno": "O80A",
+      "text": "SB0122BA_B-16708 RCTPEDDM886\r\n 60900 0268260326 36000-660295017010YY,008010"
+    },
+    {
+      "time": "10.12.2026 03:27 UTC",
+      "source": "ACARS",
+      "flight": "MU0215",
+      "tail": "B-5937",
+      "freq": 131.725,
+      "level": -34.8,
+      "label": "11",
+      "msgno": "M65A",
+      "text": "POS\r\nCAS 267,LAT N 62.290,LON E 26.602,ALT 34002,FOB 54720,UTC 032659,PD ----.--,WD 243,WS   13,TAT - 40"
     }
   ]
 }
