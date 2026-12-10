@@ -1,83 +1,6 @@
 {
   "messages": [
     {
-      "time": "10.12.2026 15:07 UTC",
-      "source": "ACARS",
-      "flight": "CK0216",
-      "tail": "B-22A2",
-      "freq": 131.825,
-      "level": -37.0,
-      "label": "H1",
-      "msgno": "O15B",
-      "text": "\n      ) 0 02N    )16.)\r\n101226150730\r\n111111111111\r\n111111111111"
-    },
-    {
-      "time": "10.12.2026 15:08 UTC",
-      "source": "ACARS",
-      "flight": "CK0216",
-      "tail": "B-22A2",
-      "freq": 131.825,
-      "level": -40.6,
-      "label": "_d",
-      "msgno": "S86A",
-      "text": "No text"
-    },
-    {
-      "time": "10.12.2026 15:08 UTC",
-      "source": "ACARS",
-      "flight": "CK0216",
-      "tail": "B-22A2",
-      "freq": 131.825,
-      "level": -40.6,
-      "label": "_d",
-      "msgno": "S86A",
-      "text": "No text"
-    },
-    {
-      "time": "10.12.2026 15:21 UTC",
-      "source": "ACARS",
-      "flight": "CA1043",
-      "tail": "B-2091",
-      "freq": 131.825,
-      "level": -35.7,
-      "label": "H1",
-      "msgno": "O52A",
-      "text": "SB0122BA_B-2091  ZSPDEHAM231\r\n 61821 0280721525 34004-630171028010NXW011012"
-    },
-    {
-      "time": "10.12.2026 15:23 UTC",
-      "source": "ACARS",
-      "flight": "CA1043",
-      "tail": "B-2091",
-      "freq": 131.825,
-      "level": -37.2,
-      "label": "10",
-      "msgno": "M71A",
-      "text": "POS101528, N 6173,E 2753,832,289,17389,  29,33998, 256,-338,-626,7"
-    },
-    {
-      "time": "10.12.2026 15:23 UTC",
-      "source": "ACARS",
-      "flight": "CA1043",
-      "tail": "B-2091",
-      "freq": 131.825,
-      "level": -37.3,
-      "label": "10",
-      "msgno": "M71A",
-      "text": "POS101528, N 6173,E 2753,832,289,17389,  29,33998, 256,-338,-626,7"
-    },
-    {
-      "time": "10.12.2026 15:23 UTC",
-      "source": "ACARS",
-      "flight": "CA1043",
-      "tail": "B-2091",
-      "freq": 131.825,
-      "level": -34.5,
-      "label": "H1",
-      "msgno": "E13A",
-      "text": "FUQ,R,25.6,93.0,-29,C,0.803,METRIC UNITS,106,,1506,,0,,1499,,106,,1500,,0,,1500,,101,,1506,,0,,1499,,103,,1500,,0,,1500,,94,,1506,,0,,1499,,94,,1500,,0,,1500,,87,,1506,,0,,1499,,89,,1500,,0,,1500,,88,,1514,"
-    },
-    {
       "time": "10.12.2026 15:23 UTC",
       "source": "ACARS",
       "flight": "CA1043",
@@ -329,6 +252,83 @@
       "label": "SA",
       "msgno": "S60A",
       "text": "0LS201855V"
+    },
+    {
+      "time": "10.12.2026 20:25 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -32.4,
+      "label": "_d",
+      "msgno": "S63A",
+      "text": "No text"
+    },
+    {
+      "time": "10.12.2026 20:25 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -33.0,
+      "label": "_d",
+      "msgno": "S64A",
+      "text": "No text"
+    },
+    {
+      "time": "10.12.2026 20:25 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -34.5,
+      "label": "SA",
+      "msgno": "S65A",
+      "text": "0LS202556V"
+    },
+    {
+      "time": "10.12.2026 20:27 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -33.1,
+      "label": "H1",
+      "msgno": "C23A",
+      "text": ".1/WRN/WN2612102027  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "10.12.2026 20:28 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -30.9,
+      "label": "H1",
+      "msgno": "C24A",
+      "text": ".1/FLR/FR2612102027  34361606MMR2   1,IR2,IR1,IR3,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
+    },
+    {
+      "time": "10.12.2026 20:29 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -29.4,
+      "label": "11",
+      "msgno": "M33A",
+      "text": "POS\r\nCAS 276,LAT N 61.756,LON E 27.881,ALT 35006,FOB 125600,UTC 202914,PD ----.--,WD 152,WS   29,TAT - 35"
+    },
+    {
+      "time": "10.12.2026 20:29 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -31.5,
+      "label": "H1",
+      "msgno": "C25A",
+      "text": ".1/WRN/WN2612102029  345800506NAV GPS 1 FAULT"
     }
   ]
 }
