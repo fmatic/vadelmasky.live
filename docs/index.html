@@ -237,12 +237,12 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">59</div>
+        <div class="value">60</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
     <div class="card">
-        <div class="value">0</div>
+        <div class="value">1</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">11.12.2026 18:54 UTC</div>
+        <div class="value">11.12.2026 18:59 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,30 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">Unknown</div>
+                    <div class="meta">ICAO 490D88 · REG CS-CLH · TYPE CL60</div>
+                </div>
+                <div class="alt-badge high">36950 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>424.0 kt</b></div>
+                    <div><span>Track</span><b>187.21°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>11.12.2026 18:59 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/CS-CLH" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -1447,36 +1471,31 @@ footer {
             </a>
         </article>
         
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">FIN5ZR</div>
-                    <div class="meta">ICAO 461FAA · REG OH-LZU · TYPE A321</div>
-                </div>
-                <div class="alt-badge high">26300 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>380.0 kt</b></div>
-                    <div><span>Track</span><b>188.61°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>11.12.2026 09:00 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZU" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
     </div>
 </section>
 
 <section>
     <h2>Latest ACARS messages</h2>
     <div class="acars-grid">
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">MU0230</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-5937 · 131.725 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">11.12.2026 18:57 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label 11 · Msg M03A · Level -39.2 dB
+            </div>
+
+            <div class="acars-text">POS
+CAS 272,LAT N 62.066,LON E 28.702,ALT 35003,FOB 122360,UTC 185717,PD ----.--,WD 206,WS   33,TAT - 37</div>
+        </article>
         
         <article class="acars-card">
             <div class="acars-head">
@@ -1672,24 +1691,6 @@ CAS 272,LAT N 61.567,LON E 26.740,ALT 35004,FOB 123760,UTC 184916,PD ----.--,WD 
 
             <div class="acars-meta">
                 Label H1 · Msg D19A · Level -16.3 dB
-            </div>
-
-            <div class="acars-text">A24/ATR7250024,1,1/A1INSTANT,FLIGHT,CMC,REPORT/B1DATE,GMT,FLT/B2DEC11,1335,0285/C1/C213.30.42,MC/C313.30.42,ANTI,ICING/C4ICE,DETECTED/C5MFC1B.2B.1UA1.2./C6ICE,DETECTED,WHILE/C7D.ICE,SYSTEM,IS,OFF/</div>
-        </article>
-        
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">N70285</div>
-                    <div class="acars-meta">
-                        ACARS · Tail OH-ATH · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">11.12.2026 13:36 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label H1 · Msg D19A · Level -24.9 dB
             </div>
 
             <div class="acars-text">A24/ATR7250024,1,1/A1INSTANT,FLIGHT,CMC,REPORT/B1DATE,GMT,FLT/B2DEC11,1335,0285/C1/C213.30.42,MC/C313.30.42,ANTI,ICING/C4ICE,DETECTED/C5MFC1B.2B.1UA1.2./C6ICE,DETECTED,WHILE/C7D.ICE,SYSTEM,IS,OFF/</div>
