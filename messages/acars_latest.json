@@ -1,160 +1,6 @@
 {
   "messages": [
     {
-      "time": "10.12.2026 16:56 UTC",
-      "source": "ACARS",
-      "flight": "N70346",
-      "tail": "OH-ATO",
-      "freq": 131.825,
-      "level": -35.7,
-      "label": "B9",
-      "msgno": "L07A",
-      "text": "/EETN.TI2/024EETNAAC38"
-    },
-    {
-      "time": "10.12.2026 16:56 UTC",
-      "source": "ACARS",
-      "flight": "N70346",
-      "tail": "OH-ATO",
-      "freq": 131.825,
-      "level": -34.8,
-      "label": "_d",
-      "msgno": "S63A",
-      "text": "No text"
-    },
-    {
-      "time": "10.12.2026 16:57 UTC",
-      "source": "ACARS",
-      "flight": "N70346",
-      "tail": "OH-ATO",
-      "freq": 131.825,
-      "level": -35.2,
-      "label": "B9",
-      "msgno": "L08A",
-      "text": "/EFHK.TI2/024EFHKAFE13"
-    },
-    {
-      "time": "10.12.2026 16:57 UTC",
-      "source": "ACARS",
-      "flight": "N70346",
-      "tail": "OH-ATO",
-      "freq": 131.825,
-      "level": -34.0,
-      "label": "_d",
-      "msgno": "S64A",
-      "text": "No text"
-    },
-    {
-      "time": "10.12.2026 16:57 UTC",
-      "source": "ACARS",
-      "flight": "N70346",
-      "tail": "OH-ATO",
-      "freq": 131.825,
-      "level": -34.4,
-      "label": "_d",
-      "msgno": "S65A",
-      "text": "No text"
-    },
-    {
-      "time": "10.12.2026 20:18 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -42.8,
-      "label": "SA",
-      "msgno": "S60A",
-      "text": "0LS201855V"
-    },
-    {
-      "time": "10.12.2026 20:25 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -32.4,
-      "label": "_d",
-      "msgno": "S63A",
-      "text": "No text"
-    },
-    {
-      "time": "10.12.2026 20:25 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -33.0,
-      "label": "_d",
-      "msgno": "S64A",
-      "text": "No text"
-    },
-    {
-      "time": "10.12.2026 20:25 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -34.5,
-      "label": "SA",
-      "msgno": "S65A",
-      "text": "0LS202556V"
-    },
-    {
-      "time": "10.12.2026 20:27 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -33.1,
-      "label": "H1",
-      "msgno": "C23A",
-      "text": ".1/WRN/WN2612102027  345801006NAV GPS 2 FAULT"
-    },
-    {
-      "time": "10.12.2026 20:28 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -30.9,
-      "label": "H1",
-      "msgno": "C24A",
-      "text": ".1/FLR/FR2612102027  34361606MMR2   1,IR2,IR1,IR3,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
-    },
-    {
-      "time": "10.12.2026 20:29 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -29.4,
-      "label": "11",
-      "msgno": "M33A",
-      "text": "POS\r\nCAS 276,LAT N 61.756,LON E 27.881,ALT 35006,FOB 125600,UTC 202914,PD ----.--,WD 152,WS   29,TAT - 35"
-    },
-    {
-      "time": "10.12.2026 20:29 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -31.5,
-      "label": "H1",
-      "msgno": "C25A",
-      "text": ".1/WRN/WN2612102029  345800506NAV GPS 1 FAULT"
-    },
-    {
-      "time": "10.12.2026 20:30 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -32.5,
-      "label": "H1",
-      "msgno": "C26A",
-      "text": ".1/FLR/FR2612102029  34361606MMR1   1,IR1,IR3,IR2,AFS,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
-    },
-    {
       "time": "10.12.2026 20:31 UTC",
       "source": "ACARS",
       "flight": "MU0290",
@@ -329,6 +175,160 @@
       "label": "H1",
       "msgno": "E05B",
       "text": "HYD,R,2990,3170,3030,3000,3170,3080,3030,-3,4,5,-1,ON,ON,ON,ON,YES,YES,OPEN,OPEN,50,10,0,50,-26,-24,-25,-27,AUTO,AUTO,AUTO,AUTO,NO,NO,NO,NO,70,,STOWED,0.90,,1.05,,0.92,,NORM,NORM,NORM,-19,-6,-16,NORM,NORM,NORM,NORM,NORM,NORM,NORM,NORM,,11,DEC,26,11,17,49"
+    },
+    {
+      "time": "11.12.2026 11:20 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2096",
+      "freq": 131.825,
+      "level": -33.3,
+      "label": "10",
+      "msgno": "M86A",
+      "text": "POS111120, N 6155,E 2668,829,289,17453,  23,33998, 264,-272,-570,7"
+    },
+    {
+      "time": "11.12.2026 11:22 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2096",
+      "freq": 131.825,
+      "level": -31.4,
+      "label": "_d",
+      "msgno": "S42A",
+      "text": "No text"
+    },
+    {
+      "time": "11.12.2026 11:22 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2096",
+      "freq": 131.825,
+      "level": -32.7,
+      "label": "H1",
+      "msgno": "E06A",
+      "text": "PER,R,264.1,-55.4,289,-25.5,469.5,0.828,34000,99.4,99.4,83.7,83.7,--,0.31,--,0.64,83.7,83.7,0.26,--,0.64,--,678,678,0.49,--,0.88,--,100.5,100.7,0.52,--,0.96,--,3.856,3.833,172,172,0.00,0.00,72,73,55,56,18,1"
+    },
+    {
+      "time": "11.12.2026 11:22 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2096",
+      "freq": 131.825,
+      "level": -37.4,
+      "label": "H1",
+      "msgno": "E06B",
+      "text": "PER,R,264.1,-55.4,289,-25.5,469.5,0.828,34000,99.4,99.4,83.7,83.7,--,0.31,--,0.64,83.7,83.7,0.26,--,0.64,--,678,678,0.49,--,0.88,--,100.5,100.7,0.52,--,0.96,--,3.856,3.833,172,172,0.00,0.00,72,73,55,56,18,16,45,44,,11,DEC,26,11,22,32"
+    },
+    {
+      "time": "11.12.2026 11:22 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2096",
+      "freq": 131.825,
+      "level": -36.2,
+      "label": "_d",
+      "msgno": "S44A",
+      "text": "No text"
+    },
+    {
+      "time": "11.12.2026 11:22 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2096",
+      "freq": 131.825,
+      "level": -35.2,
+      "label": "H1",
+      "msgno": "E07A",
+      "text": "AIS,R,CLOSED,CLOSED,OPEN,OPEN,OPEN,OPEN,CLOSED,CLOSED,168,168,44,44,44,43,159,160,58,66,83,83,OPEN,CLOSED,OPEN,CLOSED,CRUISE,5200,0,0,AUTO,8.5,0.11,0.25,L,,,,11,DEC,26,11,22,44"
+    },
+    {
+      "time": "11.12.2026 11:22 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2096",
+      "freq": 131.825,
+      "level": -36.2,
+      "label": "H1",
+      "msgno": "E08A",
+      "text": "EPC,R,A CTRL,B,A CTRL,B,82.9,82.9,82.9,83.0,82.9,82.9,100.1,100.1,100.2,100.2,100.2,100.2,58.2,58.3,58.2,58.2,0.3,0.6,0.3,0.5,0.4,0.3,1.0,0.2,3.0,3.0,3.1,3.1,168,168,168,168,-28,-28,-29,-29,30,30,31,31,446,"
+    },
+    {
+      "time": "11.12.2026 11:23 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2096",
+      "freq": 131.825,
+      "level": -36.6,
+      "label": "H1",
+      "msgno": "E08B",
+      "text": "445,443,442,0,0,0,1,80,80,80,80,62,62,62,62,,,,,,11,DEC,26,11,22,50,100,100,100,100,,,,,96,97,97,96,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,55,55,56,56,73,72,72,72,3,3,4,4,5,6,6,6,0260,0240,0260,0240,6C80,6"
+    },
+    {
+      "time": "11.12.2026 11:23 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2096",
+      "freq": 131.825,
+      "level": -33.7,
+      "label": "H1",
+      "msgno": "E08C",
+      "text": "EPC,R,A CTRL,B,A CTRL,B,82.9,82.9,82.9,83.0,82.9,82.9,100.1,100.1,100.2,100.2,100.2,100.2,58.2,58.3,58.2,58.2,0.3,0.6,0.3,0.5,0.4,0.3,1.0,0.2,3.0,3.0,3.1,3.1,168,168,168,168,-28,-28,-29,-29,30,30,31,31,446,445,443,442,0,0,0,1,80,80,80,80,62,62,62,62,,,,,,11,DEC,26,11,22,50,100,100,100,100,,,,,96,97,97,96,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,55,55,56,56,73,72,72,72,3,3,4,4,5,6,6,6,0260,0240,0260,0240,6C80,6C80,6C80,6C80,001C,001C,001C,001C,2200,2200,2400,2400,0882,0882,0882,0882,0000,0000,0000,0000,0400,0080,0080,0400,0FA8,0FA8,0FA8,0FA8,,11,DEC,26,11,22,50"
+    },
+    {
+      "time": "11.12.2026 11:23 UTC",
+      "source": "ACARS",
+      "flight": "MU0229",
+      "tail": "B-5937",
+      "freq": 131.725,
+      "level": -25.3,
+      "label": "B9",
+      "msgno": "J30A",
+      "text": "/EHAM.TI2/000EHAMA0E3C"
+    },
+    {
+      "time": "11.12.2026 11:23 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2096",
+      "freq": 131.825,
+      "level": -35.6,
+      "label": "H1",
+      "msgno": "O63A",
+      "text": "SB0122BA_B-2096  ZSPDEHAM335\r\n 61425 0260981123 34002-550178018010W/X013019"
+    },
+    {
+      "time": "11.12.2026 11:23 UTC",
+      "source": "ACARS",
+      "flight": "MU0229",
+      "tail": "B-5937",
+      "freq": 131.725,
+      "level": -24.9,
+      "label": "_d",
+      "msgno": "S94A",
+      "text": "No text"
+    },
+    {
+      "time": "11.12.2026 11:23 UTC",
+      "source": "ACARS",
+      "flight": "MU0229",
+      "tail": "B-5937",
+      "freq": 131.725,
+      "level": -27.6,
+      "label": "_d",
+      "msgno": "S95A",
+      "text": "No text"
+    },
+    {
+      "time": "11.12.2026 11:24 UTC",
+      "source": "ACARS",
+      "flight": "MU0229",
+      "tail": "B-5937",
+      "freq": 131.725,
+      "level": -24.4,
+      "label": "11",
+      "msgno": "M29A",
+      "text": "POS\r\nCAS 257,LAT N 61.787,LON E 26.106,ALT 37996,FOB 43600,UTC 112435,PD ----.--,WD 157,WS   13,TAT - 31"
     }
   ]
 }
