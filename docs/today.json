@@ -41,16 +41,16 @@
     },
     "781103": {
       "hex": "781103",
-      "flight": "CES553",
+      "flight": "CES554",
       "reg": "B-7883",
       "type": "B77W",
-      "lat": null,
-      "lon": null,
-      "alt": 36000,
-      "speed": null,
-      "track": null,
+      "lat": 61.148832,
+      "lon": 25.430094,
+      "alt": 31000,
+      "speed": 494.0,
+      "track": 59.06,
       "seen_first": "2026-12-11T01:58:01.461161",
-      "last_seen": "2026-12-11T02:07:01.660806"
+      "last_seen": "2026-12-11T14:24:02.199890"
     },
     "781602": {
       "hex": "781602",
@@ -525,13 +525,13 @@
       "flight": "FIN286",
       "reg": "OH-ATH",
       "type": "AT75",
-      "lat": 62.135274,
-      "lon": 25.641033,
-      "alt": 11400,
-      "speed": 187.7,
-      "track": 187.66,
+      "lat": 61.851445,
+      "lon": 25.549723,
+      "alt": 16000,
+      "speed": 254.8,
+      "track": 188.58,
       "seen_first": "2026-12-11T13:28:01.482766",
-      "last_seen": "2026-12-11T14:19:01.604769"
+      "last_seen": "2026-12-11T14:24:02.199890"
     },
     "461e14": {
       "hex": "461e14",
@@ -603,18 +603,31 @@
       "flight": "FIN2PD",
       "reg": "OH-LXK",
       "type": "A320",
-      "lat": 61.513894,
-      "lon": 25.29012,
-      "alt": 28175,
-      "speed": 430.0,
-      "track": 180.88,
+      "lat": 60.984083,
+      "lon": 25.070016,
+      "alt": 26325,
+      "speed": 385.0,
+      "track": 199.89,
       "seen_first": "2026-12-11T14:16:01.723651",
-      "last_seen": "2026-12-11T14:19:01.604769"
+      "last_seen": "2026-12-11T14:24:02.199890"
+    },
+    "780d9d": {
+      "hex": "780d9d",
+      "flight": "",
+      "reg": "B-2021",
+      "type": "B77W",
+      "lat": null,
+      "lon": null,
+      "alt": 34000,
+      "speed": null,
+      "track": null,
+      "seen_first": "2026-12-11T14:24:02.199890",
+      "last_seen": "2026-12-11T14:24:02.199890"
     }
   },
   "summary": {
-    "total_unique_aircraft": 47,
-    "last_seen_live": 2,
-    "updated": "2026-12-11T14:19:01.604769"
+    "total_unique_aircraft": 48,
+    "last_seen_live": 4,
+    "updated": "2026-12-11T14:24:02.199890"
   }
 }
