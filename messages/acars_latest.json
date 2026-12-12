@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "12.12.2026 14:31 UTC",
-      "source": "ACARS",
-      "flight": "MU0289",
-      "tail": "B-5926",
-      "freq": 131.725,
-      "level": -37.2,
-      "label": "B9",
-      "msgno": "J11A",
-      "text": "/ESSA.TI2/000ESSAA63EA"
-    },
-    {
-      "time": "12.12.2026 14:31 UTC",
-      "source": "ACARS",
-      "flight": "MU0289",
-      "tail": "B-5926",
-      "freq": 131.725,
-      "level": -35.3,
-      "label": "_d",
-      "msgno": "S06A",
-      "text": "No text"
-    },
-    {
-      "time": "12.12.2026 14:31 UTC",
-      "source": "ACARS",
-      "flight": "MU0289",
-      "tail": "B-5926",
-      "freq": 131.725,
-      "level": -36.5,
-      "label": "_d",
-      "msgno": "S07A",
-      "text": "No text"
-    },
-    {
-      "time": "12.12.2026 14:36 UTC",
-      "source": "ACARS",
-      "flight": "MU0289",
-      "tail": "B-5926",
-      "freq": 131.725,
-      "level": -31.6,
-      "label": "B9",
-      "msgno": "J12A",
-      "text": "/ESSA.TI2/000ESSAA63EA"
-    },
-    {
       "time": "12.12.2026 14:36 UTC",
       "source": "ACARS",
       "flight": "MU0289",
@@ -329,6 +285,50 @@
       "label": "11",
       "msgno": "M17A",
       "text": "POS\r\nCAS 268,LAT N 61.809,LON E 28.056,ALT 35004,FOB 132360,UTC 204656,PD ----.--,WD 101,WS   14,TAT - 38"
+    },
+    {
+      "time": "12.12.2026 23:13 UTC",
+      "source": "ACARS",
+      "flight": "CA1014",
+      "tail": "B-2092",
+      "freq": 131.825,
+      "level": -37.9,
+      "label": "_d",
+      "msgno": "S80A",
+      "text": "No text"
+    },
+    {
+      "time": "12.12.2026 23:13 UTC",
+      "source": "ACARS",
+      "flight": "CA1014",
+      "tail": "B-2092",
+      "freq": 131.825,
+      "level": -38.6,
+      "label": "H1",
+      "msgno": "C97C",
+      "text": "NTRAL MAINTENANCE COMPUTING FUNCTION\r\nEOR\r\n"
+    },
+    {
+      "time": "12.12.2026 23:14 UTC",
+      "source": "ACARS",
+      "flight": "CA1014",
+      "tail": "B-2092",
+      "freq": 131.825,
+      "level": -38.3,
+      "label": "H1",
+      "msgno": "O93A",
+      "text": "SS0340C_359\r\nB-2092  CAO101EDDFZBAA121226231426ER\r\n31131001838-320024101316DBSM79962A\r\n417610753 260121226 231425\r\n23)6))10) 2))\r\n95)5))30) 2))\r\n10000000000001111\r\n  30999\r\n  3100)12 06N3276)16.)\r\n  3100)12"
+    },
+    {
+      "time": "12.12.2026 23:14 UTC",
+      "source": "ACARS",
+      "flight": "CA1014",
+      "tail": "B-2092",
+      "freq": 131.825,
+      "level": -35.1,
+      "label": "H1",
+      "msgno": "O93B",
+      "text": "SS0340C_359\r\nB-2092  CAO101EDDFZBAA121226231426ER\r\n31131001838-320024101316DBSM79962A\r\n417610753 260121226 231425\r\n23)6))10) 2))\r\n95)5))30) 2))\r\n10000000000001111\r\n  30999\r\n  3100)12 06N3276)16.)\r\n  3100)12 06N3276)16.)\r\n121226231426\r\n121226231427\r\n121226231427"
     }
   ]
 }
