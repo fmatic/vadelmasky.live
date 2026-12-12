@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "12.12.2026 06:50 UTC",
-      "source": "ACARS",
-      "flight": "CK0215",
-      "tail": "B-229Z",
-      "freq": 131.825,
-      "level": -28.4,
-      "label": "H1",
-      "msgno": "O52A",
-      "text": "SS0340F_202\r\nB-229Z  CKK215ZSPDEDDF121226065038ER\r\n28934002828-3275533573168BSM79967A21\r\n6626101970 2601121226 065028\r\n  0 000  0  000)\r\n  0 000  0  000)\r\n10110111111111111\r\n  34003\r\n      ) 0 02N    )16.)\r"
-    },
-    {
-      "time": "12.12.2026 06:50 UTC",
-      "source": "ACARS",
-      "flight": "CK0215",
-      "tail": "B-229Z",
-      "freq": 131.825,
-      "level": -29.8,
-      "label": "H1",
-      "msgno": "O52B",
-      "text": "SS0340F_202\r\nB-229Z  CKK215ZSPDEDDF121226065038ER\r\n28934002828-3275533573168BSM79967A21\r\n6626101970 2601121226 065028\r\n  0 000  0  000)\r\n  0 000  0  000)\r\n10110111111111111\r\n  34003\r\n      ) 0 02N    )16.)\r\n      ) 0 02N    )16.)\r\n121226065038\r\n111111111111\r\n111111111111"
-    },
-    {
-      "time": "12.12.2026 06:53 UTC",
-      "source": "ACARS",
-      "flight": "CK0215",
-      "tail": "B-229Z",
-      "freq": 131.825,
-      "level": -32.5,
-      "label": "H1",
-      "msgno": "O53A",
-      "text": "SB0122BA_B-229Z  ZSPDEDDF588\r\n 61410 0262980653 34001-610168019010GMY008010"
-    },
-    {
-      "time": "12.12.2026 06:59 UTC",
-      "source": "ACARS",
-      "flight": "CZ2515",
-      "tail": "B-2071",
-      "freq": 131.825,
-      "level": -32.3,
-      "label": "18",
-      "msgno": "M61A",
-      "text": "POX,CSG2515   ,12DEC26,070423,ZGGG,EGPK,N061.58,E0028.47,340, 331,827,-122.4,-175.9,027,-63.9,093923, 34800,"
-    },
-    {
       "time": "12.12.2026 07:30 UTC",
       "source": "ACARS",
       "flight": "CK0203",
@@ -329,6 +285,50 @@
       "label": "H1",
       "msgno": "O65A",
       "text": "SB0122BA_B-2071  EGPKZGGG446\r\n 61707 0263991422 34999-640154010010GMY010012"
+    },
+    {
+      "time": "12.12.2026 14:30 UTC",
+      "source": "ACARS",
+      "flight": "CZ2516",
+      "tail": "B-2071",
+      "freq": 131.825,
+      "level": -37.2,
+      "label": "18",
+      "msgno": "M02A",
+      "text": "POX,CSG2516   ,12DEC26,143056,EGPK,ZGGG,N061.78,E0028.81,350, 727,826,  75.9, 175.5,007,-64.5,232256, 48960,"
+    },
+    {
+      "time": "12.12.2026 14:31 UTC",
+      "source": "ACARS",
+      "flight": "MU0289",
+      "tail": "B-5926",
+      "freq": 131.725,
+      "level": -37.2,
+      "label": "B9",
+      "msgno": "J11A",
+      "text": "/ESSA.TI2/000ESSAA63EA"
+    },
+    {
+      "time": "12.12.2026 14:31 UTC",
+      "source": "ACARS",
+      "flight": "MU0289",
+      "tail": "B-5926",
+      "freq": 131.725,
+      "level": -35.3,
+      "label": "_d",
+      "msgno": "S06A",
+      "text": "No text"
+    },
+    {
+      "time": "12.12.2026 14:31 UTC",
+      "source": "ACARS",
+      "flight": "MU0289",
+      "tail": "B-5926",
+      "freq": 131.725,
+      "level": -36.5,
+      "label": "_d",
+      "msgno": "S07A",
+      "text": "No text"
     }
   ]
 }
