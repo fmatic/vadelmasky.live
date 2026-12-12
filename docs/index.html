@@ -237,12 +237,12 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">54</div>
+        <div class="value">55</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
     <div class="card">
-        <div class="value">2</div>
+        <div class="value">1</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">12.12.2026 15:09 UTC</div>
+        <div class="value">12.12.2026 15:14 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,54 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">CAO3035</div>
+                    <div class="meta">ICAO 780019 · REG B-6092 · TYPE A332</div>
+                </div>
+                <div class="alt-badge high">36000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>- kt</b></div>
+                    <div><span>Track</span><b>-°</b></div>
+                    <div><span>Position</span><b>61.4150, 26.0280</b></div>
+                    <div><span>Last seen</span><b>12.12.2026 15:14 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-6092" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">Unknown</div>
+                    <div class="meta">ICAO 4601FB · REG OH-ATN · TYPE AT75</div>
+                </div>
+                <div class="alt-badge mid">17000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>- kt</b></div>
+                    <div><span>Track</span><b>-°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>12.12.2026 15:13 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATN" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -291,30 +339,6 @@ footer {
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/TWR" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">CAO3035</div>
-                    <div class="meta">ICAO 780019 · REG B-6092 · TYPE A332</div>
-                </div>
-                <div class="alt-badge high">36000 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>- kt</b></div>
-                    <div><span>Track</span><b>-°</b></div>
-                    <div><span>Position</span><b>61.4150, 26.0280</b></div>
-                    <div><span>Last seen</span><b>12.12.2026 15:09 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-6092" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -1447,30 +1471,6 @@ footer {
             </a>
         </article>
         
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">CKK609</div>
-                    <div class="meta">ICAO 781A1F · REG B-220E · TYPE B77L</div>
-                </div>
-                <div class="alt-badge high">34000 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>462.0 kt</b></div>
-                    <div><span>Track</span><b>245.04°</b></div>
-                    <div><span>Position</span><b>62.0950, 2.9267</b></div>
-                    <div><span>Last seen</span><b>12.12.2026 06:51 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-220E" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
     </div>
 </section>
 
@@ -1702,7 +1702,7 @@ CAS 257,LAT N 62.146,LON E 25.846,ALT 37999,FOB 35000,UTC 143759,PD ----.--,WD  
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "780019", "flight": "CAO3035", "lat": 61.415, "lon": 26.028, "alt": 36000, "speed": "-", "last_seen": "12.12.2026 15:09 UTC"}, {"hex": "7804C6", "flight": "CZ2516", "lat": 61.7528, "lon": 27.592265, "alt": 35000, "speed": 463.8, "last_seen": "12.12.2026 15:07 UTC"}, {"hex": "461F62", "flight": "FIN7SM", "lat": 59.637001, "lon": 29.361151, "alt": 22500, "speed": 92.9, "last_seen": "12.12.2026 15:04 UTC"}, {"hex": "781581", "flight": "CES220", "lat": 60.856996, "lon": 25.877021, "alt": 35000, "speed": 487.2, "last_seen": "12.12.2026 15:01 UTC"}, {"hex": "461F6D", "flight": "FIN580", "lat": 61.471252, "lon": 25.287879, "alt": 26425, "speed": 396.1, "last_seen": "12.12.2026 14:59 UTC"}, {"hex": "780504", "flight": "CES554", "lat": 61.520784, "lon": 26.717529, "alt": 32925, "speed": 476.0, "last_seen": "12.12.2026 14:42 UTC"}, {"hex": "780ADA", "flight": "CES289", "lat": 62.228937, "lon": 26.2831, "alt": 38000, "speed": 468.0, "last_seen": "12.12.2026 14:40 UTC"}, {"hex": "4601F7", "flight": "FIN6MR", "lat": 60.965149, "lon": 25.335136, "alt": 16000, "speed": 273.5, "last_seen": "12.12.2026 14:38 UTC"}, {"hex": "4601F2", "flight": "FIN9LG", "lat": 61.032303, "lon": 25.326043, "alt": 18025, "speed": 276.5, "last_seen": "12.12.2026 14:32 UTC"}, {"hex": "780F3F", "flight": "CES569", "lat": 61.41809, "lon": 25.041911, "alt": 34000, "speed": 472.7, "last_seen": "12.12.2026 14:31 UTC"}, {"hex": "7812A0", "flight": "CHH752", "lat": 62.550892, "lon": 27.872526, "alt": 35000, "speed": 468.3, "last_seen": "12.12.2026 14:17 UTC"}, {"hex": "461F31", "flight": "FIN6EJ", "lat": 59.625875, "lon": 29.371096, "alt": 27500, "speed": 108.0, "last_seen": "12.12.2026 13:58 UTC"}, {"hex": "781103", "flight": "CES771", "lat": 61.550252, "lon": 25.362345, "alt": 34000, "speed": 464.0, "last_seen": "12.12.2026 13:55 UTC"}, {"hex": "78228C", "flight": "CBJ677", "lat": 61.884, "lon": 26.918, "alt": 38000, "speed": 462.0, "last_seen": "12.12.2026 13:40 UTC"}, {"hex": "782272", "flight": "CES202", "lat": 61.746414, "lon": 25.835135, "alt": 35000, "speed": 474.0, "last_seen": "12.12.2026 13:38 UTC"}, {"hex": "461FA0", "flight": "FIN5KR", "lat": 61.16182, "lon": 25.273132, "alt": 23975, "speed": 309.1, "last_seen": "12.12.2026 13:37 UTC"}, {"hex": "3D1B9D", "flight": "DEISB", "lat": 62.325253, "lon": 25.843647, "alt": 2650, "speed": 140.1, "last_seen": "12.12.2026 13:21 UTC"}, {"hex": "461F39", "flight": "FIN2PD", "lat": 59.638584, "lon": 29.352817, "alt": 31400, "speed": 106.2, "last_seen": "12.12.2026 13:15 UTC"}, {"hex": "461F9A", "flight": "FIN7DX", "lat": 59.622756, "lon": 29.367023, "alt": 32050, "speed": 112.5, "last_seen": "12.12.2026 12:49 UTC"}, {"hex": "461F6E", "flight": "FIN2KK", "lat": 59.619507, "lon": 29.351807, "alt": 30525, "speed": 106.9, "last_seen": "12.12.2026 12:35 UTC"}, {"hex": "4601F4", "flight": "FIN7WD", "lat": 61.227645, "lon": 25.388997, "alt": 16000, "speed": 272.3, "last_seen": "12.12.2026 12:18 UTC"}, {"hex": "86E7A2", "flight": "JAL47", "lat": 61.627808, "lon": 25.145467, "alt": 28650, "speed": 419.6, "last_seen": "12.12.2026 11:56 UTC"}, {"hex": "6830ED", "flight": "BEC001", "lat": 61.875419, "lon": 26.168925, "alt": 36000, "speed": 472.0, "last_seen": "12.12.2026 10:58 UTC"}, {"hex": "461E1A", "flight": "FIN592", "lat": 61.119965, "lon": 25.258844, "alt": 21150, "speed": 352.1, "last_seen": "12.12.2026 10:55 UTC"}, {"hex": "7823AD", "flight": "CES213", "lat": 61.884217, "lon": 24.789022, "alt": 38000, "speed": 476.3, "last_seen": "12.12.2026 10:34 UTC"}, {"hex": "461E1B", "flight": "FIN6AM", "lat": 61.3626, "lon": 25.213826, "alt": 32400, "speed": 414.5, "last_seen": "12.12.2026 10:31 UTC"}, {"hex": "461F36", "flight": "FIN588", "lat": 61.417112, "lon": 25.270284, "alt": 31125, "speed": 416.2, "last_seen": "12.12.2026 10:27 UTC"}, {"hex": "4601FF", "flight": "FIN482", "lat": 61.175949, "lon": 25.491126, "alt": 22000, "speed": 258.8, "last_seen": "12.12.2026 09:38 UTC"}, {"hex": "461F63", "flight": "FIN5ZR", "lat": 61.552579, "lon": 25.024211, "alt": 33300, "speed": 428.8, "last_seen": "12.12.2026 09:09 UTC"}, {"hex": "4632B2", "flight": "OHTFE", "lat": 61.706543, "lon": 25.127106, "alt": 26050, "speed": 375.2, "last_seen": "12.12.2026 09:01 UTC"}, {"hex": "461F9B", "flight": "FIN5X", "lat": 61.496613, "lon": 24.960349, "alt": 32125, "speed": 409.5, "last_seen": "12.12.2026 08:31 UTC"}, {"hex": "461F9D", "flight": "FIN14J", "lat": 61.765045, "lon": 25.353699, "alt": 28475, "speed": 382.0, "last_seen": "12.12.2026 08:29 UTC"}, {"hex": "7805DC", "flight": "CKK203", "lat": 61.57, "lon": 2.946667, "alt": 34000, "speed": 468.0, "last_seen": "12.12.2026 08:10 UTC"}, {"hex": "781A1F", "flight": "CKK609", "lat": 62.095, "lon": 2.926667, "alt": 34000, "speed": 462.0, "last_seen": "12.12.2026 06:51 UTC"}];
+const aircraft = [{"hex": "780019", "flight": "CAO3035", "lat": 61.415, "lon": 26.028, "alt": 36000, "speed": "-", "last_seen": "12.12.2026 15:14 UTC"}, {"hex": "7804C6", "flight": "CZ2516", "lat": 61.7528, "lon": 27.592265, "alt": 35000, "speed": 463.8, "last_seen": "12.12.2026 15:07 UTC"}, {"hex": "461F62", "flight": "FIN7SM", "lat": 59.637001, "lon": 29.361151, "alt": 22500, "speed": 92.9, "last_seen": "12.12.2026 15:04 UTC"}, {"hex": "781581", "flight": "CES220", "lat": 60.856996, "lon": 25.877021, "alt": 35000, "speed": 487.2, "last_seen": "12.12.2026 15:01 UTC"}, {"hex": "461F6D", "flight": "FIN580", "lat": 61.471252, "lon": 25.287879, "alt": 26425, "speed": 396.1, "last_seen": "12.12.2026 14:59 UTC"}, {"hex": "780504", "flight": "CES554", "lat": 61.520784, "lon": 26.717529, "alt": 32925, "speed": 476.0, "last_seen": "12.12.2026 14:42 UTC"}, {"hex": "780ADA", "flight": "CES289", "lat": 62.228937, "lon": 26.2831, "alt": 38000, "speed": 468.0, "last_seen": "12.12.2026 14:40 UTC"}, {"hex": "4601F7", "flight": "FIN6MR", "lat": 60.965149, "lon": 25.335136, "alt": 16000, "speed": 273.5, "last_seen": "12.12.2026 14:38 UTC"}, {"hex": "4601F2", "flight": "FIN9LG", "lat": 61.032303, "lon": 25.326043, "alt": 18025, "speed": 276.5, "last_seen": "12.12.2026 14:32 UTC"}, {"hex": "780F3F", "flight": "CES569", "lat": 61.41809, "lon": 25.041911, "alt": 34000, "speed": 472.7, "last_seen": "12.12.2026 14:31 UTC"}, {"hex": "7812A0", "flight": "CHH752", "lat": 62.550892, "lon": 27.872526, "alt": 35000, "speed": 468.3, "last_seen": "12.12.2026 14:17 UTC"}, {"hex": "461F31", "flight": "FIN6EJ", "lat": 59.625875, "lon": 29.371096, "alt": 27500, "speed": 108.0, "last_seen": "12.12.2026 13:58 UTC"}, {"hex": "781103", "flight": "CES771", "lat": 61.550252, "lon": 25.362345, "alt": 34000, "speed": 464.0, "last_seen": "12.12.2026 13:55 UTC"}, {"hex": "78228C", "flight": "CBJ677", "lat": 61.884, "lon": 26.918, "alt": 38000, "speed": 462.0, "last_seen": "12.12.2026 13:40 UTC"}, {"hex": "782272", "flight": "CES202", "lat": 61.746414, "lon": 25.835135, "alt": 35000, "speed": 474.0, "last_seen": "12.12.2026 13:38 UTC"}, {"hex": "461FA0", "flight": "FIN5KR", "lat": 61.16182, "lon": 25.273132, "alt": 23975, "speed": 309.1, "last_seen": "12.12.2026 13:37 UTC"}, {"hex": "3D1B9D", "flight": "DEISB", "lat": 62.325253, "lon": 25.843647, "alt": 2650, "speed": 140.1, "last_seen": "12.12.2026 13:21 UTC"}, {"hex": "461F39", "flight": "FIN2PD", "lat": 59.638584, "lon": 29.352817, "alt": 31400, "speed": 106.2, "last_seen": "12.12.2026 13:15 UTC"}, {"hex": "461F9A", "flight": "FIN7DX", "lat": 59.622756, "lon": 29.367023, "alt": 32050, "speed": 112.5, "last_seen": "12.12.2026 12:49 UTC"}, {"hex": "461F6E", "flight": "FIN2KK", "lat": 59.619507, "lon": 29.351807, "alt": 30525, "speed": 106.9, "last_seen": "12.12.2026 12:35 UTC"}, {"hex": "4601F4", "flight": "FIN7WD", "lat": 61.227645, "lon": 25.388997, "alt": 16000, "speed": 272.3, "last_seen": "12.12.2026 12:18 UTC"}, {"hex": "86E7A2", "flight": "JAL47", "lat": 61.627808, "lon": 25.145467, "alt": 28650, "speed": 419.6, "last_seen": "12.12.2026 11:56 UTC"}, {"hex": "6830ED", "flight": "BEC001", "lat": 61.875419, "lon": 26.168925, "alt": 36000, "speed": 472.0, "last_seen": "12.12.2026 10:58 UTC"}, {"hex": "461E1A", "flight": "FIN592", "lat": 61.119965, "lon": 25.258844, "alt": 21150, "speed": 352.1, "last_seen": "12.12.2026 10:55 UTC"}, {"hex": "7823AD", "flight": "CES213", "lat": 61.884217, "lon": 24.789022, "alt": 38000, "speed": 476.3, "last_seen": "12.12.2026 10:34 UTC"}, {"hex": "461E1B", "flight": "FIN6AM", "lat": 61.3626, "lon": 25.213826, "alt": 32400, "speed": 414.5, "last_seen": "12.12.2026 10:31 UTC"}, {"hex": "461F36", "flight": "FIN588", "lat": 61.417112, "lon": 25.270284, "alt": 31125, "speed": 416.2, "last_seen": "12.12.2026 10:27 UTC"}, {"hex": "4601FF", "flight": "FIN482", "lat": 61.175949, "lon": 25.491126, "alt": 22000, "speed": 258.8, "last_seen": "12.12.2026 09:38 UTC"}, {"hex": "461F63", "flight": "FIN5ZR", "lat": 61.552579, "lon": 25.024211, "alt": 33300, "speed": 428.8, "last_seen": "12.12.2026 09:09 UTC"}, {"hex": "4632B2", "flight": "OHTFE", "lat": 61.706543, "lon": 25.127106, "alt": 26050, "speed": 375.2, "last_seen": "12.12.2026 09:01 UTC"}, {"hex": "461F9B", "flight": "FIN5X", "lat": 61.496613, "lon": 24.960349, "alt": 32125, "speed": 409.5, "last_seen": "12.12.2026 08:31 UTC"}, {"hex": "461F9D", "flight": "FIN14J", "lat": 61.765045, "lon": 25.353699, "alt": 28475, "speed": 382.0, "last_seen": "12.12.2026 08:29 UTC"}, {"hex": "7805DC", "flight": "CKK203", "lat": 61.57, "lon": 2.946667, "alt": 34000, "speed": 468.0, "last_seen": "12.12.2026 08:10 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
