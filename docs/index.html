@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">0</div>
+        <div class="value">1</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">12.12.2026 18:34 UTC</div>
+        <div class="value">12.12.2026 18:39 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,30 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">CES230</div>
+                    <div class="meta">ICAO 7808E7 · REG B-5903 · TYPE A332</div>
+                </div>
+                <div class="alt-badge high">35000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>444.0 kt</b></div>
+                    <div><span>Track</span><b>60.64°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>12.12.2026 18:39 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-5903" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -1402,30 +1426,6 @@ footer {
         <article class="aircraft-card">
             <div class="aircraft-top">
                 <div>
-                    <div class="flight">CES229</div>
-                    <div class="meta">ICAO 7808E7 · REG B-5903 · TYPE A332</div>
-                </div>
-                <div class="alt-badge high">38000 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>458.0 kt</b></div>
-                    <div><span>Track</span><b>236.6°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>12.12.2026 10:40 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-5903" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
                     <div class="flight">CES213</div>
                     <div class="meta">ICAO 7823AD · REG B-228L · TYPE B789</div>
                 </div>
@@ -1477,6 +1477,24 @@ footer {
 <section>
     <h2>Latest ACARS messages</h2>
     <div class="acars-grid">
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">MU0230</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-5903 · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">12.12.2026 18:38 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label SA · Msg S55A · Level -35.5 dB
+            </div>
+
+            <div class="acars-text">0LS183821V</div>
+        </article>
         
         <article class="acars-card">
             <div class="acars-head">
@@ -1677,24 +1695,6 @@ CAS 264,LAT N 61.964,LON E 26.604,ALT 36000,FOB 44240,UTC 144341,PD ----.--,WD 1
 
             <div class="acars-text">POS
 CAS 257,LAT N 62.146,LON E 25.846,ALT 37999,FOB 35000,UTC 143759,PD ----.--,WD  88,WS    9,TAT - 34</div>
-        </article>
-        
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">CA3035</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-6092 · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">12.12.2026 14:37 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label _d · Msg S95A · Level -30.2 dB
-            </div>
-
-            <div class="acars-text">No text</div>
         </article>
         
     </div>
