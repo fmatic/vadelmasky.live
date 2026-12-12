@@ -6,17 +6,6 @@
       "flight": "MU0229",
       "tail": "B-5903",
       "freq": 131.825,
-      "level": -32.7,
-      "label": "_d",
-      "msgno": "S94A",
-      "text": "No text"
-    },
-    {
-      "time": "12.12.2026 10:38 UTC",
-      "source": "ACARS",
-      "flight": "MU0229",
-      "tail": "B-5903",
-      "freq": 131.825,
       "level": -36.1,
       "label": "_d",
       "msgno": "S95A",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "C54A",
       "text": ".1/WRN/WN2612121846  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "12.12.2026 18:50 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5903",
+      "freq": 131.825,
+      "level": -40.2,
+      "label": "H1",
+      "msgno": "C57A",
+      "text": ".1/FLR/FR2612121849  34123406AFS    1,,,,,,,ADIRU1(1FP1)/           FMGEC1(1CA1),HARD"
     }
   ]
 }
