@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "12.12.2026 14:23 UTC",
-      "source": "ACARS",
-      "flight": "CZ2516",
-      "tail": "B-2071",
-      "freq": 131.825,
-      "level": -24.9,
-      "label": "H1",
-      "msgno": "O65A",
-      "text": "SB0122BA_B-2071  EGPKZGGG446\r\n 61707 0263991422 34999-640154010010GMY010012"
-    },
-    {
-      "time": "12.12.2026 14:30 UTC",
-      "source": "ACARS",
-      "flight": "CZ2516",
-      "tail": "B-2071",
-      "freq": 131.825,
-      "level": -37.2,
-      "label": "18",
-      "msgno": "M02A",
-      "text": "POX,CSG2516   ,12DEC26,143056,EGPK,ZGGG,N061.78,E0028.81,350, 727,826,  75.9, 175.5,007,-64.5,232256, 48960,"
-    },
-    {
       "time": "12.12.2026 14:31 UTC",
       "source": "ACARS",
       "flight": "MU0289",
@@ -329,6 +307,28 @@
       "label": "H1",
       "msgno": "C13A",
       "text": ".1/WRN/WN2612122044  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "12.12.2026 20:45 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5937",
+      "freq": 131.725,
+      "level": -28.9,
+      "label": "H1",
+      "msgno": "C14A",
+      "text": ".1/FLR/FR2612122044  34361606MMR1   1,IR1,IR2,IR3,AFS,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
+    },
+    {
+      "time": "12.12.2026 20:46 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5937",
+      "freq": 131.725,
+      "level": -29.4,
+      "label": "11",
+      "msgno": "M17A",
+      "text": "POS\r\nCAS 268,LAT N 61.809,LON E 28.056,ALT 35004,FOB 132360,UTC 204656,PD ----.--,WD 101,WS   14,TAT - 38"
     }
   ]
 }
