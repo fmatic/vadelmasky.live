@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "12.12.2026 10:38 UTC",
-      "source": "ACARS",
-      "flight": "MU0229",
-      "tail": "B-5903",
-      "freq": 131.825,
-      "level": -35.4,
-      "label": "_d",
-      "msgno": "S96A",
-      "text": "No text"
-    },
-    {
-      "time": "12.12.2026 12:36 UTC",
-      "source": "ACARS",
-      "flight": "N70413",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -29.3,
-      "label": "SA",
-      "msgno": "S36A",
-      "text": "0EV123640V"
-    },
-    {
-      "time": "12.12.2026 12:59 UTC",
-      "source": "ACARS",
-      "flight": "JD0677",
-      "tail": "B-32MG",
-      "freq": 131.825,
-      "level": -38.0,
-      "label": "Q0",
-      "msgno": "S50A",
-      "text": "No text"
-    },
-    {
-      "time": "12.12.2026 13:03 UTC",
-      "source": "ACARS",
-      "flight": "JD0677",
-      "tail": "B-32MG",
-      "freq": 131.825,
-      "level": -27.7,
-      "label": "14",
-      "msgno": "M67A",
-      "text": "POS\r\n12DEC,1303,256,38003,N 61.884,E 26.918, 8806,   7,152"
-    },
-    {
       "time": "12.12.2026 14:23 UTC",
       "source": "ACARS",
       "flight": "CZ2516",
@@ -329,6 +285,50 @@
       "label": "SA",
       "msgno": "S54A",
       "text": "0LS201417V"
+    },
+    {
+      "time": "12.12.2026 20:42 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5937",
+      "freq": 131.725,
+      "level": -29.8,
+      "label": "H1",
+      "msgno": "C11A",
+      "text": ".1/WRN/WN2612122042  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "12.12.2026 20:43 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5937",
+      "freq": 131.725,
+      "level": -28.2,
+      "label": "H1",
+      "msgno": "C12A",
+      "text": ".1/FLR/FR2612122042  34361606MMR2   1,IR1,IR3,IR2,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
+    },
+    {
+      "time": "12.12.2026 20:44 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5937",
+      "freq": 131.725,
+      "level": -30.0,
+      "label": "SA",
+      "msgno": "S38A",
+      "text": "0LS204414V"
+    },
+    {
+      "time": "12.12.2026 20:44 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5937",
+      "freq": 131.725,
+      "level": -29.9,
+      "label": "H1",
+      "msgno": "C13A",
+      "text": ".1/WRN/WN2612122044  345800506NAV GPS 1 FAULT"
     }
   ]
 }
