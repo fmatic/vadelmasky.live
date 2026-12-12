@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "11.12.2026 13:36 UTC",
-      "source": "ACARS",
-      "flight": "N70285",
-      "tail": "OH-ATH",
-      "freq": 131.725,
-      "level": -33.6,
-      "label": "H1",
-      "msgno": "D19A",
-      "text": "A24/ATR7250024,1,1/A1INSTANT,FLIGHT,CMC,REPORT/B1DATE,GMT,FLT/B2DEC11,1335,0285/C1/C213.30.42,MC/C313.30.42,ANTI,ICING/C4ICE,DETECTED/C5MFC1B.2B.1UA1.2./C6ICE,DETECTED,WHILE/C7D.ICE,SYSTEM,IS,OFF/"
-    },
-    {
-      "time": "11.12.2026 13:36 UTC",
-      "source": "ACARS",
-      "flight": "N70285",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -15.8,
-      "label": "H1",
-      "msgno": "D19A",
-      "text": "A24/ATR7250024,1,1/A1INSTANT,FLIGHT,CMC,REPORT/B1DATE,GMT,FLT/B2DEC11,1335,0285/C1/C213.30.42,MC/C313.30.42,ANTI,ICING/C4ICE,DETECTED/C5MFC1B.2B.1UA1.2./C6ICE,DETECTED,WHILE/C7D.ICE,SYSTEM,IS,OFF/"
-    },
-    {
       "time": "11.12.2026 13:37 UTC",
       "source": "ACARS",
       "flight": "N70285",
@@ -329,6 +307,28 @@
       "label": "18",
       "msgno": "M61A",
       "text": "POX,CSG2515   ,12DEC26,070423,ZGGG,EGPK,N061.58,E0028.47,340, 331,827,-122.4,-175.9,027,-63.9,093923, 34800,"
+    },
+    {
+      "time": "12.12.2026 07:30 UTC",
+      "source": "ACARS",
+      "flight": "CK0203",
+      "tail": "B-2076",
+      "freq": 131.825,
+      "level": -28.4,
+      "label": "Q0",
+      "msgno": "S38A",
+      "text": "No text"
+    },
+    {
+      "time": "12.12.2026 07:32 UTC",
+      "source": "ACARS",
+      "flight": "CK0203",
+      "tail": "B-2076",
+      "freq": 131.825,
+      "level": -30.7,
+      "label": "16",
+      "msgno": "M73A",
+      "text": "POSA1N61342E 25680,AGIVU  ,071842,340,NISIX  ,080232,-61, 19, 278,830"
     }
   ]
 }
