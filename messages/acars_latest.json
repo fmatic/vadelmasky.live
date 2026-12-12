@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "12.12.2026 08:53 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -23.2,
-      "label": "SA",
-      "msgno": "S07A",
-      "text": "0EV085321V/"
-    },
-    {
       "time": "12.12.2026 08:54 UTC",
       "source": "ACARS",
       "flight": "GR0000",
@@ -329,6 +318,17 @@
       "label": "11",
       "msgno": "M96A",
       "text": "POS\r\nCAS 264,LAT N 61.702,LON E 25.699,ALT 36001,FOB 43560,UTC 144741,PD ----.--,WD 110,WS    6,TAT - 37"
+    },
+    {
+      "time": "12.12.2026 17:09 UTC",
+      "source": "ACARS",
+      "flight": "CA1153",
+      "tail": "B-6117",
+      "freq": 131.825,
+      "level": -29.0,
+      "label": "B9",
+      "msgno": "M29A",
+      "text": "/ESSA.TI2/040ESSAEE2A8"
     }
   ]
 }
