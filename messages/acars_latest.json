@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "12.12.2026 06:13 UTC",
-      "source": "ACARS",
-      "flight": "CK0609",
-      "tail": "B-220E",
-      "freq": 131.825,
-      "level": -35.3,
-      "label": "16",
-      "msgno": "M95A",
-      "text": "POSA1N62057E 25569,AGAMO  ,055047,339,DETNA  ,071959,-62, 22, 252,831"
-    },
-    {
       "time": "12.12.2026 06:50 UTC",
       "source": "ACARS",
       "flight": "CK0215",
@@ -329,6 +318,17 @@
       "label": "14",
       "msgno": "M67A",
       "text": "POS\r\n12DEC,1303,256,38003,N 61.884,E 26.918, 8806,   7,152"
+    },
+    {
+      "time": "12.12.2026 14:23 UTC",
+      "source": "ACARS",
+      "flight": "CZ2516",
+      "tail": "B-2071",
+      "freq": 131.825,
+      "level": -24.9,
+      "label": "H1",
+      "msgno": "O65A",
+      "text": "SB0122BA_B-2071  EGPKZGGG446\r\n 61707 0263991422 34999-640154010010GMY010012"
     }
   ]
 }
