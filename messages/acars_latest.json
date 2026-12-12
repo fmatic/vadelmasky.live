@@ -1,94 +1,6 @@
 {
   "messages": [
     {
-      "time": "11.12.2026 18:51 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5937",
-      "freq": 131.725,
-      "level": -26.1,
-      "label": "H1",
-      "msgno": "C45A",
-      "text": ".1/WRN/WN2612111851  345800506NAV GPS 1 FAULT"
-    },
-    {
-      "time": "11.12.2026 18:51 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5937",
-      "freq": 131.725,
-      "level": -26.8,
-      "label": "H1",
-      "msgno": "C46A",
-      "text": ".1/WRN/WN2612111851  345801006NAV GPS 2 FAULT"
-    },
-    {
-      "time": "11.12.2026 18:52 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5937",
-      "freq": 131.725,
-      "level": -28.6,
-      "label": "H1",
-      "msgno": "C47A",
-      "text": ".1/FLR/FR2612111851  34361606MMR2   1,IR1,MMR1,IR3,IR2,AFS,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
-    },
-    {
-      "time": "11.12.2026 18:52 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5937",
-      "freq": 131.725,
-      "level": -27.3,
-      "label": "SA",
-      "msgno": "S71A",
-      "text": "0LS185227V"
-    },
-    {
-      "time": "11.12.2026 18:57 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5937",
-      "freq": 131.725,
-      "level": -39.2,
-      "label": "11",
-      "msgno": "M03A",
-      "text": "POS\r\nCAS 272,LAT N 62.066,LON E 28.702,ALT 35003,FOB 122360,UTC 185717,PD ----.--,WD 206,WS   33,TAT - 37"
-    },
-    {
-      "time": "12.12.2026 02:54 UTC",
-      "source": "ACARS",
-      "flight": "BR0071",
-      "tail": "B-16713",
-      "freq": 131.725,
-      "level": -36.8,
-      "label": "Q0",
-      "msgno": "S45A",
-      "text": "No text"
-    },
-    {
-      "time": "12.12.2026 02:58 UTC",
-      "source": "ACARS",
-      "flight": "BR0071",
-      "tail": "B-16713",
-      "freq": 131.725,
-      "level": -37.5,
-      "label": "H1",
-      "msgno": "O44A",
-      "text": "SB0122BA_B-16713 RCTPEDDM669\r\n 61384 0275840258 36001-610197024010YY,007009"
-    },
-    {
-      "time": "12.12.2026 04:10 UTC",
-      "source": "ACARS",
-      "flight": "N70290",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -29.5,
-      "label": "Q0",
-      "msgno": "S02A",
-      "text": "No text"
-    },
-    {
       "time": "12.12.2026 04:10 UTC",
       "source": "ACARS",
       "flight": "N70290",
@@ -329,6 +241,94 @@
       "label": "SA",
       "msgno": "S05A",
       "text": "0EV083525V/"
+    },
+    {
+      "time": "12.12.2026 08:53 UTC",
+      "source": "ACARS",
+      "flight": "GR0000",
+      "tail": "OHTFE",
+      "freq": 131.725,
+      "level": -29.6,
+      "label": "Q0",
+      "msgno": "S06A",
+      "text": "No text"
+    },
+    {
+      "time": "12.12.2026 08:53 UTC",
+      "source": "ACARS",
+      "flight": "GR0000",
+      "tail": "OHTFE",
+      "freq": 131.725,
+      "level": -21.8,
+      "label": "SA",
+      "msgno": "S07A",
+      "text": "0EV085321V/"
+    },
+    {
+      "time": "12.12.2026 08:53 UTC",
+      "source": "ACARS",
+      "flight": "GR0000",
+      "tail": "OHTFE",
+      "freq": 131.725,
+      "level": -18.5,
+      "label": "SA",
+      "msgno": "S07A",
+      "text": "0EV085321V/"
+    },
+    {
+      "time": "12.12.2026 08:53 UTC",
+      "source": "ACARS",
+      "flight": "GR0000",
+      "tail": "OHTFE",
+      "freq": 131.725,
+      "level": -23.2,
+      "label": "SA",
+      "msgno": "S07A",
+      "text": "0EV085321V/"
+    },
+    {
+      "time": "12.12.2026 08:54 UTC",
+      "source": "ACARS",
+      "flight": "GR0000",
+      "tail": "OHTFE",
+      "freq": 131.725,
+      "level": -20.1,
+      "label": "SA",
+      "msgno": "S09A",
+      "text": "0EV085352V/"
+    },
+    {
+      "time": "12.12.2026 08:54 UTC",
+      "source": "ACARS",
+      "flight": "GR0000",
+      "tail": "OHTFE",
+      "freq": 131.725,
+      "level": -26.4,
+      "label": "SA",
+      "msgno": "S09A",
+      "text": "0EV085352V/"
+    },
+    {
+      "time": "12.12.2026 08:54 UTC",
+      "source": "ACARS",
+      "flight": "GR0000",
+      "tail": "OHTFE",
+      "freq": 131.725,
+      "level": -24.0,
+      "label": "Q0",
+      "msgno": "S10A",
+      "text": "No text"
+    },
+    {
+      "time": "12.12.2026 08:54 UTC",
+      "source": "ACARS",
+      "flight": "GR0000",
+      "tail": "OHTFE",
+      "freq": 131.725,
+      "level": -26.3,
+      "label": "5V",
+      "msgno": "S12A",
+      "text": "No text"
     }
   ]
 }
