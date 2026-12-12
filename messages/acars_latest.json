@@ -6,28 +6,6 @@
       "flight": "MU0229",
       "tail": "B-5903",
       "freq": 131.825,
-      "level": -32.2,
-      "label": "11",
-      "msgno": "M48A",
-      "text": "POS\r\nCAS 254,LAT N 61.651,LON E 25.655,ALT 38001,FOB 43960,UTC 103803,PD ----.--,WD 115,WS    6,TAT - 34"
-    },
-    {
-      "time": "12.12.2026 10:38 UTC",
-      "source": "ACARS",
-      "flight": "MU0229",
-      "tail": "B-5903",
-      "freq": 131.825,
-      "level": -36.8,
-      "label": "B9",
-      "msgno": "J46A",
-      "text": "/EBBR.TI2/000EBBRA2C8A"
-    },
-    {
-      "time": "12.12.2026 10:38 UTC",
-      "source": "ACARS",
-      "flight": "MU0229",
-      "tail": "B-5903",
-      "freq": 131.825,
       "level": -32.7,
       "label": "_d",
       "msgno": "S94A",
@@ -329,6 +307,28 @@
       "label": "11",
       "msgno": "M20A",
       "text": "POS\r\nCAS 275,LAT N 61.613,LON E 26.841,ALT 35002,FOB 128720,UTC 184250,PD ----.--,WD  96,WS   11,TAT - 37"
+    },
+    {
+      "time": "12.12.2026 18:45 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5903",
+      "freq": 131.825,
+      "level": -30.4,
+      "label": "SA",
+      "msgno": "S59A",
+      "text": "0LS184521V"
+    },
+    {
+      "time": "12.12.2026 18:46 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5903",
+      "freq": 131.825,
+      "level": -27.6,
+      "label": "H1",
+      "msgno": "C54A",
+      "text": ".1/WRN/WN2612121846  345800506NAV GPS 1 FAULT"
     }
   ]
 }
