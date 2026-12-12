@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "11.12.2026 13:33 UTC",
-      "source": "ACARS",
-      "flight": "N70285",
-      "tail": "OH-ATH",
-      "freq": 131.725,
-      "level": -37.6,
-      "label": "_d",
-      "msgno": "S70A",
-      "text": "No text"
-    },
-    {
-      "time": "11.12.2026 13:33 UTC",
-      "source": "ACARS",
-      "flight": "N70285",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -19.6,
-      "label": "_d",
-      "msgno": "S70A",
-      "text": "No text"
-    },
-    {
-      "time": "11.12.2026 13:36 UTC",
-      "source": "ACARS",
-      "flight": "N70285",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -24.9,
-      "label": "H1",
-      "msgno": "D19A",
-      "text": "A24/ATR7250024,1,1/A1INSTANT,FLIGHT,CMC,REPORT/B1DATE,GMT,FLT/B2DEC11,1335,0285/C1/C213.30.42,MC/C313.30.42,ANTI,ICING/C4ICE,DETECTED/C5MFC1B.2B.1UA1.2./C6ICE,DETECTED,WHILE/C7D.ICE,SYSTEM,IS,OFF/"
-    },
-    {
       "time": "11.12.2026 13:36 UTC",
       "source": "ACARS",
       "flight": "N70285",
@@ -329,6 +296,39 @@
       "label": "16",
       "msgno": "M95A",
       "text": "POSA1N62057E 25569,AGAMO  ,055047,339,DETNA  ,071959,-62, 22, 252,831"
+    },
+    {
+      "time": "12.12.2026 06:50 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-229Z",
+      "freq": 131.825,
+      "level": -28.4,
+      "label": "H1",
+      "msgno": "O52A",
+      "text": "SS0340F_202\r\nB-229Z  CKK215ZSPDEDDF121226065038ER\r\n28934002828-3275533573168BSM79967A21\r\n6626101970 2601121226 065028\r\n  0 000  0  000)\r\n  0 000  0  000)\r\n10110111111111111\r\n  34003\r\n      ) 0 02N    )16.)\r"
+    },
+    {
+      "time": "12.12.2026 06:50 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-229Z",
+      "freq": 131.825,
+      "level": -29.8,
+      "label": "H1",
+      "msgno": "O52B",
+      "text": "SS0340F_202\r\nB-229Z  CKK215ZSPDEDDF121226065038ER\r\n28934002828-3275533573168BSM79967A21\r\n6626101970 2601121226 065028\r\n  0 000  0  000)\r\n  0 000  0  000)\r\n10110111111111111\r\n  34003\r\n      ) 0 02N    )16.)\r\n      ) 0 02N    )16.)\r\n121226065038\r\n111111111111\r\n111111111111"
+    },
+    {
+      "time": "12.12.2026 06:53 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-229Z",
+      "freq": 131.825,
+      "level": -32.5,
+      "label": "H1",
+      "msgno": "O53A",
+      "text": "SB0122BA_B-229Z  ZSPDEDDF588\r\n 61410 0262980653 34001-610168019010GMY008010"
     }
   ]
 }
