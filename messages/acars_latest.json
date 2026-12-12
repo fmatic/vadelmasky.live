@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "11.12.2026 11:24 UTC",
-      "source": "ACARS",
-      "flight": "MU0229",
-      "tail": "B-5937",
-      "freq": 131.725,
-      "level": -24.4,
-      "label": "11",
-      "msgno": "M29A",
-      "text": "POS\r\nCAS 257,LAT N 61.787,LON E 26.106,ALT 37996,FOB 43600,UTC 112435,PD ----.--,WD 157,WS   13,TAT - 31"
-    },
-    {
       "time": "11.12.2026 11:28 UTC",
       "source": "ACARS",
       "flight": "MU0229",
@@ -329,6 +318,17 @@
       "label": "Q0",
       "msgno": "S45A",
       "text": "No text"
+    },
+    {
+      "time": "12.12.2026 02:58 UTC",
+      "source": "ACARS",
+      "flight": "BR0071",
+      "tail": "B-16713",
+      "freq": 131.725,
+      "level": -37.5,
+      "label": "H1",
+      "msgno": "O44A",
+      "text": "SB0122BA_B-16713 RCTPEDDM669\r\n 61384 0275840258 36001-610197024010YY,007009"
     }
   ]
 }
