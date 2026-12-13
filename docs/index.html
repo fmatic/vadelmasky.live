@@ -242,12 +242,12 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">1</div>
+        <div class="value">2</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
     <div class="card">
-        <div class="value">0</div>
+        <div class="value">2</div>
         <div class="label">With position</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">13.12.2026 04:19 UTC</div>
+        <div class="value">13.12.2026 04:24 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -274,31 +274,7 @@ footer {
         <article class="aircraft-card">
             <div class="aircraft-top">
                 <div>
-                    <div class="flight">FIN4MP</div>
-                    <div class="meta">ICAO 461E1C · REG OH-LKM · TYPE E190</div>
-                </div>
-                <div class="alt-badge high">38425 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>442.0 kt</b></div>
-                    <div><span>Track</span><b>181.93°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>13.12.2026 04:19 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LKM" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">Unknown</div>
+                    <div class="flight">CAO3159</div>
                     <div class="meta">ICAO 78044E · REG B-6115 · TYPE A332</div>
                 </div>
                 <div class="alt-badge high">38000 ft</div>
@@ -307,14 +283,38 @@ footer {
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>- kt</b></div>
-                    <div><span>Track</span><b>-°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>13.12.2026 04:17 UTC</b></div>
+                    <div><span>Speed</span><b>484.0 kt</b></div>
+                    <div><span>Track</span><b>244.51°</b></div>
+                    <div><span>Position</span><b>61.3600, 25.7870</b></div>
+                    <div><span>Last seen</span><b>13.12.2026 04:24 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-6115" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN4MP</div>
+                    <div class="meta">ICAO 461E1C · REG OH-LKM · TYPE E190</div>
+                </div>
+                <div class="alt-badge high">31700 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>8.0 kt</b></div>
+                    <div><span>Track</span><b>-°</b></div>
+                    <div><span>Position</span><b>59.5850, 28.2366</b></div>
+                    <div><span>Last seen</span><b>13.12.2026 04:24 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LKM" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -665,6 +665,42 @@ footer {
         <article class="acars-card">
             <div class="acars-head">
                 <div>
+                    <div class="acars-flight">CA3159</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-6115 · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">13.12.2026 04:23 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label 10 · Msg M48A · Level -28.4 dB
+            </div>
+
+            <div class="acars-text">POS130423,N 61.360,E 25.787,0632,484375,,,37999,42760</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">CA3159</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-6115 · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">13.12.2026 04:20 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label Q0 · Msg S71A · Level -31.2 dB
+            </div>
+
+            <div class="acars-text">No text</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
                     <div class="acars-flight">CA1014</div>
                     <div class="acars-meta">
                         ACARS · Tail B-2092 · 131.825 MHz
@@ -866,49 +902,12 @@ EOR
 </div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">CA1014</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-2092 · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">12.12.2026 23:13 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label _d · Msg S80A · Level -37.9 dB
-            </div>
-
-            <div class="acars-text">No text</div>
-        </article>
-        
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">MU0708</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-5937 · 131.725 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">12.12.2026 20:46 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label 11 · Msg M17A · Level -29.4 dB
-            </div>
-
-            <div class="acars-text">POS
-CAS 268,LAT N 61.809,LON E 28.056,ALT 35004,FOB 132360,UTC 204656,PD ----.--,WD 101,WS   14,TAT - 38</div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [];
+const aircraft = [{"hex": "78044E", "flight": "CAO3159", "lat": 61.36, "lon": 25.787, "alt": 38000, "speed": 484.0, "last_seen": "13.12.2026 04:24 UTC"}, {"hex": "461E1C", "flight": "FIN4MP", "lat": 59.585049, "lon": 28.236568, "alt": 31700, "speed": 8.0, "last_seen": "13.12.2026 04:24 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
