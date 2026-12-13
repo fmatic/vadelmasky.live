@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "13.12.2026 10:29 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -27.7,
-      "label": "SA",
-      "msgno": "S62A",
-      "text": "0EV102922V/"
-    },
-    {
       "time": "13.12.2026 10:30 UTC",
       "source": "ACARS",
       "flight": "GR0000",
@@ -329,6 +318,17 @@
       "label": "_d",
       "msgno": "S39A",
       "text": "No text"
+    },
+    {
+      "time": "13.12.2026 13:01 UTC",
+      "source": "ACARS",
+      "flight": "HO1662",
+      "tail": "B-207N",
+      "freq": 131.825,
+      "level": -38.3,
+      "label": "H1",
+      "msgno": "D01A",
+      "text": "<ENG>   131226 130117 COPY NO: 433\r\n 90.6 103.6  758.8    79.47 100.15 18.34  6314 0.51  0.44   0.00  0.51\r\n 90.6 103.9  757.3    79.09  97.90 17.70  6362 0.19  0.68   0.00  0.70\r\n18808.2  0.00\r\n18740.8  0."
     }
   ]
 }
