@@ -356,13 +356,13 @@
       "flight": "",
       "reg": "OH-LXM",
       "type": "A320",
-      "lat": null,
-      "lon": null,
-      "alt": null,
-      "speed": null,
-      "track": null,
+      "lat": 61.735565,
+      "lon": 25.181645,
+      "alt": 29000,
+      "speed": 410.7,
+      "track": 6.57,
       "seen_first": "2026-12-13T08:02:02.046262",
-      "last_seen": "2026-12-13T08:03:01.298742"
+      "last_seen": "2026-12-13T16:04:01.908878"
     },
     "4601fb": {
       "hex": "4601fb",
@@ -648,7 +648,7 @@
       "speed": null,
       "track": null,
       "seen_first": "2026-12-13T14:00:01.578045",
-      "last_seen": "2026-12-13T14:00:01.578045"
+      "last_seen": "2026-12-13T16:04:01.908878"
     },
     "780d9f": {
       "hex": "780d9f",
@@ -701,11 +701,24 @@
       "track": 25.65,
       "seen_first": "2026-12-13T15:47:01.453108",
       "last_seen": "2026-12-13T15:50:01.341406"
+    },
+    "78228c": {
+      "hex": "78228c",
+      "flight": "CBJ677",
+      "reg": "B-32MG",
+      "type": "A332",
+      "lat": 61.841,
+      "lon": 28.426,
+      "alt": 38000,
+      "speed": null,
+      "track": null,
+      "seen_first": "2026-12-13T16:00:01.941148",
+      "last_seen": "2026-12-13T16:04:01.908878"
     }
   },
   "summary": {
-    "total_unique_aircraft": 54,
-    "last_seen_live": 0,
-    "updated": "2026-12-13T15:59:01.558348"
+    "total_unique_aircraft": 55,
+    "last_seen_live": 3,
+    "updated": "2026-12-13T16:04:01.908878"
   }
 }

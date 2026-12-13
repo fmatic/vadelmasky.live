@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "13.12.2026 10:31 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATJ",
-      "freq": 131.825,
-      "level": -27.2,
-      "label": "Q0",
-      "msgno": "S48A",
-      "text": "No text"
-    },
-    {
-      "time": "13.12.2026 11:01 UTC",
-      "source": "ACARS",
-      "flight": "CA3157",
-      "tail": "B-6093",
-      "freq": 131.825,
-      "level": -42.5,
-      "label": "Q0",
-      "msgno": "S02A",
-      "text": "No text"
-    },
-    {
-      "time": "13.12.2026 11:05 UTC",
-      "source": "ACARS",
-      "flight": "CA3157",
-      "tail": "B-6093",
-      "freq": 131.825,
-      "level": -29.0,
-      "label": "B9",
-      "msgno": "M65A",
-      "text": "/LFPG.TI2/040LFPGA5E44"
-    },
-    {
       "time": "13.12.2026 11:05 UTC",
       "source": "ACARS",
       "flight": "CA3157",
@@ -329,6 +296,39 @@
       "label": "14",
       "msgno": "M07A",
       "text": "POS\r\n13DEC,1558,254,37999,N 61.841,E 28.426, 8700,  29,152"
+    },
+    {
+      "time": "13.12.2026 16:03 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -30.9,
+      "label": "B9",
+      "msgno": "M08A",
+      "text": "/ENGM.TI2/024ENGMCDD05"
+    },
+    {
+      "time": "13.12.2026 16:03 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -30.4,
+      "label": "_d",
+      "msgno": "S58A",
+      "text": "No text"
+    },
+    {
+      "time": "13.12.2026 16:03 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -32.1,
+      "label": "_d",
+      "msgno": "S59A",
+      "text": "No text"
     }
   ]
 }
