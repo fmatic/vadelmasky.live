@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "13.12.2026 10:01 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -37.4,
-      "label": "SA",
-      "msgno": "S52A",
-      "text": "0EV100020V/"
-    },
-    {
-      "time": "13.12.2026 10:29 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -34.9,
-      "label": "Q0",
-      "msgno": "S61A",
-      "text": "No text"
-    },
-    {
       "time": "13.12.2026 10:29 UTC",
       "source": "ACARS",
       "flight": "GR0000",
@@ -329,6 +307,28 @@
       "label": "_d",
       "msgno": "S67A",
       "text": "No text"
+    },
+    {
+      "time": "13.12.2026 12:45 UTC",
+      "source": "ACARS",
+      "flight": "HO1662",
+      "tail": "B-207N",
+      "freq": 131.825,
+      "level": -35.2,
+      "label": "83",
+      "msgno": "M21A",
+      "text": "EGCC,ZSPD,131245, 61.20,  25.76,36885,274,  61.8, 53300, 52994, 52997"
+    },
+    {
+      "time": "13.12.2026 12:46 UTC",
+      "source": "ACARS",
+      "flight": "HO1662",
+      "tail": "B-207N",
+      "freq": 131.825,
+      "level": -34.2,
+      "label": "H1",
+      "msgno": "D99B",
+      "text": "00"
     }
   ]
 }
