@@ -1,61 +1,6 @@
 {
   "messages": [
     {
-      "time": "13.12.2026 09:59 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -39.7,
-      "label": "SA",
-      "msgno": "S48A",
-      "text": "0EV095059V/"
-    },
-    {
-      "time": "13.12.2026 09:59 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -39.6,
-      "label": "SA",
-      "msgno": "S48A",
-      "text": "0EV095059V/"
-    },
-    {
-      "time": "13.12.2026 10:00 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -39.3,
-      "label": "SA",
-      "msgno": "S48A",
-      "text": "0EV095059V/"
-    },
-    {
-      "time": "13.12.2026 10:00 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -39.9,
-      "label": "SA",
-      "msgno": "S50A",
-      "text": "0EV095946V/"
-    },
-    {
-      "time": "13.12.2026 10:00 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -39.1,
-      "label": "Q0",
-      "msgno": "S51A",
-      "text": "No text"
-    },
-    {
       "time": "13.12.2026 10:01 UTC",
       "source": "ACARS",
       "flight": "GR0000",
@@ -329,6 +274,61 @@
       "label": "16",
       "msgno": "M83A",
       "text": "POSA1N61912E 27401,AGIVU  ,112856,320,NISIX  ,121036,-60, 34, 264,819"
+    },
+    {
+      "time": "13.12.2026 11:38 UTC",
+      "source": "ACARS",
+      "flight": "CK0205",
+      "tail": "B-22A2",
+      "freq": 131.825,
+      "level": -32.6,
+      "label": "_d",
+      "msgno": "S65A",
+      "text": "No text"
+    },
+    {
+      "time": "13.12.2026 11:38 UTC",
+      "source": "ACARS",
+      "flight": "CK0205",
+      "tail": "B-22A2",
+      "freq": 131.825,
+      "level": -33.0,
+      "label": "H1",
+      "msgno": "E28A",
+      "text": "AIC,R,24,23,9,9,10,-3,24,23,10,10,10,10,29,30,11,12,18,4,21,0.50,0.44,0.24,0.18,0.00,0.00,0.29,2,1,2,2,1,2,1,0.98,0.00,0.00,OFF,OFF,11,1,18.3,129.5,2,1,18.7,130.9,52.3,43.9,1,10,0.00,0.98,10,127,0.10,0.51,-"
+    },
+    {
+      "time": "13.12.2026 11:38 UTC",
+      "source": "ACARS",
+      "flight": "CK0205",
+      "tail": "B-22A2",
+      "freq": 131.825,
+      "level": -30.2,
+      "label": "H1",
+      "msgno": "E28B",
+      "text": "AIC,R,24,23,9,9,10,-3,24,23,10,10,10,10,29,30,11,12,18,4,21,0.50,0.44,0.24,0.18,0.00,0.00,0.29,2,1,2,2,1,2,1,0.98,0.00,0.00,OFF,OFF,11,1,18.3,129.5,2,1,18.7,130.9,52.3,43.9,1,10,0.00,0.98,10,127,0.10,0.51,-25,124,0.90,0.49,-14,164,0.98,0.83,-26,47,CLSD,OPEN,-7,70,CLSD,OPEN,-7,58,CLSD,CLSD,5.1,4.6,CARGO A/C LWR FWD,06,DEC,26,11,42,50"
+    },
+    {
+      "time": "13.12.2026 11:38 UTC",
+      "source": "ACARS",
+      "flight": "CK0205",
+      "tail": "B-22A2",
+      "freq": 131.825,
+      "level": -35.9,
+      "label": "H1",
+      "msgno": "E29A",
+      "text": "AIS,R,CLOSED,CLOSED,OPEN,OPEN,CLOSED,OPEN,CLOSED,CLOSED,183,182,48,46,48,41,96,121,17,107,81,81,OPEN,CLOSED,OPEN,CLOSED,CRUISE,4400,0,0,AUTO,8.5,0.09,0.20,L,,,,06,DEC,26,11,43,05"
+    },
+    {
+      "time": "13.12.2026 11:39 UTC",
+      "source": "ACARS",
+      "flight": "CK0205",
+      "tail": "B-22A2",
+      "freq": 131.825,
+      "level": -31.4,
+      "label": "H1",
+      "msgno": "O55A",
+      "text": "SS0340F_ 26\r\nB-22A2  CKK205ZSPDEHAM061226114431ER\r\n30131996826-3050 51623168BSM79967A21\r\n4796101120 2601131226 113946\r\n  0 000  0  000)\r\n  0 000  0  000)\r\n11111111111111111\r\n  31995\r\n      ) 4 42N    )16.)\r"
     }
   ]
 }
