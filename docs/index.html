@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">13.12.2026 06:49 UTC</div>
+        <div class="value">13.12.2026 06:54 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,30 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN4MP</div>
+                    <div class="meta">ICAO 461E1C · REG OH-LKM · TYPE E190</div>
+                </div>
+                <div class="alt-badge high">31700 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>8.0 kt</b></div>
+                    <div><span>Track</span><b>-°</b></div>
+                    <div><span>Position</span><b>59.5850, 28.2366</b></div>
+                    <div><span>Last seen</span><b>13.12.2026 06:52 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LKM" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -286,7 +310,7 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>13.12.2026 06:45 UTC</b></div>
+                    <div><span>Last seen</span><b>13.12.2026 06:50 UTC</b></div>
                 </div>
             </div>
 
@@ -579,30 +603,6 @@ footer {
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-227X" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">FIN4MP</div>
-                    <div class="meta">ICAO 461E1C · REG OH-LKM · TYPE E190</div>
-                </div>
-                <div class="alt-badge high">31700 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>8.0 kt</b></div>
-                    <div><span>Track</span><b>-°</b></div>
-                    <div><span>Position</span><b>59.5850, 28.2366</b></div>
-                    <div><span>Last seen</span><b>13.12.2026 04:24 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LKM" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -1146,7 +1146,7 @@ B-2092  CAO101EDDFZBAA121226231426ER
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F7", "flight": "FIN3PJ", "lat": 62.007395, "lon": 26.898295, "alt": 17000, "speed": 277.0, "last_seen": "13.12.2026 06:16 UTC"}, {"hex": "4601FF", "flight": "FIN481", "lat": 62.616717, "lon": 26.548356, "alt": 22000, "speed": 266.5, "last_seen": "13.12.2026 06:13 UTC"}, {"hex": "461F6D", "flight": "FIN541", "lat": 61.686996, "lon": 25.141329, "alt": 35225, "speed": 420.0, "last_seen": "13.12.2026 06:04 UTC"}, {"hex": "78044E", "flight": "CAO3159", "lat": 61.36, "lon": 25.787, "alt": 38000, "speed": 484.0, "last_seen": "13.12.2026 05:00 UTC"}, {"hex": "461E1C", "flight": "FIN4MP", "lat": 59.585049, "lon": 28.236568, "alt": 31700, "speed": 8.0, "last_seen": "13.12.2026 04:24 UTC"}];
+const aircraft = [{"hex": "461E1C", "flight": "FIN4MP", "lat": 59.585049, "lon": 28.236568, "alt": 31700, "speed": 8.0, "last_seen": "13.12.2026 06:52 UTC"}, {"hex": "4601F7", "flight": "FIN3PJ", "lat": 62.007395, "lon": 26.898295, "alt": 17000, "speed": 277.0, "last_seen": "13.12.2026 06:16 UTC"}, {"hex": "4601FF", "flight": "FIN481", "lat": 62.616717, "lon": 26.548356, "alt": 22000, "speed": 266.5, "last_seen": "13.12.2026 06:13 UTC"}, {"hex": "461F6D", "flight": "FIN541", "lat": 61.686996, "lon": 25.141329, "alt": 35225, "speed": 420.0, "last_seen": "13.12.2026 06:04 UTC"}, {"hex": "78044E", "flight": "CAO3159", "lat": 61.36, "lon": 25.787, "alt": 38000, "speed": 484.0, "last_seen": "13.12.2026 05:00 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
