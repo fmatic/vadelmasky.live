@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "14.12.2026 07:20 UTC",
-      "source": "ACARS",
-      "flight": "N70361",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -25.9,
-      "label": "SA",
-      "msgno": "S29A",
-      "text": "0EV072049V"
-    },
-    {
-      "time": "14.12.2026 07:21 UTC",
-      "source": "ACARS",
-      "flight": "N70361",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -26.7,
-      "label": "B9",
-      "msgno": "L05A",
-      "text": "/EFKU.TI2/024EFKUA873F"
-    },
-    {
       "time": "14.12.2026 07:21 UTC",
       "source": "ACARS",
       "flight": "N70361",
@@ -329,6 +307,28 @@
       "label": "5V",
       "msgno": "S35A",
       "text": "No text"
+    },
+    {
+      "time": "14.12.2026 20:36 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -38.8,
+      "label": "SA",
+      "msgno": "S49A",
+      "text": "0LS203637VH"
+    },
+    {
+      "time": "14.12.2026 20:39 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -31.9,
+      "label": "H1",
+      "msgno": "C33A",
+      "text": ".1/WRN/WN2612142039  345801006NAV GPS 2 FAULT"
     }
   ]
 }
