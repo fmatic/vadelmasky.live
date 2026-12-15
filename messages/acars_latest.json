@@ -1,83 +1,6 @@
 {
   "messages": [
     {
-      "time": "14.12.2026 20:46 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -34.9,
-      "label": "H1",
-      "msgno": "C37A",
-      "text": ".1/FLR/FR2612142045  34361606MMR1   1,IR1,IR3,IR2,AFS,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
-    },
-    {
-      "time": "14.12.2026 20:47 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -36.2,
-      "label": "11",
-      "msgno": "M69A",
-      "text": "POS\r\nCAS 270,LAT N 61.878,LON E 28.365,ALT 35003,FOB 127800,UTC 204747,PD ----.--,WD 355,WS   62,TAT - 25"
-    },
-    {
-      "time": "15.12.2026 03:03 UTC",
-      "source": "ACARS",
-      "flight": "BR0071",
-      "tail": "B-16716",
-      "freq": 131.725,
-      "level": -33.7,
-      "label": "Q0",
-      "msgno": "S26A",
-      "text": "No text"
-    },
-    {
-      "time": "15.12.2026 04:02 UTC",
-      "source": "ACARS",
-      "flight": "N70290",
-      "tail": "OH-ATM",
-      "freq": 131.825,
-      "level": -27.3,
-      "label": "B9",
-      "msgno": "L02A",
-      "text": "/EFHK.TI2/024EFHKAFE13"
-    },
-    {
-      "time": "15.12.2026 04:02 UTC",
-      "source": "ACARS",
-      "flight": "N70290",
-      "tail": "OH-ATM",
-      "freq": 131.825,
-      "level": -35.5,
-      "label": "_d",
-      "msgno": "S06A",
-      "text": "No text"
-    },
-    {
-      "time": "15.12.2026 04:02 UTC",
-      "source": "ACARS",
-      "flight": "N70290",
-      "tail": "OH-ATM",
-      "freq": 131.825,
-      "level": -31.5,
-      "label": "_d",
-      "msgno": "S07A",
-      "text": "No text"
-    },
-    {
-      "time": "15.12.2026 04:04 UTC",
-      "source": "ACARS",
-      "flight": "N70290",
-      "tail": "OH-ATM",
-      "freq": 131.825,
-      "level": -29.9,
-      "label": "80",
-      "msgno": "M03A",
-      "text": "3701 INRANG 0290/15 EFJY/EFHK .OH-ATM\r\n/ETA 0433/ERT     "
-    },
-    {
       "time": "15.12.2026 04:05 UTC",
       "source": "ACARS",
       "flight": "N70290",
@@ -329,6 +252,83 @@
       "label": "H1",
       "msgno": "C25A",
       "text": ".1/FLR/FR2612151536  34363106IR1    1,,,,,,,MMR1-GPSSU1(40RT1-1SN1) MMR2-GPSSU2(40RT2-1SN2),HARD"
+    },
+    {
+      "time": "15.12.2026 15:40 UTC",
+      "source": "ACARS",
+      "flight": "CA3158",
+      "tail": "B-6113",
+      "freq": 131.725,
+      "level": -25.4,
+      "label": "12",
+      "msgno": "M97A",
+      "text": "WXR FS ZWWW,ZBAA,ZGGG"
+    },
+    {
+      "time": "15.12.2026 15:40 UTC",
+      "source": "ACARS",
+      "flight": "CA3158",
+      "tail": "B-6113",
+      "freq": 131.725,
+      "level": -25.3,
+      "label": "12",
+      "msgno": "M97A",
+      "text": "WXR FS ZWWW,ZBAA,ZGGG"
+    },
+    {
+      "time": "15.12.2026 15:41 UTC",
+      "source": "ACARS",
+      "flight": "CA3158",
+      "tail": "B-6113",
+      "freq": 131.825,
+      "level": -26.2,
+      "label": "Q0",
+      "msgno": "S29A",
+      "text": "No text"
+    },
+    {
+      "time": "15.12.2026 15:41 UTC",
+      "source": "ACARS",
+      "flight": "CA3158",
+      "tail": "B-6113",
+      "freq": 131.825,
+      "level": -24.9,
+      "label": "SA",
+      "msgno": "S30A",
+      "text": "0EV154109VS"
+    },
+    {
+      "time": "15.12.2026 15:41 UTC",
+      "source": "ACARS",
+      "flight": "CA3158",
+      "tail": "B-6113",
+      "freq": 131.825,
+      "level": -24.7,
+      "label": "_d",
+      "msgno": "S31A",
+      "text": "No text"
+    },
+    {
+      "time": "15.12.2026 15:41 UTC",
+      "source": "ACARS",
+      "flight": "CA3158",
+      "tail": "B-6113",
+      "freq": 131.825,
+      "level": -27.2,
+      "label": "_d",
+      "msgno": "S34A",
+      "text": "No text"
+    },
+    {
+      "time": "15.12.2026 15:42 UTC",
+      "source": "ACARS",
+      "flight": "CA3158",
+      "tail": "B-6113",
+      "freq": 131.825,
+      "level": -30.8,
+      "label": "_d",
+      "msgno": "S39A",
+      "text": "No text"
     }
   ]
 }
