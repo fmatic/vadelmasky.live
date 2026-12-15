@@ -1,94 +1,6 @@
 {
   "messages": [
     {
-      "time": "14.12.2026 18:38 UTC",
-      "source": "ACARS",
-      "flight": "N70346",
-      "tail": "OH-ATO",
-      "freq": 131.825,
-      "level": -36.6,
-      "label": "5V",
-      "msgno": "S35A",
-      "text": "No text"
-    },
-    {
-      "time": "14.12.2026 20:36 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -38.8,
-      "label": "SA",
-      "msgno": "S49A",
-      "text": "0LS203637VH"
-    },
-    {
-      "time": "14.12.2026 20:39 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -31.9,
-      "label": "H1",
-      "msgno": "C33A",
-      "text": ".1/WRN/WN2612142039  345801006NAV GPS 2 FAULT"
-    },
-    {
-      "time": "14.12.2026 20:40 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -31.9,
-      "label": "H1",
-      "msgno": "C34A",
-      "text": ".1/FLR/FR2612142039  34363106IR3    1,IR2,IR1,AFS,,,,MMR2-GPSSU2(40RT2-1SN2),HARD"
-    },
-    {
-      "time": "14.12.2026 20:42 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -34.5,
-      "label": "_d",
-      "msgno": "S52A",
-      "text": "No text"
-    },
-    {
-      "time": "14.12.2026 20:42 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -34.8,
-      "label": "_d",
-      "msgno": "S53A",
-      "text": "No text"
-    },
-    {
-      "time": "14.12.2026 20:43 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -32.2,
-      "label": "SA",
-      "msgno": "S54A",
-      "text": "0LS204342VH"
-    },
-    {
-      "time": "14.12.2026 20:44 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -31.5,
-      "label": "H1",
-      "msgno": "C35A",
-      "text": ".1/FLR/FR2612142043  34361606MMR2   1,,,,,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
-    },
-    {
       "time": "14.12.2026 20:45 UTC",
       "source": "ACARS",
       "flight": "MU0708",
@@ -328,6 +240,94 @@
       "level": -29.0,
       "label": "_d",
       "msgno": "S41A",
+      "text": "No text"
+    },
+    {
+      "time": "15.12.2026 12:31 UTC",
+      "source": "ACARS",
+      "flight": "N70486",
+      "tail": "OH-ATJ",
+      "freq": 131.825,
+      "level": -36.7,
+      "label": "SA",
+      "msgno": "S84A",
+      "text": "0EV123108V"
+    },
+    {
+      "time": "15.12.2026 12:31 UTC",
+      "source": "ACARS",
+      "flight": "N70486",
+      "tail": "OH-ATJ",
+      "freq": 131.825,
+      "level": -33.3,
+      "label": "B9",
+      "msgno": "L08A",
+      "text": "/EFHK.TI2/024EFHKAFE13"
+    },
+    {
+      "time": "15.12.2026 12:31 UTC",
+      "source": "ACARS",
+      "flight": "N70486",
+      "tail": "OH-ATJ",
+      "freq": 131.825,
+      "level": -35.2,
+      "label": "_d",
+      "msgno": "S85A",
+      "text": "No text"
+    },
+    {
+      "time": "15.12.2026 12:31 UTC",
+      "source": "ACARS",
+      "flight": "N70486",
+      "tail": "OH-ATJ",
+      "freq": 131.825,
+      "level": -35.5,
+      "label": "_d",
+      "msgno": "S86A",
+      "text": "No text"
+    },
+    {
+      "time": "15.12.2026 12:31 UTC",
+      "source": "ACARS",
+      "flight": "N70486",
+      "tail": "OH-ATJ",
+      "freq": 131.825,
+      "level": -38.1,
+      "label": "_d",
+      "msgno": "S87A",
+      "text": "No text"
+    },
+    {
+      "time": "15.12.2026 12:31 UTC",
+      "source": "ACARS",
+      "flight": "N70486",
+      "tail": "OH-ATJ",
+      "freq": 131.825,
+      "level": -39.8,
+      "label": "_d",
+      "msgno": "S88A",
+      "text": "No text"
+    },
+    {
+      "time": "15.12.2026 12:32 UTC",
+      "source": "ACARS",
+      "flight": "N70486",
+      "tail": "OH-ATJ",
+      "freq": 131.825,
+      "level": -35.9,
+      "label": "80",
+      "msgno": "M11A",
+      "text": "3701 INRANG 0486/15 EFKS/EFHK .OH-ATJ\r\n/ETA 1253/ERT     "
+    },
+    {
+      "time": "15.12.2026 12:32 UTC",
+      "source": "ACARS",
+      "flight": "N70486",
+      "tail": "OH-ATJ",
+      "freq": 131.825,
+      "level": -36.7,
+      "label": "_d",
+      "msgno": "S89A",
       "text": "No text"
     }
   ]
