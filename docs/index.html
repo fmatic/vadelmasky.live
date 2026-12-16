@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">1</div>
+        <div class="value">0</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">16.12.2026 06:34 UTC</div>
+        <div class="value">16.12.2026 06:39 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -274,19 +274,43 @@ footer {
         <article class="aircraft-card">
             <div class="aircraft-top">
                 <div>
-                    <div class="flight">FIN7AZ</div>
-                    <div class="meta">ICAO 461FA8 · REG OH-LZS · TYPE A321</div>
+                    <div class="flight">RU7B02</div>
+                    <div class="meta">ICAO 4677E7 · REG TWR · TYPE TWR</div>
                 </div>
-                <div class="alt-badge mid">19975 ft</div>
+                <div class="alt-badge unknown">-</div>
             </div>
 
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>402.1 kt</b></div>
-                    <div><span>Track</span><b>181.14°</b></div>
-                    <div><span>Position</span><b>61.2993, 25.2807</b></div>
-                    <div><span>Last seen</span><b>16.12.2026 06:34 UTC</b></div>
+                    <div><span>Speed</span><b>- kt</b></div>
+                    <div><span>Track</span><b>-°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>16.12.2026 06:36 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/TWR" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN7AZ</div>
+                    <div class="meta">ICAO 461FA8 · REG OH-LZS · TYPE A321</div>
+                </div>
+                <div class="alt-badge mid">17900 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>380.1 kt</b></div>
+                    <div><span>Track</span><b>181.21°</b></div>
+                    <div><span>Position</span><b>61.1723, 25.2749</b></div>
+                    <div><span>Last seen</span><b>16.12.2026 06:35 UTC</b></div>
                 </div>
             </div>
 
@@ -507,30 +531,6 @@ footer {
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATM" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">RU7B02</div>
-                    <div class="meta">ICAO 4677E7 · REG TWR · TYPE TWR</div>
-                </div>
-                <div class="alt-badge unknown">-</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>- kt</b></div>
-                    <div><span>Track</span><b>-°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>16.12.2026 03:57 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/TWR" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -883,7 +883,7 @@ footer {
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "461FA8", "flight": "FIN7AZ", "lat": 61.299335, "lon": 25.28066, "alt": 19975, "speed": 402.1, "last_seen": "16.12.2026 06:34 UTC"}, {"hex": "467891", "flight": "T22", "lat": 62.373854, "lon": 26.347433, "alt": 19000, "speed": 189.4, "last_seen": "16.12.2026 06:24 UTC"}, {"hex": "461FA4", "flight": "FIN448", "lat": 61.210141, "lon": 25.275574, "alt": 17925, "speed": 394.1, "last_seen": "16.12.2026 05:53 UTC"}, {"hex": "4601F2", "flight": "FIN9D", "lat": 60.909507, "lon": 25.315737, "alt": 20025, "speed": 304.1, "last_seen": "16.12.2026 05:51 UTC"}, {"hex": "4601FD", "flight": "FIN8FA", "lat": 60.705701, "lon": 25.373121, "alt": 19950, "speed": 256.1, "last_seen": "16.12.2026 04:12 UTC"}, {"hex": "4601FA", "flight": "FIN8KH", "lat": 61.718026, "lon": 25.401713, "alt": 18025, "speed": 267.0, "last_seen": "16.12.2026 04:09 UTC"}];
+const aircraft = [{"hex": "461FA8", "flight": "FIN7AZ", "lat": 61.172341, "lon": 25.274862, "alt": 17900, "speed": 380.1, "last_seen": "16.12.2026 06:35 UTC"}, {"hex": "467891", "flight": "T22", "lat": 62.373854, "lon": 26.347433, "alt": 19000, "speed": 189.4, "last_seen": "16.12.2026 06:24 UTC"}, {"hex": "461FA4", "flight": "FIN448", "lat": 61.210141, "lon": 25.275574, "alt": 17925, "speed": 394.1, "last_seen": "16.12.2026 05:53 UTC"}, {"hex": "4601F2", "flight": "FIN9D", "lat": 60.909507, "lon": 25.315737, "alt": 20025, "speed": 304.1, "last_seen": "16.12.2026 05:51 UTC"}, {"hex": "4601FD", "flight": "FIN8FA", "lat": 60.705701, "lon": 25.373121, "alt": 19950, "speed": 256.1, "last_seen": "16.12.2026 04:12 UTC"}, {"hex": "4601FA", "flight": "FIN8KH", "lat": 61.718026, "lon": 25.401713, "alt": 18025, "speed": 267.0, "last_seen": "16.12.2026 04:09 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
