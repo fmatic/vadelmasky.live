@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "16.12.2026 14:13 UTC",
-      "source": "ACARS",
-      "flight": "CA3160",
-      "tail": "B-6092",
-      "freq": 131.825,
-      "level": -45.0,
-      "label": "H1",
-      "msgno": "C18A",
-      "text": ".1/FLR/FR2612161412  34361606MMR2   1,IR3,IR2,IR1,,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
-    },
-    {
       "time": "16.12.2026 14:14 UTC",
       "source": "ACARS",
       "flight": "N41289",
@@ -329,6 +318,17 @@
       "label": "B9",
       "msgno": "L15A",
       "text": "/EFHK.TI2/024EFHKAFE13"
+    },
+    {
+      "time": "16.12.2026 23:46 UTC",
+      "source": "ACARS",
+      "flight": "N70511",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -43.9,
+      "label": "5V",
+      "msgno": "S11A",
+      "text": "No text"
     }
   ]
 }
