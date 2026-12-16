@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "15.12.2026 22:22 UTC",
-      "source": "ACARS",
-      "flight": "CA1154",
-      "tail": "B-6117",
-      "freq": 131.825,
-      "level": -30.2,
-      "label": "12",
-      "msgno": "M32A",
-      "text": "WXR FS ZUUU,ZBAA,ZSHC"
-    },
-    {
-      "time": "15.12.2026 22:23 UTC",
-      "source": "ACARS",
-      "flight": "CA1154",
-      "tail": "B-6117",
-      "freq": 131.825,
-      "level": -32.5,
-      "label": "_d",
-      "msgno": "S75A",
-      "text": "No text"
-    },
-    {
       "time": "15.12.2026 22:23 UTC",
       "source": "ACARS",
       "flight": "CA1154",
@@ -328,6 +306,28 @@
       "level": -38.9,
       "label": "_d",
       "msgno": "S97A",
+      "text": "No text"
+    },
+    {
+      "time": "16.12.2026 12:55 UTC",
+      "source": "ACARS",
+      "flight": "N70486",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -31.0,
+      "label": "80",
+      "msgno": "M11A",
+      "text": "/HELWBAY.3B01 OTHER  0486/16 EFKS/EFHK .OH-ATE\r\nAMBULIFT STAND224\r\nETA AT STAND 1328UTC"
+    },
+    {
+      "time": "16.12.2026 12:57 UTC",
+      "source": "ACARS",
+      "flight": "N70486",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -32.1,
+      "label": "5V",
+      "msgno": "S98A",
       "text": "No text"
     }
   ]
