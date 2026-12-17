@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "17.12.2026 14:16 UTC",
-      "source": "ACARS",
-      "flight": "N41289",
-      "tail": "RA73315",
-      "freq": 131.725,
-      "level": -42.2,
-      "label": "H1",
-      "msgno": "F34A",
-      "text": "PRG/FNNWS1289/DTURAS,,280,072831,29CD7E"
-    },
-    {
-      "time": "17.12.2026 14:16 UTC",
-      "source": "ACARS",
-      "flight": "N41289",
-      "tail": "RA73315",
-      "freq": 131.725,
-      "level": -43.7,
-      "label": "H1",
-      "msgno": "F34A",
-      "text": "PRG/FNNWS1289/DTURAS,,280,072831,29CD7E"
-    },
-    {
       "time": "17.12.2026 14:17 UTC",
       "source": "ACARS",
       "flight": "N40285",
@@ -329,6 +307,28 @@
       "label": "11",
       "msgno": "M39A",
       "text": "POS\r\nCAS 259,LAT N 62.069,LON E 28.164,ALT 37998,FOB 41320,UTC 153416,PD ----.--,WD 263,WS   64,TAT - 26"
+    },
+    {
+      "time": "17.12.2026 15:40 UTC",
+      "source": "ACARS",
+      "flight": "MU0289",
+      "tail": "B-6543",
+      "freq": 131.725,
+      "level": -28.3,
+      "label": "SA",
+      "msgno": "S77A",
+      "text": "0LS154031V"
+    },
+    {
+      "time": "17.12.2026 15:43 UTC",
+      "source": "ACARS",
+      "flight": "MU0289",
+      "tail": "B-6543",
+      "freq": 131.725,
+      "level": -25.9,
+      "label": "SA",
+      "msgno": "S80A",
+      "text": "0LS154311V"
     }
   ]
 }
