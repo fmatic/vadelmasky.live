@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">17.12.2026 04:49 UTC</div>
+        <div class="value">17.12.2026 04:54 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -277,16 +277,16 @@ footer {
                     <div class="flight">T43</div>
                     <div class="meta">ICAO 467894 · REG PI-05 · TYPE PC12</div>
                 </div>
-                <div class="alt-badge low">8600 ft</div>
+                <div class="alt-badge mid">16250 ft</div>
             </div>
 
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>165.1 kt</b></div>
-                    <div><span>Track</span><b>189.06°</b></div>
-                    <div><span>Position</span><b>62.2166, 25.6822</b></div>
-                    <div><span>Last seen</span><b>17.12.2026 04:49 UTC</b></div>
+                    <div><span>Speed</span><b>172.0 kt</b></div>
+                    <div><span>Track</span><b>188.7°</b></div>
+                    <div><span>Position</span><b>61.9812, 25.6019</b></div>
+                    <div><span>Last seen</span><b>17.12.2026 04:54 UTC</b></div>
                 </div>
             </div>
 
@@ -665,6 +665,24 @@ footer {
         <article class="acars-card">
             <div class="acars-head">
                 <div>
+                    <div class="acars-flight">CA3055</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-6093 · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">17.12.2026 04:51 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label SA · Msg S57A · Level -45.1 dB
+            </div>
+
+            <div class="acars-text">0LS045128V</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
                     <div class="acars-flight">N70290</div>
                     <div class="acars-meta">
                         ACARS · Tail OH-ATM · 131.825 MHz
@@ -864,30 +882,12 @@ footer {
             <div class="acars-text">No text</div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">N70290</div>
-                    <div class="acars-meta">
-                        ACARS · Tail OH-ATM · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">17.12.2026 03:53 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label SA · Msg S01A · Level -26.2 dB
-            </div>
-
-            <div class="acars-text">0EV035304V</div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "467894", "flight": "T43", "lat": 62.216629, "lon": 25.68217, "alt": 8600, "speed": 165.1, "last_seen": "17.12.2026 04:49 UTC"}, {"hex": "4601FA", "flight": "FIN8KH", "lat": 61.461244, "lon": 25.42277, "alt": 18000, "speed": 246.8, "last_seen": "17.12.2026 04:09 UTC"}];
+const aircraft = [{"hex": "467894", "flight": "T43", "lat": 61.981155, "lon": 25.601872, "alt": 16250, "speed": 172.0, "last_seen": "17.12.2026 04:54 UTC"}, {"hex": "4601FA", "flight": "FIN8KH", "lat": 61.461244, "lon": 25.42277, "alt": 18000, "speed": 246.8, "last_seen": "17.12.2026 04:09 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
