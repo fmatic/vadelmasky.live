@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "17.12.2026 14:20 UTC",
-      "source": "ACARS",
-      "flight": "N41289",
-      "tail": "RA73315",
-      "freq": 131.725,
-      "level": -42.2,
-      "label": "H1",
-      "msgno": "F34A",
-      "text": "PRG/FNNWS1289/DTURAS,,280,072831,29CD7E"
-    },
-    {
-      "time": "17.12.2026 14:21 UTC",
-      "source": "ACARS",
-      "flight": "N70440",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -46.3,
-      "label": "_d",
-      "msgno": "S14A",
-      "text": "No text"
-    },
-    {
       "time": "17.12.2026 14:21 UTC",
       "source": "ACARS",
       "flight": "N41289",
@@ -329,6 +307,28 @@
       "label": "H1",
       "msgno": "F34A",
       "text": "PRG/FNNWS1289/DTURAS,,280,072831,29CD7E"
+    },
+    {
+      "time": "17.12.2026 19:57 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-6543",
+      "freq": 131.725,
+      "level": -40.9,
+      "label": "80",
+      "msgno": "M71A",
+      "text": "TXT\r\nD3-79803,MU290 FL350,EEP1 2054/ETP1 2139,EXP1 2247,,,,"
+    },
+    {
+      "time": "17.12.2026 19:58 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-6543",
+      "freq": 131.725,
+      "level": -40.7,
+      "label": "SA",
+      "msgno": "S45A",
+      "text": "0LS195810V"
     }
   ]
 }
