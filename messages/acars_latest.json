@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "17.12.2026 16:56 UTC",
-      "source": "ACARS",
-      "flight": "ZD0000",
-      "tail": "YRTRO",
-      "freq": 131.725,
-      "level": -45.3,
-      "label": "44",
-      "msgno": "M39A",
-      "text": "00POS02,N62575E024381,250,EFKT,EVRA,1217,1656,1754,003.8"
-    },
-    {
       "time": "17.12.2026 17:18 UTC",
       "source": "ACARS",
       "flight": "N70394",
@@ -329,6 +318,17 @@
       "label": "5V",
       "msgno": "S95A",
       "text": "No text"
+    },
+    {
+      "time": "18.12.2026 12:36 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -26.3,
+      "label": "14",
+      "msgno": "M31A",
+      "text": "POS\r\n18DEC,1236,270,35993,N 61.893,E 26.495,31245,  51,178"
     }
   ]
 }
