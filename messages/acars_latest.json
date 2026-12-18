@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "17.12.2026 19:57 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -40.9,
-      "label": "80",
-      "msgno": "M71A",
-      "text": "TXT\r\nD3-79803,MU290 FL350,EEP1 2054/ETP1 2139,EXP1 2247,,,,"
-    },
-    {
-      "time": "17.12.2026 19:58 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -40.7,
-      "label": "SA",
-      "msgno": "S45A",
-      "text": "0LS195810V"
-    },
-    {
-      "time": "17.12.2026 20:02 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -39.5,
-      "label": "11",
-      "msgno": "M72A",
-      "text": "POS\r\nCAS 274,LAT N 61.928,LON E 27.301,ALT 34995,FOB 123400,UTC 200234,PD ----.--,WD 265,WS   53,TAT - 26"
-    },
-    {
-      "time": "17.12.2026 20:03 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -37.2,
-      "label": "SA",
-      "msgno": "S51A",
-      "text": "0LS200300V"
-    },
-    {
       "time": "17.12.2026 20:38 UTC",
       "source": "ACARS",
       "flight": "MU0708",
@@ -329,6 +285,50 @@
       "label": "_d",
       "msgno": "S81A",
       "text": "No text"
+    },
+    {
+      "time": "18.12.2026 13:01 UTC",
+      "source": "ACARS",
+      "flight": "CA3159",
+      "tail": "B-6113",
+      "freq": 131.725,
+      "level": -27.3,
+      "label": "B9",
+      "msgno": "M49A",
+      "text": "/EHAM.TI2/040EHAMACFFA"
+    },
+    {
+      "time": "18.12.2026 13:01 UTC",
+      "source": "ACARS",
+      "flight": "CA3159",
+      "tail": "B-6113",
+      "freq": 131.725,
+      "level": -29.1,
+      "label": "_d",
+      "msgno": "S35A",
+      "text": "No text"
+    },
+    {
+      "time": "18.12.2026 13:01 UTC",
+      "source": "ACARS",
+      "flight": "CA3159",
+      "tail": "B-6113",
+      "freq": 131.725,
+      "level": -29.4,
+      "label": "_d",
+      "msgno": "S36A",
+      "text": "No text"
+    },
+    {
+      "time": "18.12.2026 13:03 UTC",
+      "source": "ACARS",
+      "flight": "CA3159",
+      "tail": "B-6113",
+      "freq": 131.725,
+      "level": -33.9,
+      "label": "10",
+      "msgno": "M50A",
+      "text": "POS181303,N 61.279,E 25.436,1524,420875,,,36004,40360"
     }
   ]
 }
