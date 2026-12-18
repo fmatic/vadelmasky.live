@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "17.12.2026 15:33 UTC",
-      "source": "ACARS",
-      "flight": "MU0289",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -43.3,
-      "label": "SA",
-      "msgno": "S71A",
-      "text": "0LS153321V"
-    },
-    {
       "time": "17.12.2026 15:34 UTC",
       "source": "ACARS",
       "flight": "MU0289",
@@ -329,6 +318,17 @@
       "label": "_d",
       "msgno": "S40A",
       "text": "No text"
+    },
+    {
+      "time": "18.12.2026 11:12 UTC",
+      "source": "ACARS",
+      "flight": "MU0229",
+      "tail": "B-5938",
+      "freq": 131.725,
+      "level": -32.5,
+      "label": "11",
+      "msgno": "M32A",
+      "text": "POS\r\nCAS 251,LAT N 62.073,LON E 27.088,ALT 38007,FOB 51160,UTC 111243,PD ----.--,WD 319,WS   45,TAT - 37"
     }
   ]
 }
