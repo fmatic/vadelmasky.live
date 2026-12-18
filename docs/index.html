@@ -237,7 +237,7 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">16</div>
+        <div class="value">17</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">18.12.2026 04:24 UTC</div>
+        <div class="value">18.12.2026 04:29 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -277,20 +277,44 @@ footer {
                     <div class="flight">T23</div>
                     <div class="meta">ICAO 467892 · REG PI-03 · TYPE PC12</div>
                 </div>
-                <div class="alt-badge mid">11350 ft</div>
+                <div class="alt-badge mid">16000 ft</div>
             </div>
 
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>170.3 kt</b></div>
-                    <div><span>Track</span><b>189.46°</b></div>
-                    <div><span>Position</span><b>62.1758, 25.6856</b></div>
-                    <div><span>Last seen</span><b>18.12.2026 04:24 UTC</b></div>
+                    <div><span>Speed</span><b>271.8 kt</b></div>
+                    <div><span>Track</span><b>189.53°</b></div>
+                    <div><span>Position</span><b>61.8844, 25.5822</b></div>
+                    <div><span>Last seen</span><b>18.12.2026 04:29 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/PI-03" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">RU7B02</div>
+                    <div class="meta">ICAO 4677E7 · REG TWR · TYPE TWR</div>
+                </div>
+                <div class="alt-badge unknown">-</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>- kt</b></div>
+                    <div><span>Track</span><b>-°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>18.12.2026 04:26 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/TWR" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -893,7 +917,7 @@ ILMAN ILS JOS LAUKEE</div>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "467892", "flight": "T23", "lat": 62.175774, "lon": 25.685613, "alt": 11350, "speed": 170.3, "last_seen": "18.12.2026 04:24 UTC"}, {"hex": "4601FB", "flight": "FIN8KH", "lat": 61.391327, "lon": 25.56754, "alt": 15975, "speed": 256.6, "last_seen": "18.12.2026 04:18 UTC"}, {"hex": "461E1C", "flight": "FIN4MP", "lat": 61.537445, "lon": 25.29808, "alt": 25575, "speed": 451.5, "last_seen": "18.12.2026 04:16 UTC"}, {"hex": "461E1E", "flight": "FIN8MC", "lat": 61.68425, "lon": 25.250113, "alt": 22850, "speed": 442.0, "last_seen": "18.12.2026 04:14 UTC"}, {"hex": "4601F4", "flight": "FIN9D", "lat": 60.925288, "lon": 25.580586, "alt": 18750, "speed": 266.7, "last_seen": "18.12.2026 04:03 UTC"}];
+const aircraft = [{"hex": "467892", "flight": "T23", "lat": 61.884357, "lon": 25.582174, "alt": 16000, "speed": 271.8, "last_seen": "18.12.2026 04:29 UTC"}, {"hex": "4601FB", "flight": "FIN8KH", "lat": 61.391327, "lon": 25.56754, "alt": 15975, "speed": 256.6, "last_seen": "18.12.2026 04:18 UTC"}, {"hex": "461E1C", "flight": "FIN4MP", "lat": 61.537445, "lon": 25.29808, "alt": 25575, "speed": 451.5, "last_seen": "18.12.2026 04:16 UTC"}, {"hex": "461E1E", "flight": "FIN8MC", "lat": 61.68425, "lon": 25.250113, "alt": 22850, "speed": 442.0, "last_seen": "18.12.2026 04:14 UTC"}, {"hex": "4601F4", "flight": "FIN9D", "lat": 60.925288, "lon": 25.580586, "alt": 18750, "speed": 266.7, "last_seen": "18.12.2026 04:03 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
