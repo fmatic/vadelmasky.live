@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">2</div>
+        <div class="value">1</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">18.12.2026 03:49 UTC</div>
+        <div class="value">18.12.2026 03:54 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,30 +270,6 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">T23</div>
-                    <div class="meta">ICAO 467892 · REG PI-03 · TYPE PC12</div>
-                </div>
-                <div class="alt-badge low">3250 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>197.4 kt</b></div>
-                    <div><span>Track</span><b>313.15°</b></div>
-                    <div><span>Position</span><b>62.2993, 25.9040</b></div>
-                    <div><span>Last seen</span><b>18.12.2026 03:49 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/PI-03" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -307,14 +283,38 @@ footer {
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>287.0 kt</b></div>
-                    <div><span>Track</span><b>209.42°</b></div>
-                    <div><span>Position</span><b>61.9216, 26.4413</b></div>
-                    <div><span>Last seen</span><b>18.12.2026 03:49 UTC</b></div>
+                    <div><span>Speed</span><b>295.8 kt</b></div>
+                    <div><span>Track</span><b>202.66°</b></div>
+                    <div><span>Position</span><b>61.6581, 26.1835</b></div>
+                    <div><span>Last seen</span><b>18.12.2026 03:54 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATG" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">T23</div>
+                    <div class="meta">ICAO 467892 · REG PI-03 · TYPE PC12</div>
+                </div>
+                <div class="alt-badge low">2250 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>157.7 kt</b></div>
+                    <div><span>Track</span><b>314.23°</b></div>
+                    <div><span>Position</span><b>62.3359, 25.8197</b></div>
+                    <div><span>Last seen</span><b>18.12.2026 03:51 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/PI-03" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -821,7 +821,7 @@ ILMAN ILS JOS LAUKEE</div>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "467892", "flight": "T23", "lat": 62.299277, "lon": 25.903966, "alt": 3250, "speed": 197.4, "last_seen": "18.12.2026 03:49 UTC"}, {"hex": "4601F4", "flight": "FIN9D", "lat": 61.921552, "lon": 26.441345, "alt": 22025, "speed": 287.0, "last_seen": "18.12.2026 03:49 UTC"}];
+const aircraft = [{"hex": "4601F4", "flight": "FIN9D", "lat": 61.658113, "lon": 26.183472, "alt": 22025, "speed": 295.8, "last_seen": "18.12.2026 03:54 UTC"}, {"hex": "467892", "flight": "T23", "lat": 62.335876, "lon": 25.819702, "alt": 2250, "speed": 157.7, "last_seen": "18.12.2026 03:51 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
