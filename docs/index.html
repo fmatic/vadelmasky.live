@@ -242,12 +242,12 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">2</div>
+        <div class="value">3</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
     <div class="card">
-        <div class="value">10</div>
+        <div class="value">11</div>
         <div class="label">With position</div>
     </div>
 
@@ -257,12 +257,12 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">462.0 kt</div>
+        <div class="value">506.0 kt</div>
         <div class="label">Max speed</div>
     </div>
 
     <div class="card">
-        <div class="value">18.12.2026 07:09 UTC</div>
+        <div class="value">18.12.2026 07:14 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,54 +270,6 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">FIN5ET</div>
-                    <div class="meta">ICAO 4601FA · REG OH-ATM · TYPE AT75</div>
-                </div>
-                <div class="alt-badge mid">16000 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>285.6 kt</b></div>
-                    <div><span>Track</span><b>199.64°</b></div>
-                    <div><span>Position</span><b>61.4149, 25.9573</b></div>
-                    <div><span>Last seen</span><b>18.12.2026 07:09 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATM" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">Unknown</div>
-                    <div class="meta">ICAO 7805AA · REG B-2075 · TYPE B77L</div>
-                </div>
-                <div class="alt-badge unknown">-</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>- kt</b></div>
-                    <div><span>Track</span><b>-°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>18.12.2026 07:09 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-2075" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -334,11 +286,59 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>18.12.2026 06:59 UTC</b></div>
+                    <div><span>Last seen</span><b>18.12.2026 07:14 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/TWR" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN5ET</div>
+                    <div class="meta">ICAO 4601FA · REG OH-ATM · TYPE AT75</div>
+                </div>
+                <div class="alt-badge mid">16000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>284.7 kt</b></div>
+                    <div><span>Track</span><b>201.43°</b></div>
+                    <div><span>Position</span><b>61.0652, 25.6895</b></div>
+                    <div><span>Last seen</span><b>18.12.2026 07:14 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATM" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">CSG2518</div>
+                    <div class="meta">ICAO 7805AA · REG B-2075 · TYPE B77L</div>
+                </div>
+                <div class="alt-badge high">37000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>506.0 kt</b></div>
+                    <div><span>Track</span><b>86.84°</b></div>
+                    <div><span>Position</span><b>61.7476, 26.5429</b></div>
+                    <div><span>Last seen</span><b>18.12.2026 07:14 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-2075" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -1149,7 +1149,7 @@ CAS 274,LAT N 61.928,LON E 27.301,ALT 34995,FOB 123400,UTC 200234,PD ----.--,WD 
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601FA", "flight": "FIN5ET", "lat": 61.414878, "lon": 25.957336, "alt": 16000, "speed": 285.6, "last_seen": "18.12.2026 07:09 UTC"}, {"hex": "782079", "flight": "CAO1007", "lat": 61.62129, "lon": 25.225016, "alt": 32000, "speed": 453.5, "last_seen": "18.12.2026 06:27 UTC"}, {"hex": "4601FF", "flight": "FIN481", "lat": 62.481995, "lon": 26.250246, "alt": 18000, "speed": 264.4, "last_seen": "18.12.2026 06:26 UTC"}, {"hex": "461F63", "flight": "FIN7AZ", "lat": 61.255188, "lon": 25.257765, "alt": 19150, "speed": 370.2, "last_seen": "18.12.2026 06:20 UTC"}, {"hex": "461FA1", "flight": "FIN448", "lat": 61.73465, "lon": 25.228925, "alt": 25200, "speed": 415.0, "last_seen": "18.12.2026 05:41 UTC"}, {"hex": "467892", "flight": "T23", "lat": 61.598511, "lon": 25.482788, "alt": 16000, "speed": 275.9, "last_seen": "18.12.2026 04:34 UTC"}, {"hex": "4601FB", "flight": "FIN8KH", "lat": 61.391327, "lon": 25.56754, "alt": 15975, "speed": 256.6, "last_seen": "18.12.2026 04:18 UTC"}, {"hex": "461E1C", "flight": "FIN4MP", "lat": 61.537445, "lon": 25.29808, "alt": 25575, "speed": 451.5, "last_seen": "18.12.2026 04:16 UTC"}, {"hex": "461E1E", "flight": "FIN8MC", "lat": 61.68425, "lon": 25.250113, "alt": 22850, "speed": 442.0, "last_seen": "18.12.2026 04:14 UTC"}, {"hex": "4601F4", "flight": "FIN9D", "lat": 60.925288, "lon": 25.580586, "alt": 18750, "speed": 266.7, "last_seen": "18.12.2026 04:03 UTC"}];
+const aircraft = [{"hex": "4601FA", "flight": "FIN5ET", "lat": 61.065177, "lon": 25.689494, "alt": 16000, "speed": 284.7, "last_seen": "18.12.2026 07:14 UTC"}, {"hex": "7805AA", "flight": "CSG2518", "lat": 61.747587, "lon": 26.542867, "alt": 37000, "speed": 506.0, "last_seen": "18.12.2026 07:14 UTC"}, {"hex": "782079", "flight": "CAO1007", "lat": 61.62129, "lon": 25.225016, "alt": 32000, "speed": 453.5, "last_seen": "18.12.2026 06:27 UTC"}, {"hex": "4601FF", "flight": "FIN481", "lat": 62.481995, "lon": 26.250246, "alt": 18000, "speed": 264.4, "last_seen": "18.12.2026 06:26 UTC"}, {"hex": "461F63", "flight": "FIN7AZ", "lat": 61.255188, "lon": 25.257765, "alt": 19150, "speed": 370.2, "last_seen": "18.12.2026 06:20 UTC"}, {"hex": "461FA1", "flight": "FIN448", "lat": 61.73465, "lon": 25.228925, "alt": 25200, "speed": 415.0, "last_seen": "18.12.2026 05:41 UTC"}, {"hex": "467892", "flight": "T23", "lat": 61.598511, "lon": 25.482788, "alt": 16000, "speed": 275.9, "last_seen": "18.12.2026 04:34 UTC"}, {"hex": "4601FB", "flight": "FIN8KH", "lat": 61.391327, "lon": 25.56754, "alt": 15975, "speed": 256.6, "last_seen": "18.12.2026 04:18 UTC"}, {"hex": "461E1C", "flight": "FIN4MP", "lat": 61.537445, "lon": 25.29808, "alt": 25575, "speed": 451.5, "last_seen": "18.12.2026 04:16 UTC"}, {"hex": "461E1E", "flight": "FIN8MC", "lat": 61.68425, "lon": 25.250113, "alt": 22850, "speed": 442.0, "last_seen": "18.12.2026 04:14 UTC"}, {"hex": "4601F4", "flight": "FIN9D", "lat": 60.925288, "lon": 25.580586, "alt": 18750, "speed": 266.7, "last_seen": "18.12.2026 04:03 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
