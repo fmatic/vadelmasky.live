@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "18.12.2026 05:52 UTC",
-      "source": "ACARS",
-      "flight": "N70361",
-      "tail": "OH-ATM",
-      "freq": 131.825,
-      "level": -36.3,
-      "label": "Q0",
-      "msgno": "S30A",
-      "text": "No text"
-    },
-    {
       "time": "18.12.2026 05:53 UTC",
       "source": "ACARS",
       "flight": "N70361",
@@ -329,6 +318,17 @@
       "label": "11",
       "msgno": "M17A",
       "text": "POS\r\nCAS 274,LAT N 61.361,LON E 25.738,ALT 35003,FOB 119600,UTC 181844,PD ----.--,WD 291,WS   44,TAT - 38"
+    },
+    {
+      "time": "18.12.2026 18:24 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5938",
+      "freq": 131.725,
+      "level": -27.6,
+      "label": "H1",
+      "msgno": "C07A",
+      "text": ".1/FLR/FR2612181822  34361606MMR1   1,,,,,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
     }
   ]
 }
