@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "18.12.2026 23:05 UTC",
-      "source": "ACARS",
-      "flight": "N70289",
-      "tail": "OH-ATI",
-      "freq": 131.825,
-      "level": -21.0,
-      "label": "Q0",
-      "msgno": "S26A",
-      "text": "No text"
-    },
-    {
-      "time": "18.12.2026 23:06 UTC",
-      "source": "ACARS",
-      "flight": "N70289",
-      "tail": "OH-ATI",
-      "freq": 131.825,
-      "level": -31.4,
-      "label": "Q0",
-      "msgno": "S26A",
-      "text": "No text"
-    },
-    {
       "time": "18.12.2026 23:06 UTC",
       "source": "ACARS",
       "flight": "N70289",
@@ -329,6 +307,28 @@
       "label": "11",
       "msgno": "M90A",
       "text": "POS\r\nCAS 277,LAT N 62.203,LON E 27.459,ALT 33997,FOB 44920,UTC 151658,PD ----.--,WD 230,WS   23,TAT - 36"
+    },
+    {
+      "time": "19.12.2026 15:23 UTC",
+      "source": "ACARS",
+      "flight": "MU0216",
+      "tail": "B-5903",
+      "freq": 131.825,
+      "level": -29.9,
+      "label": "H1",
+      "msgno": "C80A",
+      "text": ".1/WRN/WN2612191523  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "19.12.2026 15:24 UTC",
+      "source": "ACARS",
+      "flight": "MU0216",
+      "tail": "B-5903",
+      "freq": 131.825,
+      "level": -30.0,
+      "label": "H1",
+      "msgno": "C81A",
+      "text": ".1/FLR/FR2612191523  34363106IR3    1,IR2,IR1,AFS,,,,MMR2-GPSSU2(40RT2-1SN2),HARD"
     }
   ]
 }
