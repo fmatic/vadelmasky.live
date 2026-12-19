@@ -6,17 +6,6 @@
       "flight": "N70369",
       "tail": "OH-ATE",
       "freq": 131.825,
-      "level": -31.3,
-      "label": "Q0",
-      "msgno": "M02A",
-      "text": "No text"
-    },
-    {
-      "time": "19.12.2026 15:06 UTC",
-      "source": "ACARS",
-      "flight": "N70369",
-      "tail": "OH-ATE",
-      "freq": 131.825,
       "level": -29.8,
       "label": "SA",
       "msgno": "S48A",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "C26A",
       "text": ".1/FLR/FR2612191822  34363106IR3    1,IR1,IR2,AFS,,,,MMR1-GPSSU1(40RT1-1SN1),HARD"
+    },
+    {
+      "time": "19.12.2026 20:41 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-6543",
+      "freq": 131.725,
+      "level": -39.9,
+      "label": "11",
+      "msgno": "M20A",
+      "text": "POS\r\nCAS 286,LAT N 61.278,LON E 26.222,ALT 33002,FOB 124560,UTC 204117,PD ----.--,WD 154,WS   25,TAT - 31"
     }
   ]
 }
