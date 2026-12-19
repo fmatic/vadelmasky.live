@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "19.12.2026 15:23 UTC",
-      "source": "ACARS",
-      "flight": "MU0216",
-      "tail": "B-5903",
-      "freq": 131.825,
-      "level": -29.9,
-      "label": "H1",
-      "msgno": "C80A",
-      "text": ".1/WRN/WN2612191523  345801006NAV GPS 2 FAULT"
-    },
-    {
       "time": "19.12.2026 15:24 UTC",
       "source": "ACARS",
       "flight": "MU0216",
@@ -329,6 +318,17 @@
       "label": "SA",
       "msgno": "S53A",
       "text": "0LS204817VH"
+    },
+    {
+      "time": "19.12.2026 20:50 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-6543",
+      "freq": 131.725,
+      "level": -37.0,
+      "label": "H1",
+      "msgno": "C32A",
+      "text": ".1/WRN/WN2612192050  345800506NAV GPS 1 FAULT"
     }
   ]
 }
