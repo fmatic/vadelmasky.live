@@ -237,7 +237,7 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">46</div>
+        <div class="value">47</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
@@ -247,7 +247,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">12</div>
+        <div class="value">13</div>
         <div class="label">With position</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">19.12.2026 13:54 UTC</div>
+        <div class="value">19.12.2026 13:59 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,30 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN7002</div>
+                    <div class="meta">ICAO 461E16 · REG OH-LKG · TYPE E190</div>
+                </div>
+                <div class="alt-badge high">38375 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>29.7 kt</b></div>
+                    <div><span>Track</span><b>147.38°</b></div>
+                    <div><span>Position</span><b>59.5867, 28.2383</b></div>
+                    <div><span>Last seen</span><b>19.12.2026 13:59 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LKG" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -286,7 +310,7 @@ footer {
                     <div><span>Speed</span><b>261.5 kt</b></div>
                     <div><span>Track</span><b>211.08°</b></div>
                     <div><span>Position</span><b>61.3875, 25.7732</b></div>
-                    <div><span>Last seen</span><b>19.12.2026 13:54 UTC</b></div>
+                    <div><span>Last seen</span><b>19.12.2026 13:55 UTC</b></div>
                 </div>
             </div>
 
@@ -1605,7 +1629,7 @@ CAS 257,LAT N 61.976,LON E 26.752,ALT 38003,FOB 50440,UTC 105442,PD ----.--,WD 2
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F8", "flight": "FIN6MR", "lat": 61.387505, "lon": 25.773214, "alt": 16000, "speed": 261.5, "last_seen": "19.12.2026 13:54 UTC"}, {"hex": "781555", "flight": "CHH770", "lat": 62.446382, "lon": 26.885552, "alt": 35000, "speed": 480.0, "last_seen": "19.12.2026 13:37 UTC"}, {"hex": "461F31", "flight": "FIN20G", "lat": 59.912567, "lon": 27.656708, "alt": 25775, "speed": 360.0, "last_seen": "19.12.2026 12:39 UTC"}, {"hex": "4601FB", "flight": "FIN9B", "lat": 62.55983, "lon": 26.536842, "alt": 16000, "speed": 288.2, "last_seen": "19.12.2026 12:28 UTC"}, {"hex": "461F6C", "flight": "FIN8JW", "lat": 59.839503, "lon": 28.232022, "alt": 33350, "speed": 10.8, "last_seen": "19.12.2026 11:43 UTC"}, {"hex": "461F39", "flight": "FIN4MP", "lat": 60.549378, "lon": 25.180076, "alt": 27275, "speed": 291.3, "last_seen": "19.12.2026 11:39 UTC"}, {"hex": "4601F5", "flight": "FIN482", "lat": 61.752777, "lon": 26.205433, "alt": 16000, "speed": 268.2, "last_seen": "19.12.2026 08:55 UTC"}, {"hex": "78026E", "flight": "CAO3119", "lat": 61.657, "lon": 27.125, "alt": 36000, "speed": "-", "last_seen": "19.12.2026 07:45 UTC"}, {"hex": "4601FA", "flight": "FIN5ET", "lat": 61.99017, "lon": 26.670634, "alt": 16000, "speed": 257.8, "last_seen": "19.12.2026 07:18 UTC"}, {"hex": "780092", "flight": "CAO3157", "lat": 61.591, "lon": 26.825, "alt": 38000, "speed": "-", "last_seen": "19.12.2026 05:38 UTC"}, {"hex": "4601F6", "flight": "FIN8KH", "lat": 61.461548, "lon": 25.436685, "alt": 18025, "speed": 258.4, "last_seen": "19.12.2026 04:20 UTC"}, {"hex": "4601F7", "flight": "FIN9D", "lat": 61.002704, "lon": 25.40147, "alt": 16000, "speed": 255.3, "last_seen": "19.12.2026 04:09 UTC"}];
+const aircraft = [{"hex": "461E16", "flight": "FIN7002", "lat": 59.586678, "lon": 28.238273, "alt": 38375, "speed": 29.7, "last_seen": "19.12.2026 13:59 UTC"}, {"hex": "4601F8", "flight": "FIN6MR", "lat": 61.387505, "lon": 25.773214, "alt": 16000, "speed": 261.5, "last_seen": "19.12.2026 13:55 UTC"}, {"hex": "781555", "flight": "CHH770", "lat": 62.446382, "lon": 26.885552, "alt": 35000, "speed": 480.0, "last_seen": "19.12.2026 13:37 UTC"}, {"hex": "461F31", "flight": "FIN20G", "lat": 59.912567, "lon": 27.656708, "alt": 25775, "speed": 360.0, "last_seen": "19.12.2026 12:39 UTC"}, {"hex": "4601FB", "flight": "FIN9B", "lat": 62.55983, "lon": 26.536842, "alt": 16000, "speed": 288.2, "last_seen": "19.12.2026 12:28 UTC"}, {"hex": "461F6C", "flight": "FIN8JW", "lat": 59.839503, "lon": 28.232022, "alt": 33350, "speed": 10.8, "last_seen": "19.12.2026 11:43 UTC"}, {"hex": "461F39", "flight": "FIN4MP", "lat": 60.549378, "lon": 25.180076, "alt": 27275, "speed": 291.3, "last_seen": "19.12.2026 11:39 UTC"}, {"hex": "4601F5", "flight": "FIN482", "lat": 61.752777, "lon": 26.205433, "alt": 16000, "speed": 268.2, "last_seen": "19.12.2026 08:55 UTC"}, {"hex": "78026E", "flight": "CAO3119", "lat": 61.657, "lon": 27.125, "alt": 36000, "speed": "-", "last_seen": "19.12.2026 07:45 UTC"}, {"hex": "4601FA", "flight": "FIN5ET", "lat": 61.99017, "lon": 26.670634, "alt": 16000, "speed": 257.8, "last_seen": "19.12.2026 07:18 UTC"}, {"hex": "780092", "flight": "CAO3157", "lat": 61.591, "lon": 26.825, "alt": 38000, "speed": "-", "last_seen": "19.12.2026 05:38 UTC"}, {"hex": "4601F6", "flight": "FIN8KH", "lat": 61.461548, "lon": 25.436685, "alt": 18025, "speed": 258.4, "last_seen": "19.12.2026 04:20 UTC"}, {"hex": "4601F7", "flight": "FIN9D", "lat": 61.002704, "lon": 25.40147, "alt": 16000, "speed": 255.3, "last_seen": "19.12.2026 04:09 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
