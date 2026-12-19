@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "19.12.2026 15:06 UTC",
-      "source": "ACARS",
-      "flight": "N70369",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -29.8,
-      "label": "SA",
-      "msgno": "S48A",
-      "text": "0EV150556V"
-    },
-    {
-      "time": "19.12.2026 15:10 UTC",
-      "source": "ACARS",
-      "flight": "MU0707",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -42.1,
-      "label": "_d",
-      "msgno": "S63A",
-      "text": "No text"
-    },
-    {
-      "time": "19.12.2026 15:16 UTC",
-      "source": "ACARS",
-      "flight": "MU0707",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -42.3,
-      "label": "11",
-      "msgno": "M90A",
-      "text": "POS\r\nCAS 277,LAT N 62.203,LON E 27.459,ALT 33997,FOB 44920,UTC 151658,PD ----.--,WD 230,WS   23,TAT - 36"
-    },
-    {
       "time": "19.12.2026 15:23 UTC",
       "source": "ACARS",
       "flight": "MU0216",
@@ -329,6 +296,39 @@
       "label": "11",
       "msgno": "M20A",
       "text": "POS\r\nCAS 286,LAT N 61.278,LON E 26.222,ALT 33002,FOB 124560,UTC 204117,PD ----.--,WD 154,WS   25,TAT - 31"
+    },
+    {
+      "time": "19.12.2026 20:46 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-6543",
+      "freq": 131.725,
+      "level": -31.1,
+      "label": "H1",
+      "msgno": "C30A",
+      "text": ".1/WRN/WN2612192046  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "19.12.2026 20:47 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-6543",
+      "freq": 131.725,
+      "level": -28.4,
+      "label": "H1",
+      "msgno": "C31A",
+      "text": ".1/FLR/FR2612192046  34361606MMR2   1,IR3,IR1,IR2,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
+    },
+    {
+      "time": "19.12.2026 20:48 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-6543",
+      "freq": 131.725,
+      "level": -27.7,
+      "label": "SA",
+      "msgno": "S53A",
+      "text": "0LS204817VH"
     }
   ]
 }
