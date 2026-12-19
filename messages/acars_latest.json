@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "18.12.2026 14:52 UTC",
-      "source": "ACARS",
-      "flight": "CZ0446",
-      "tail": "B-20EN",
-      "freq": 131.825,
-      "level": -37.6,
-      "label": "H1",
-      "msgno": "O66A",
-      "text": "SB0122BA_B-20EN  ENGMZSPD727\r\n 62312 0258571451 30996-57030504201020;011017"
-    },
-    {
-      "time": "18.12.2026 18:18 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5938",
-      "freq": 131.725,
-      "level": -34.6,
-      "label": "11",
-      "msgno": "M17A",
-      "text": "POS\r\nCAS 274,LAT N 61.361,LON E 25.738,ALT 35003,FOB 119600,UTC 181844,PD ----.--,WD 291,WS   44,TAT - 38"
-    },
-    {
-      "time": "18.12.2026 18:24 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5938",
-      "freq": 131.725,
-      "level": -27.6,
-      "label": "H1",
-      "msgno": "C07A",
-      "text": ".1/FLR/FR2612181822  34361606MMR1   1,,,,,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
-    },
-    {
       "time": "18.12.2026 18:25 UTC",
       "source": "ACARS",
       "flight": "MU0230",
@@ -329,6 +296,39 @@
       "label": "_d",
       "msgno": "S64A",
       "text": "No text"
+    },
+    {
+      "time": "19.12.2026 15:06 UTC",
+      "source": "ACARS",
+      "flight": "N70369",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -30.9,
+      "label": "Q0",
+      "msgno": "S47A",
+      "text": "No text"
+    },
+    {
+      "time": "19.12.2026 15:06 UTC",
+      "source": "ACARS",
+      "flight": "N70369",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -31.3,
+      "label": "Q0",
+      "msgno": "M02A",
+      "text": "No text"
+    },
+    {
+      "time": "19.12.2026 15:06 UTC",
+      "source": "ACARS",
+      "flight": "N70369",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -29.8,
+      "label": "SA",
+      "msgno": "S48A",
+      "text": "0EV150556V"
     }
   ]
 }
