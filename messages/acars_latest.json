@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "19.12.2026 16:16 UTC",
-      "source": "ACARS",
-      "flight": "N70370",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -30.0,
-      "label": "Q0",
-      "msgno": "M09A",
-      "text": "No text"
-    },
-    {
-      "time": "19.12.2026 16:17 UTC",
-      "source": "ACARS",
-      "flight": "N70370",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -32.3,
-      "label": "SA",
-      "msgno": "S58A",
-      "text": "0EV161641V"
-    },
-    {
       "time": "19.12.2026 16:17 UTC",
       "source": "ACARS",
       "flight": "N70370",
@@ -329,6 +307,28 @@
       "label": "Q0",
       "msgno": "S30A",
       "text": "No text"
+    },
+    {
+      "time": "20.12.2026 07:11 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-229Z",
+      "freq": 131.825,
+      "level": -30.5,
+      "label": "16",
+      "msgno": "M77A",
+      "text": "POSA1N61702E 26936,AGAMO  ,065233,339,SALLO  ,082809,-58, 22, 288,830"
+    },
+    {
+      "time": "20.12.2026 07:14 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-229Z",
+      "freq": 131.825,
+      "level": -36.2,
+      "label": "H1",
+      "msgno": "O53A",
+      "text": "SB0122BA_B-229Z  ZSPDEDDF798\r\n 61489 0264800714 34000-58016002601020;008009"
     }
   ]
 }
