@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "20.12.2026 10:53 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATG",
-      "freq": 131.725,
-      "level": -38.4,
-      "label": "B9",
-      "msgno": "L04A",
-      "text": "/EFJY.TI2/024EFJYDA5C7"
-    },
-    {
-      "time": "20.12.2026 10:53 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATG",
-      "freq": 131.725,
-      "level": -41.4,
-      "label": "SA",
-      "msgno": "M06A",
-      "text": "0EV105330V"
-    },
-    {
-      "time": "20.12.2026 10:53 UTC",
-      "source": "ACARS",
-      "flight": "N70286",
-      "tail": "OH-ATG",
-      "freq": 131.725,
-      "level": -35.7,
-      "label": "80",
-      "msgno": "M08A",
-      "text": "1201 ONRP   0285/20 EFHK/EFJY .OH-ATG\r\n/ON  1006/FOB 0017"
-    },
-    {
       "time": "20.12.2026 10:57 UTC",
       "source": "ACARS",
       "flight": "MU0229",
@@ -329,6 +296,39 @@
       "label": "B9",
       "msgno": "L13A",
       "text": "/EFKS.TI2/024EFKSA2D99"
+    },
+    {
+      "time": "20.12.2026 17:40 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -42.2,
+      "label": "Q0",
+      "msgno": "S79A",
+      "text": "No text"
+    },
+    {
+      "time": "20.12.2026 17:44 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -31.2,
+      "label": "14",
+      "msgno": "M64A",
+      "text": "POS\r\n20DEC,1744,257,37996,N 61.892,E 26.155,30012,  16,190"
+    },
+    {
+      "time": "20.12.2026 17:44 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -31.8,
+      "label": "SA",
+      "msgno": "S80A",
+      "text": "0LS174452V"
     }
   ]
 }
