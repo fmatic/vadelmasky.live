@@ -6,17 +6,6 @@
       "flight": "N70370",
       "tail": "OH-ATE",
       "freq": 131.825,
-      "level": -34.3,
-      "label": "_d",
-      "msgno": "S65A",
-      "text": "No text"
-    },
-    {
-      "time": "19.12.2026 16:18 UTC",
-      "source": "ACARS",
-      "flight": "N70370",
-      "tail": "OH-ATE",
-      "freq": 131.825,
       "level": -34.5,
       "label": "_d",
       "msgno": "S66A",
@@ -329,6 +318,17 @@
       "label": "B9",
       "msgno": "L05A",
       "text": "/EFHK.TI2/024EFHKAFE13"
+    },
+    {
+      "time": "20.12.2026 11:01 UTC",
+      "source": "ACARS",
+      "flight": "MU0229",
+      "tail": "B-6537",
+      "freq": 131.725,
+      "level": -36.3,
+      "label": "11",
+      "msgno": "M80A",
+      "text": "POS\r\nCAS 249,LAT N 61.687,LON E 25.774,ALT 40000,FOB 45000,UTC 110127,PD ----.--,WD 278,WS   14,TAT - 30"
     }
   ]
 }
