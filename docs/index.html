@@ -242,12 +242,12 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">3</div>
+        <div class="value">2</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
     <div class="card">
-        <div class="value">7</div>
+        <div class="value">8</div>
         <div class="label">With position</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">20.12.2026 11:04 UTC</div>
+        <div class="value">20.12.2026 11:09 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -277,20 +277,44 @@ footer {
                     <div class="flight">FIN286</div>
                     <div class="meta">ICAO 4601F4 · REG OH-ATG · TYPE AT75</div>
                 </div>
-                <div class="alt-badge mid">17050 ft</div>
+                <div class="alt-badge mid">18000 ft</div>
             </div>
 
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>189.7 kt</b></div>
-                    <div><span>Track</span><b>187.57°</b></div>
-                    <div><span>Position</span><b>61.8362, 25.5520</b></div>
-                    <div><span>Last seen</span><b>20.12.2026 11:04 UTC</b></div>
+                    <div><span>Speed</span><b>240.0 kt</b></div>
+                    <div><span>Track</span><b>187.42°</b></div>
+                    <div><span>Position</span><b>61.5326, 25.4667</b></div>
+                    <div><span>Last seen</span><b>20.12.2026 11:09 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATG" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">ABF7</div>
+                    <div class="meta">ICAO 4632B4 · REG OH-TFG · TYPE E550</div>
+                </div>
+                <div class="alt-badge high">27675 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>369.7 kt</b></div>
+                    <div><span>Track</span><b>190.91°</b></div>
+                    <div><span>Position</span><b>61.3667, 25.1985</b></div>
+                    <div><span>Last seen</span><b>20.12.2026 11:09 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-TFG" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -307,38 +331,14 @@ footer {
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>466.0 kt</b></div>
-                    <div><span>Track</span><b>236.82°</b></div>
-                    <div><span>Position</span><b>61.5087, 25.2305</b></div>
-                    <div><span>Last seen</span><b>20.12.2026 11:04 UTC</b></div>
+                    <div><span>Speed</span><b>469.6 kt</b></div>
+                    <div><span>Track</span><b>236.38°</b></div>
+                    <div><span>Position</span><b>61.4275, 24.9678</b></div>
+                    <div><span>Last seen</span><b>20.12.2026 11:06 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-6537" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">Unknown</div>
-                    <div class="meta">ICAO 4632B4 · REG OH-TFG · TYPE E550</div>
-                </div>
-                <div class="alt-badge unknown">-</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>- kt</b></div>
-                    <div><span>Track</span><b>-°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>20.12.2026 11:04 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-TFG" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -1175,7 +1175,7 @@ CAS 249,LAT N 61.956,LON E 26.680,ALT 39998,FOB 45680,UTC 105726,PD ----.--,WD 2
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F4", "flight": "FIN286", "lat": 61.836182, "lon": 25.552041, "alt": 17050, "speed": 189.7, "last_seen": "20.12.2026 11:04 UTC"}, {"hex": "7807D5", "flight": "CES229", "lat": 61.50868, "lon": 25.230509, "alt": 40000, "speed": 466.0, "last_seen": "20.12.2026 11:04 UTC"}, {"hex": "4ACA8C", "flight": "-", "lat": 61.636746, "lon": 25.016683, "alt": 30000, "speed": 459.9, "last_seen": "20.12.2026 11:02 UTC"}, {"hex": "461E1C", "flight": "FIN6AM", "lat": 61.856938, "lon": 25.307312, "alt": 28250, "speed": 394.0, "last_seen": "20.12.2026 10:31 UTC"}, {"hex": "461FA3", "flight": "FIN8JW", "lat": 61.77063, "lon": 25.302124, "alt": 28150, "speed": 380.0, "last_seen": "20.12.2026 09:44 UTC"}, {"hex": "4601FA", "flight": "FIN7DP", "lat": 62.188339, "lon": 26.398519, "alt": 18000, "speed": 301.7, "last_seen": "20.12.2026 09:26 UTC"}, {"hex": "7804C7", "flight": "CZ2519", "lat": 61.004667, "lon": 2.107833, "alt": 34000, "speed": "-", "last_seen": "20.12.2026 07:19 UTC"}];
+const aircraft = [{"hex": "4601F4", "flight": "FIN286", "lat": 61.532639, "lon": 25.466701, "alt": 18000, "speed": 240.0, "last_seen": "20.12.2026 11:09 UTC"}, {"hex": "4632B4", "flight": "ABF7", "lat": 61.366696, "lon": 25.198466, "alt": 27675, "speed": 369.7, "last_seen": "20.12.2026 11:09 UTC"}, {"hex": "7807D5", "flight": "CES229", "lat": 61.427493, "lon": 24.967753, "alt": 40000, "speed": 469.6, "last_seen": "20.12.2026 11:06 UTC"}, {"hex": "4ACA8C", "flight": "-", "lat": 61.636746, "lon": 25.016683, "alt": 30000, "speed": 459.9, "last_seen": "20.12.2026 11:02 UTC"}, {"hex": "461E1C", "flight": "FIN6AM", "lat": 61.856938, "lon": 25.307312, "alt": 28250, "speed": 394.0, "last_seen": "20.12.2026 10:31 UTC"}, {"hex": "461FA3", "flight": "FIN8JW", "lat": 61.77063, "lon": 25.302124, "alt": 28150, "speed": 380.0, "last_seen": "20.12.2026 09:44 UTC"}, {"hex": "4601FA", "flight": "FIN7DP", "lat": 62.188339, "lon": 26.398519, "alt": 18000, "speed": 301.7, "last_seen": "20.12.2026 09:26 UTC"}, {"hex": "7804C7", "flight": "CZ2519", "lat": 61.004667, "lon": 2.107833, "alt": 34000, "speed": "-", "last_seen": "20.12.2026 07:19 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
