@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "19.12.2026 20:47 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -28.4,
-      "label": "H1",
-      "msgno": "C31A",
-      "text": ".1/FLR/FR2612192046  34361606MMR2   1,IR3,IR1,IR2,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
-    },
-    {
       "time": "19.12.2026 20:48 UTC",
       "source": "ACARS",
       "flight": "MU0708",
@@ -329,6 +318,17 @@
       "label": "5V",
       "msgno": "S57A",
       "text": "No text"
+    },
+    {
+      "time": "20.12.2026 13:46 UTC",
+      "source": "ACARS",
+      "flight": "CZ2520",
+      "tail": "B-2072",
+      "freq": 131.825,
+      "level": -37.1,
+      "label": "H1",
+      "msgno": "O05A",
+      "text": "SB0122BA_B-2072  EGPKZGGG816\r\n 61744 0261271345 34999-55025801809005Z015020"
     }
   ]
 }
