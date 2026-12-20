@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "19.12.2026 20:46 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -31.1,
-      "label": "H1",
-      "msgno": "C30A",
-      "text": ".1/WRN/WN2612192046  345801006NAV GPS 2 FAULT"
-    },
-    {
       "time": "19.12.2026 20:47 UTC",
       "source": "ACARS",
       "flight": "MU0708",
@@ -328,6 +317,17 @@
       "level": -35.6,
       "label": "_d",
       "msgno": "S56A",
+      "text": "No text"
+    },
+    {
+      "time": "20.12.2026 12:11 UTC",
+      "source": "ACARS",
+      "flight": "N70486",
+      "tail": "OH-ATM",
+      "freq": 131.825,
+      "level": -39.1,
+      "label": "5V",
+      "msgno": "S57A",
       "text": "No text"
     }
   ]
