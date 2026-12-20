@@ -247,7 +247,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">2</div>
+        <div class="value">3</div>
         <div class="label">With position</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">20.12.2026 09:29 UTC</div>
+        <div class="value">20.12.2026 09:34 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -277,16 +277,16 @@ footer {
                     <div class="flight">FIN8JW</div>
                     <div class="meta">ICAO 461FA3 · REG OH-LZN · TYPE A321</div>
                 </div>
-                <div class="alt-badge high">31300 ft</div>
+                <div class="alt-badge high">28150 ft</div>
             </div>
 
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>- kt</b></div>
-                    <div><span>Track</span><b>-°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>20.12.2026 09:29 UTC</b></div>
+                    <div><span>Speed</span><b>380.0 kt</b></div>
+                    <div><span>Track</span><b>181.05°</b></div>
+                    <div><span>Position</span><b>61.7706, 25.3021</b></div>
+                    <div><span>Last seen</span><b>20.12.2026 09:34 UTC</b></div>
                 </div>
             </div>
 
@@ -981,7 +981,7 @@ CAS 286,LAT N 61.278,LON E 26.222,ALT 33002,FOB 124560,UTC 204117,PD ----.--,WD 
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601FA", "flight": "FIN7DP", "lat": 62.188339, "lon": 26.398519, "alt": 18000, "speed": 301.7, "last_seen": "20.12.2026 09:26 UTC"}, {"hex": "7804C7", "flight": "CZ2519", "lat": 61.004667, "lon": 2.107833, "alt": 34000, "speed": "-", "last_seen": "20.12.2026 07:19 UTC"}];
+const aircraft = [{"hex": "461FA3", "flight": "FIN8JW", "lat": 61.77063, "lon": 25.302124, "alt": 28150, "speed": 380.0, "last_seen": "20.12.2026 09:34 UTC"}, {"hex": "4601FA", "flight": "FIN7DP", "lat": 62.188339, "lon": 26.398519, "alt": 18000, "speed": 301.7, "last_seen": "20.12.2026 09:26 UTC"}, {"hex": "7804C7", "flight": "CZ2519", "lat": 61.004667, "lon": 2.107833, "alt": 34000, "speed": "-", "last_seen": "20.12.2026 07:19 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
