@@ -237,7 +237,7 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">14</div>
+        <div class="value">15</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
@@ -247,7 +247,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">1</div>
+        <div class="value">2</div>
         <div class="label">With position</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">20.12.2026 07:14 UTC</div>
+        <div class="value">20.12.2026 07:19 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -286,11 +286,35 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>61.0047, 2.1078</b></div>
-                    <div><span>Last seen</span><b>20.12.2026 07:14 UTC</b></div>
+                    <div><span>Last seen</span><b>20.12.2026 07:19 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-2072" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN5ET</div>
+                    <div class="meta">ICAO 4601FA · REG OH-ATM · TYPE AT75</div>
+                </div>
+                <div class="alt-badge mid">18000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>247.5 kt</b></div>
+                    <div><span>Track</span><b>208.74°</b></div>
+                    <div><span>Position</span><b>62.0974, 26.6585</b></div>
+                    <div><span>Last seen</span><b>20.12.2026 07:19 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATM" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -307,10 +331,10 @@ footer {
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>464.0 kt</b></div>
-                    <div><span>Track</span><b>233.26°</b></div>
+                    <div><span>Speed</span><b>462.0 kt</b></div>
+                    <div><span>Track</span><b>231.86°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>20.12.2026 07:14 UTC</b></div>
+                    <div><span>Last seen</span><b>20.12.2026 07:18 UTC</b></div>
                 </div>
             </div>
 
@@ -622,6 +646,25 @@ footer {
                         ACARS · Tail B-229Z · 131.825 MHz
                     </div>
                 </div>
+                <div class="acars-meta">20.12.2026 07:14 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label H1 · Msg O53A · Level -36.2 dB
+            </div>
+
+            <div class="acars-text">SB0122BA_B-229Z  ZSPDEDDF798
+ 61489 0264800714 34000-58016002601020;008009</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">CK0215</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-229Z · 131.825 MHz
+                    </div>
+                </div>
                 <div class="acars-meta">20.12.2026 07:11 UTC</div>
             </div>
 
@@ -813,30 +856,12 @@ CAS 286,LAT N 61.278,LON E 26.222,ALT 33002,FOB 124560,UTC 204117,PD ----.--,WD 
             <div class="acars-text">.1/FLR/FR2612191822  34363106IR3    1,IR1,IR2,AFS,,,,MMR1-GPSSU1(40RT1-1SN1),HARD</div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">MU0230</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-8231 · 131.725 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">19.12.2026 18:22 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label H1 · Msg C25A · Level -29.9 dB
-            </div>
-
-            <div class="acars-text">.1/WRN/WN2612191822  345800506NAV GPS 1 FAULT</div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "7804C7", "flight": "CZ2519", "lat": 61.004667, "lon": 2.107833, "alt": 34000, "speed": "-", "last_seen": "20.12.2026 07:14 UTC"}];
+const aircraft = [{"hex": "7804C7", "flight": "CZ2519", "lat": 61.004667, "lon": 2.107833, "alt": 34000, "speed": "-", "last_seen": "20.12.2026 07:19 UTC"}, {"hex": "4601FA", "flight": "FIN5ET", "lat": 62.097427, "lon": 26.658521, "alt": 18000, "speed": 247.5, "last_seen": "20.12.2026 07:19 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
