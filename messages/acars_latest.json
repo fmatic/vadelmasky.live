@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "21.12.2026 16:07 UTC",
-      "source": "ACARS",
-      "flight": "ET3738",
-      "tail": "ET-ARJ",
-      "freq": 131.825,
-      "level": -41.4,
-      "label": "H1",
-      "msgno": "O11A",
-      "text": "SB0122BA_ET-ARJ  EBLGZSPD  6\r\n 61117 0266581605 30997-530218075090/9W015024"
-    },
-    {
       "time": "21.12.2026 16:12 UTC",
       "source": "ACARS",
       "flight": "ET3738",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "C31A",
       "text": ".1/FLR/FR2612212004  34361606MMR2   1,IR3,IR2,IR1,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
+    },
+    {
+      "time": "21.12.2026 20:15 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-6537",
+      "freq": 131.725,
+      "level": -40.7,
+      "label": "11",
+      "msgno": "M79A",
+      "text": "POS\r\nCAS 283,LAT N 61.184,LON E 26.025,ALT 32997,FOB 124520,UTC 201522,PD ----.--,WD 211,WS   88,TAT - 32"
     }
   ]
 }
