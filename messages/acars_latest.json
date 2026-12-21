@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "21.12.2026 16:13 UTC",
-      "source": "ACARS",
-      "flight": "ET3738",
-      "tail": "ET-ARJ",
-      "freq": 131.825,
-      "level": -38.1,
-      "label": "Q0",
-      "msgno": "S51A",
-      "text": "No text"
-    },
-    {
-      "time": "21.12.2026 17:16 UTC",
-      "source": "ACARS",
-      "flight": "N70346",
-      "tail": "OH-ATJ",
-      "freq": 131.825,
-      "level": -43.8,
-      "label": "_d",
-      "msgno": "S54A",
-      "text": "No text"
-    },
-    {
       "time": "21.12.2026 17:34 UTC",
       "source": "ACARS",
       "flight": "N70488",
@@ -329,6 +307,28 @@
       "label": "H1",
       "msgno": "C85A",
       "text": ".1/FLR/FR2612212023  34361606MMR2   1,IR3,IR2,IR1,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
+    },
+    {
+      "time": "21.12.2026 20:25 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-6537",
+      "freq": 131.725,
+      "level": -42.6,
+      "label": "H1",
+      "msgno": "C86A",
+      "text": ".1/WRN/WN2612212025  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "21.12.2026 20:27 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-6537",
+      "freq": 131.725,
+      "level": -44.3,
+      "label": "11",
+      "msgno": "M80A",
+      "text": "POS\r\nCAS 283,LAT N 62.105,LON E 29.170,ALT 32999,FOB 122120,UTC 202722,PD ----.--,WD 225,WS   73,TAT - 32"
     }
   ]
 }
