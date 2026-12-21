@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "20.12.2026 18:22 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-6537",
-      "freq": 131.725,
-      "level": -38.6,
-      "label": "H1",
-      "msgno": "C52A",
-      "text": ".1/FLR/FR2612201821  34361606MMR2   1,IR1,IR3,IR2,AFS,MMR1,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
-    },
-    {
-      "time": "20.12.2026 18:23 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-6537",
-      "freq": 131.725,
-      "level": -36.4,
-      "label": "_d",
-      "msgno": "S38A",
-      "text": "No text"
-    },
-    {
-      "time": "20.12.2026 18:23 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-6537",
-      "freq": 131.725,
-      "level": -37.5,
-      "label": "_d",
-      "msgno": "S39A",
-      "text": "No text"
-    },
-    {
-      "time": "20.12.2026 18:23 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-6537",
-      "freq": 131.725,
-      "level": -37.7,
-      "label": "H1",
-      "msgno": "C53A",
-      "text": ".1/FLR/FR2612201822  34123406AFS    1,,,,,,,ADIRU2(1FP2)/           FMGEC2(1CA2),HARD"
-    },
-    {
       "time": "20.12.2026 18:24 UTC",
       "source": "ACARS",
       "flight": "MU0230",
@@ -329,6 +285,50 @@
       "label": "17",
       "msgno": "M73A",
       "text": "ETA\r\nDEP ZSPD,DES ESSA,ETA 1549,FOB 35320,UTC 150414"
+    },
+    {
+      "time": "21.12.2026 15:06 UTC",
+      "source": "ACARS",
+      "flight": "MU0707",
+      "tail": "B-6537",
+      "freq": 131.725,
+      "level": -30.6,
+      "label": "B9",
+      "msgno": "J87A",
+      "text": "/EKCH.TI2/000EKCHA0475"
+    },
+    {
+      "time": "21.12.2026 15:06 UTC",
+      "source": "ACARS",
+      "flight": "MU0707",
+      "tail": "B-6537",
+      "freq": 131.725,
+      "level": -32.1,
+      "label": "_d",
+      "msgno": "S54A",
+      "text": "No text"
+    },
+    {
+      "time": "21.12.2026 15:06 UTC",
+      "source": "ACARS",
+      "flight": "MU0707",
+      "tail": "B-6537",
+      "freq": 131.725,
+      "level": -28.5,
+      "label": "_d",
+      "msgno": "S55A",
+      "text": "No text"
+    },
+    {
+      "time": "21.12.2026 15:08 UTC",
+      "source": "ACARS",
+      "flight": "MU0707",
+      "tail": "B-6537",
+      "freq": 131.725,
+      "level": -34.9,
+      "label": "SA",
+      "msgno": "S56A",
+      "text": "0LS150855V"
     }
   ]
 }
