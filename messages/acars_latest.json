@@ -1,61 +1,6 @@
 {
   "messages": [
     {
-      "time": "20.12.2026 17:53 UTC",
-      "source": "ACARS",
-      "flight": "JD0677",
-      "tail": "B-32MG",
-      "freq": 131.825,
-      "level": -43.1,
-      "label": "_d",
-      "msgno": "S87A",
-      "text": "No text"
-    },
-    {
-      "time": "20.12.2026 18:12 UTC",
-      "source": "ACARS",
-      "flight": "N70416",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -29.5,
-      "label": "Q0",
-      "msgno": "S80A",
-      "text": "No text"
-    },
-    {
-      "time": "20.12.2026 18:12 UTC",
-      "source": "ACARS",
-      "flight": "N70416",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -27.3,
-      "label": "Q0",
-      "msgno": "M11A",
-      "text": "No text"
-    },
-    {
-      "time": "20.12.2026 18:12 UTC",
-      "source": "ACARS",
-      "flight": "N70416",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -27.2,
-      "label": "SA",
-      "msgno": "S81A",
-      "text": "0EV181213V"
-    },
-    {
-      "time": "20.12.2026 18:13 UTC",
-      "source": "ACARS",
-      "flight": "N70416",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -30.1,
-      "label": "80",
-      "msgno": "M12A",
-      "text": "3701 INRANG 0416/20 EFKI/EFHK .OH-ATH\r\n/ETA 1840/ERT     \r\nAY213/2.4"
-    },
-    {
       "time": "20.12.2026 18:13 UTC",
       "source": "ACARS",
       "flight": "N70416",
@@ -328,6 +273,61 @@
       "level": -44.7,
       "label": "_d",
       "msgno": "S79A",
+      "text": "No text"
+    },
+    {
+      "time": "21.12.2026 12:45 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -40.6,
+      "label": "80",
+      "msgno": "M53A",
+      "text": "3701 INRANG 0366/21 EFKU/EFHK .OH-ATH\r\n/ETA 1321/ERT     "
+    },
+    {
+      "time": "21.12.2026 12:46 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -45.1,
+      "label": "_d",
+      "msgno": "S81A",
+      "text": "No text"
+    },
+    {
+      "time": "21.12.2026 12:46 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -38.9,
+      "label": "H1",
+      "msgno": "D14A",
+      "text": "A02/ATR7250002,1,1/A1ATR72,PW127F,REPORT02/B1RT,RC,RV,MODE,AC/B2.ENG,SCR,A,2,009/C1FLT,DATE,GMT,TYP/C20366,211226,1246,09/D1ENGINE,S.N/D2ESN1,ED1499/D3ESN2,ED2152/E1IAS,ALT,TAT/E2211,.17999,-013/F1TORQ,NP,N"
+    },
+    {
+      "time": "21.12.2026 12:46 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -37.1,
+      "label": "H1",
+      "msgno": "D14B",
+      "text": "A02/ATR7250002,1,1/A1ATR72,PW127F,REPORT02/B1RT,RC,RV,MODE,AC/B2.ENG,SCR,A,2,009/C1FLT,DATE,GMT,TYP/C20366,211226,1246,09/D1ENGINE,S.N/D2ESN1,ED1499/D3ESN2,ED2152/E1IAS,ALT,TAT/E2211,.17999,-013/F1TORQ,NP,NL/F2075.1,081.9,095.4/F3075.1,081.9,094.5/G1NH,ITT,FF,IG/G2096.7,0667.1,357,0103/G3095.9,0655.8,342,0071/H1HPL,HPR,N.H,ACL,ACR/H21,1,1,0,0/I1WGT/I218.81/**.,EOT,...,/"
+    },
+    {
+      "time": "21.12.2026 12:48 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -32.6,
+      "label": "5V",
+      "msgno": "S82A",
       "text": "No text"
     }
   ]
