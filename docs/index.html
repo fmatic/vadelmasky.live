@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">2</div>
+        <div class="value">1</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">21.12.2026 03:49 UTC</div>
+        <div class="value">21.12.2026 03:54 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,30 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN9D</div>
+                    <div class="meta">ICAO 4601F8 · REG OH-ATK · TYPE AT75</div>
+                </div>
+                <div class="alt-badge mid">15975 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>260.0 kt</b></div>
+                    <div><span>Track</span><b>208.73°</b></div>
+                    <div><span>Position</span><b>61.8093, 26.3680</b></div>
+                    <div><span>Last seen</span><b>21.12.2026 03:54 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATK" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -286,35 +310,11 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>21.12.2026 03:49 UTC</b></div>
+                    <div><span>Last seen</span><b>21.12.2026 03:50 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-18910" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">FIN9D</div>
-                    <div class="meta">ICAO 4601F8 · REG OH-ATK · TYPE AT75</div>
-                </div>
-                <div class="alt-badge mid">16000 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>260.0 kt</b></div>
-                    <div><span>Track</span><b>208.73°</b></div>
-                    <div><span>Position</span><b>61.8093, 26.3680</b></div>
-                    <div><span>Last seen</span><b>21.12.2026 03:49 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATK" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -764,7 +764,7 @@ CAS 284,LAT N 61.865,LON E 27.974,ALT 33004,FOB 118400,UTC 182602,PD ----.--,WD 
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F8", "flight": "FIN9D", "lat": 61.809268, "lon": 26.368001, "alt": 16000, "speed": 260.0, "last_seen": "21.12.2026 03:49 UTC"}];
+const aircraft = [{"hex": "4601F8", "flight": "FIN9D", "lat": 61.809268, "lon": 26.368001, "alt": 15975, "speed": 260.0, "last_seen": "21.12.2026 03:54 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
