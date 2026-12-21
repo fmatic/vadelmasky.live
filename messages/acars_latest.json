@@ -6,17 +6,6 @@
       "flight": "MU0230",
       "tail": "B-6537",
       "freq": 131.725,
-      "level": -40.1,
-      "label": "H1",
-      "msgno": "C51A",
-      "text": ".1/WRN/WN2612201822  345800506NAV GPS 1 FAULT"
-    },
-    {
-      "time": "20.12.2026 18:22 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-6537",
-      "freq": 131.725,
       "level": -38.6,
       "label": "H1",
       "msgno": "C52A",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "F68A",
       "text": "/.RESREQ/AK,115/TS140002,211226"
+    },
+    {
+      "time": "21.12.2026 15:04 UTC",
+      "source": "ACARS",
+      "flight": "MU0289",
+      "tail": "B-5930",
+      "freq": 131.725,
+      "level": -46.4,
+      "label": "17",
+      "msgno": "M73A",
+      "text": "ETA\r\nDEP ZSPD,DES ESSA,ETA 1549,FOB 35320,UTC 150414"
     }
   ]
 }
