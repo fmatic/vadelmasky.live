@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "20.12.2026 18:21 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-6537",
-      "freq": 131.725,
-      "level": -39.0,
-      "label": "H1",
-      "msgno": "C50A",
-      "text": ".1/WRN/WN2612201821  345801006NAV GPS 2 FAULT"
-    },
-    {
       "time": "20.12.2026 18:22 UTC",
       "source": "ACARS",
       "flight": "MU0230",
@@ -329,6 +318,17 @@
       "label": "_d",
       "msgno": "M66A",
       "text": "No text"
+    },
+    {
+      "time": "21.12.2026 14:00 UTC",
+      "source": "ACARS",
+      "flight": "XA0000",
+      "tail": "DAMON",
+      "freq": 131.725,
+      "level": -45.8,
+      "label": "H1",
+      "msgno": "F68A",
+      "text": "/.RESREQ/AK,115/TS140002,211226"
     }
   ]
 }
