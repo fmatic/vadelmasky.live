@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "21.12.2026 20:03 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5930",
-      "freq": 131.725,
-      "level": -43.2,
-      "label": "H1",
-      "msgno": "C29A",
-      "text": ".1/FLR/FR2612212002  34361606MMR1   1,IR3,IR2,IR1,AFS,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
-    },
-    {
-      "time": "21.12.2026 20:05 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5930",
-      "freq": 131.725,
-      "level": -45.2,
-      "label": "H1",
-      "msgno": "C31A",
-      "text": ".1/FLR/FR2612212004  34361606MMR2   1,IR3,IR2,IR1,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
-    },
-    {
-      "time": "21.12.2026 20:15 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-6537",
-      "freq": 131.725,
-      "level": -40.7,
-      "label": "11",
-      "msgno": "M79A",
-      "text": "POS\r\nCAS 283,LAT N 61.184,LON E 26.025,ALT 32997,FOB 124520,UTC 201522,PD ----.--,WD 211,WS   88,TAT - 32"
-    },
-    {
       "time": "21.12.2026 20:21 UTC",
       "source": "ACARS",
       "flight": "MU0708",
@@ -329,6 +296,39 @@
       "label": "_d",
       "msgno": "S87A",
       "text": "No text"
+    },
+    {
+      "time": "22.12.2026 16:45 UTC",
+      "source": "ACARS",
+      "flight": "N70415",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -39.7,
+      "label": "Q0",
+      "msgno": "S92A",
+      "text": "No text"
+    },
+    {
+      "time": "22.12.2026 16:49 UTC",
+      "source": "ACARS",
+      "flight": "N70415",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -31.6,
+      "label": "H1",
+      "msgno": "D04A",
+      "text": "A02/ATR7250002,1,1/A1ATR72,PW127F,REPORT02/B1RT,RC,RV,MODE,AC/B2.ENG,SCR,A,2,009/C1FLT,DATE,GMT,TYP/C20415,221226,1648,09/D1ENGINE,S.N/D2ESN1,ED1499/D3ESN2,ED2152/E1IAS,ALT,TAT/E2214,.17011,-016/F1TORQ,NP,N"
+    },
+    {
+      "time": "22.12.2026 16:49 UTC",
+      "source": "ACARS",
+      "flight": "N70415",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -30.9,
+      "label": "H1",
+      "msgno": "D04B",
+      "text": "A02/ATR7250002,1,1/A1ATR72,PW127F,REPORT02/B1RT,RC,RV,MODE,AC/B2.ENG,SCR,A,2,009/C1FLT,DATE,GMT,TYP/C20415,221226,1648,09/D1ENGINE,S.N/D2ESN1,ED1499/D3ESN2,ED2152/E1IAS,ALT,TAT/E2214,.17011,-016/F1TORQ,NP,NL/F2080.0,082.0,095.4/F3080.0,082.0,094.5/G1NH,ITT,FF,IG/G2096.6,0664.2,378,0102/G3095.7,0653.5,362,0087/H1HPL,HPR,N.H,ACL,ACR/H21,1,1,0,0/I1WGT/I222.18/**.,EOT,...,/"
     }
   ]
 }
