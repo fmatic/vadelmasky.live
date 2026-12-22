@@ -237,12 +237,12 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">21</div>
+        <div class="value">23</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
     <div class="card">
-        <div class="value">2</div>
+        <div class="value">3</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">22.12.2026 12:24 UTC</div>
+        <div class="value">22.12.2026 12:29 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,78 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">T65</div>
+                    <div class="meta">ICAO 467894 · REG PI-05 · TYPE PC12</div>
+                </div>
+                <div class="alt-badge mid">20000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>256.0 kt</b></div>
+                    <div><span>Track</span><b>181.76°</b></div>
+                    <div><span>Position</span><b>61.8125, 25.6204</b></div>
+                    <div><span>Last seen</span><b>22.12.2026 12:29 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/PI-05" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN7DX</div>
+                    <div class="meta">ICAO 461FAA · REG OH-LZU · TYPE A321</div>
+                </div>
+                <div class="alt-badge high">32600 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>420.0 kt</b></div>
+                    <div><span>Track</span><b>186.15°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>22.12.2026 12:29 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZU" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN2KK</div>
+                    <div class="meta">ICAO 461F6E · REG OH-LXM · TYPE A320</div>
+                </div>
+                <div class="alt-badge high">29250 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>424.0 kt</b></div>
+                    <div><span>Track</span><b>181.23°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>22.12.2026 12:29 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LXM" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -286,35 +358,11 @@ footer {
                     <div><span>Speed</span><b>270.2 kt</b></div>
                     <div><span>Track</span><b>195.01°</b></div>
                     <div><span>Position</span><b>60.7688, 25.4076</b></div>
-                    <div><span>Last seen</span><b>22.12.2026 12:24 UTC</b></div>
+                    <div><span>Last seen</span><b>22.12.2026 12:25 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATJ" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">T65</div>
-                    <div class="meta">ICAO 467894 · REG PI-05 · TYPE PC12</div>
-                </div>
-                <div class="alt-badge mid">18650 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>166.4 kt</b></div>
-                    <div><span>Track</span><b>183.79°</b></div>
-                    <div><span>Position</span><b>61.9584, 25.6498</b></div>
-                    <div><span>Last seen</span><b>22.12.2026 12:24 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/PI-05" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -1004,7 +1052,7 @@ footer {
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F7", "flight": "FIN7WD", "lat": 60.768779, "lon": 25.407551, "alt": 17525, "speed": 270.2, "last_seen": "22.12.2026 12:24 UTC"}, {"hex": "467894", "flight": "T65", "lat": 61.958359, "lon": 25.649839, "alt": 18650, "speed": 166.4, "last_seen": "22.12.2026 12:24 UTC"}, {"hex": "4D2486", "flight": "VJT464", "lat": 62.252306, "lon": 26.686847, "alt": 18600, "speed": 392.5, "last_seen": "22.12.2026 12:11 UTC"}, {"hex": "4AC92A", "flight": "JON07", "lat": 62.325897, "lon": 25.841878, "alt": 2550, "speed": 178.3, "last_seen": "22.12.2026 09:18 UTC"}, {"hex": "4601FF", "flight": "FIN482", "lat": 61.664211, "lon": 25.743815, "alt": 18000, "speed": 260.0, "last_seen": "22.12.2026 09:07 UTC"}, {"hex": "467892", "flight": "T23", "lat": 62.321715, "lon": 25.851041, "alt": 2675, "speed": 138.6, "last_seen": "22.12.2026 08:12 UTC"}, {"hex": "461F9B", "flight": "FIN5X", "lat": 61.623871, "lon": 25.175073, "alt": 28675, "speed": 386.0, "last_seen": "22.12.2026 08:11 UTC"}, {"hex": "467890", "flight": "T11", "lat": 62.326126, "lon": 25.841777, "alt": 2525, "speed": 147.8, "last_seen": "22.12.2026 07:33 UTC"}, {"hex": "4601F6", "flight": "FIN9D", "lat": 61.020859, "lon": 25.360423, "alt": 16000, "speed": 258.4, "last_seen": "22.12.2026 03:59 UTC"}];
+const aircraft = [{"hex": "467894", "flight": "T65", "lat": 61.812515, "lon": 25.620411, "alt": 20000, "speed": 256.0, "last_seen": "22.12.2026 12:29 UTC"}, {"hex": "4601F7", "flight": "FIN7WD", "lat": 60.768779, "lon": 25.407551, "alt": 17525, "speed": 270.2, "last_seen": "22.12.2026 12:25 UTC"}, {"hex": "4D2486", "flight": "VJT464", "lat": 62.252306, "lon": 26.686847, "alt": 18600, "speed": 392.5, "last_seen": "22.12.2026 12:11 UTC"}, {"hex": "4AC92A", "flight": "JON07", "lat": 62.325897, "lon": 25.841878, "alt": 2550, "speed": 178.3, "last_seen": "22.12.2026 09:18 UTC"}, {"hex": "4601FF", "flight": "FIN482", "lat": 61.664211, "lon": 25.743815, "alt": 18000, "speed": 260.0, "last_seen": "22.12.2026 09:07 UTC"}, {"hex": "467892", "flight": "T23", "lat": 62.321715, "lon": 25.851041, "alt": 2675, "speed": 138.6, "last_seen": "22.12.2026 08:12 UTC"}, {"hex": "461F9B", "flight": "FIN5X", "lat": 61.623871, "lon": 25.175073, "alt": 28675, "speed": 386.0, "last_seen": "22.12.2026 08:11 UTC"}, {"hex": "467890", "flight": "T11", "lat": 62.326126, "lon": 25.841777, "alt": 2525, "speed": 147.8, "last_seen": "22.12.2026 07:33 UTC"}, {"hex": "4601F6", "flight": "FIN9D", "lat": 61.020859, "lon": 25.360423, "alt": 16000, "speed": 258.4, "last_seen": "22.12.2026 03:59 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
