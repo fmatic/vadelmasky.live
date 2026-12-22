@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "21.12.2026 20:00 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5930",
-      "freq": 131.725,
-      "level": -30.9,
-      "label": "SA",
-      "msgno": "S18A",
-      "text": "0LS200056VH"
-    },
-    {
-      "time": "21.12.2026 20:02 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5930",
-      "freq": 131.725,
-      "level": -35.8,
-      "label": "H1",
-      "msgno": "C28A",
-      "text": ".1/WRN/WN2612212002  345800506NAV GPS 1 FAULT"
-    },
-    {
-      "time": "21.12.2026 20:03 UTC",
-      "source": "ACARS",
-      "flight": "MU0290",
-      "tail": "B-5930",
-      "freq": 131.725,
-      "level": -41.2,
-      "label": "11",
-      "msgno": "M01A",
-      "text": "POS\r\nCAS 272,LAT N 62.055,LON E 27.937,ALT 35001,FOB 120720,UTC 200334,PD ----.--,WD 221,WS   76,TAT - 36"
-    },
-    {
       "time": "21.12.2026 20:03 UTC",
       "source": "ACARS",
       "flight": "MU0290",
@@ -328,6 +295,39 @@
       "level": -42.3,
       "label": "5V",
       "msgno": "S75A",
+      "text": "No text"
+    },
+    {
+      "time": "22.12.2026 12:55 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATO",
+      "freq": 131.825,
+      "level": -37.6,
+      "label": "SA",
+      "msgno": "M57A",
+      "text": "0EV125509V"
+    },
+    {
+      "time": "22.12.2026 12:55 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATO",
+      "freq": 131.825,
+      "level": -38.7,
+      "label": "_d",
+      "msgno": "S86A",
+      "text": "No text"
+    },
+    {
+      "time": "22.12.2026 12:56 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATO",
+      "freq": 131.825,
+      "level": -40.5,
+      "label": "_d",
+      "msgno": "S87A",
       "text": "No text"
     }
   ]
