@@ -237,17 +237,17 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">7</div>
+        <div class="value">8</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
     <div class="card">
-        <div class="value">0</div>
+        <div class="value">1</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
     <div class="card">
-        <div class="value">0</div>
+        <div class="value">1</div>
         <div class="label">With position</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">22.12.2026 03:39 UTC</div>
+        <div class="value">22.12.2026 03:44 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,30 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN9D</div>
+                    <div class="meta">ICAO 4601F6 · REG OH-ATI · TYPE AT75</div>
+                </div>
+                <div class="alt-badge mid">16000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>246.3 kt</b></div>
+                    <div><span>Track</span><b>211.04°</b></div>
+                    <div><span>Position</span><b>61.8672, 26.3758</b></div>
+                    <div><span>Last seen</span><b>22.12.2026 03:44 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATI" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -449,6 +473,60 @@ footer {
         <article class="acars-card">
             <div class="acars-head">
                 <div>
+                    <div class="acars-flight">N70376</div>
+                    <div class="acars-meta">
+                        ACARS · Tail OH-ATI · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">22.12.2026 03:40 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label H1 · Msg D01B · Level -32.9 dB
+            </div>
+
+            <div class="acars-text">A02/ATR7250002,1,1/A1ATR72,PW127F,REPORT02/B1RT,RC,RV,MODE,AC/B2.ENG,SCR,A,2,009/C1FLT,DATE,GMT,TYP/C20376,221226,0336,09/D1ENGINE,S.N/D2ESN1,ED2136/D3ESN2,ED2131/E1IAS,ALT,TAT/E2223,.16008,-010/F1TORQ,NP,NL/F2081.6,082.0,094.5/F3081.5,082.0,095.4/G1NH,ITT,FF,IG/G2097.0,0676.1,374,0109/G3096.0,0667.1,392,0128/H1HPL,HPR,N.H,ACL,ACR/H21,1,1,0,0/I1WGT/I218.81/**.,EOT,...,/</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">N70376</div>
+                    <div class="acars-meta">
+                        ACARS · Tail OH-ATI · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">22.12.2026 03:40 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label H1 · Msg D01A · Level -30.4 dB
+            </div>
+
+            <div class="acars-text">A02/ATR7250002,1,1/A1ATR72,PW127F,REPORT02/B1RT,RC,RV,MODE,AC/B2.ENG,SCR,A,2,009/C1FLT,DATE,GMT,TYP/C20376,221226,0336,09/D1ENGINE,S.N/D2ESN1,ED2136/D3ESN2,ED2131/E1IAS,ALT,TAT/E2223,.16008,-010/F1TORQ,NP,N</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">N70376</div>
+                    <div class="acars-meta">
+                        ACARS · Tail OH-ATI · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">22.12.2026 03:40 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label SA · Msg S15A · Level -32.9 dB
+            </div>
+
+            <div class="acars-text">0EV034004V</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
                     <div class="acars-flight">N70375</div>
                     <div class="acars-meta">
                         ACARS · Tail OH-ATI · 131.825 MHz
@@ -609,67 +687,12 @@ CAS 283,LAT N 62.105,LON E 29.170,ALT 32999,FOB 122120,UTC 202722,PD ----.--,WD 
             <div class="acars-text">0LS202142V</div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">MU0708</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-6537 · 131.725 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">21.12.2026 20:15 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label 11 · Msg M79A · Level -40.7 dB
-            </div>
-
-            <div class="acars-text">POS
-CAS 283,LAT N 61.184,LON E 26.025,ALT 32997,FOB 124520,UTC 201522,PD ----.--,WD 211,WS   88,TAT - 32</div>
-        </article>
-        
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">MU0290</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-5930 · 131.725 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">21.12.2026 20:05 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label H1 · Msg C31A · Level -45.2 dB
-            </div>
-
-            <div class="acars-text">.1/FLR/FR2612212004  34361606MMR2   1,IR3,IR2,IR1,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD</div>
-        </article>
-        
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">MU0290</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-5930 · 131.725 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">21.12.2026 20:03 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label H1 · Msg C29A · Level -43.2 dB
-            </div>
-
-            <div class="acars-text">.1/FLR/FR2612212002  34361606MMR1   1,IR3,IR2,IR1,AFS,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD</div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [];
+const aircraft = [{"hex": "4601F6", "flight": "FIN9D", "lat": 61.867218, "lon": 26.37582, "alt": 16000, "speed": 246.3, "last_seen": "22.12.2026 03:44 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
