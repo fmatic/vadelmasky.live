@@ -242,12 +242,12 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">2</div>
+        <div class="value">1</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
     <div class="card">
-        <div class="value">6</div>
+        <div class="value">7</div>
         <div class="label">With position</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">23.12.2026 12:49 UTC</div>
+        <div class="value">23.12.2026 12:54 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,30 +270,6 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">FIN7DX</div>
-                    <div class="meta">ICAO 461FA8 · REG OH-LZS · TYPE A321</div>
-                </div>
-                <div class="alt-badge high">31025 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>366.0 kt</b></div>
-                    <div><span>Track</span><b>191.78°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>23.12.2026 12:49 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZS" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -309,12 +285,36 @@ footer {
                 <div class="aircraft-data">
                     <div><span>Speed</span><b>440.0 kt</b></div>
                     <div><span>Track</span><b>251.37°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>23.12.2026 12:49 UTC</b></div>
+                    <div><span>Position</span><b>61.0025, 2.0945</b></div>
+                    <div><span>Last seen</span><b>23.12.2026 12:54 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-2072" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN7DX</div>
+                    <div class="meta">ICAO 461FA8 · REG OH-LZS · TYPE A321</div>
+                </div>
+                <div class="alt-badge high">25350 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>366.0 kt</b></div>
+                    <div><span>Track</span><b>191.78°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>23.12.2026 12:53 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZS" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -1025,6 +1025,24 @@ footer {
         <article class="acars-card">
             <div class="acars-head">
                 <div>
+                    <div class="acars-flight">CZ2519</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-2072 · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">23.12.2026 12:49 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label 18 · Msg M60A · Level -40.1 dB
+            </div>
+
+            <div class="acars-text">POX,CSG2519   ,23DEC26,125404,ZGGG,EGPK,N061.15,E0025.67,339, 324,830,-123.7,-145.0,046,-56.0,152904, 34000,</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
                     <div class="acars-flight">N70486</div>
                     <div class="acars-meta">
                         ACARS · Tail OH-ATO · 131.825 MHz
@@ -1220,30 +1238,12 @@ footer {
             <div class="acars-text">No text</div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">N70414</div>
-                    <div class="acars-meta">
-                        ACARS · Tail OH-ATH · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">23.12.2026 12:17 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label B9 · Msg L09A · Level -30.0 dB
-            </div>
-
-            <div class="acars-text">/EFHK.TI2/024EFHKAFE13</div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "461F9B", "flight": "FIN2KK", "lat": 61.507191, "lon": 25.291443, "alt": 24600, "speed": 360.0, "last_seen": "23.12.2026 12:39 UTC"}, {"hex": "4601FC", "flight": "FIN7WD", "lat": 61.313187, "lon": 25.538014, "alt": 16000, "speed": 248.9, "last_seen": "23.12.2026 12:36 UTC"}, {"hex": "78158A", "flight": "DKH1662", "lat": 61.939102, "lon": 27.364909, "alt": 33000, "speed": 525.6, "last_seen": "23.12.2026 12:35 UTC"}, {"hex": "4601F5", "flight": "FIN9LG", "lat": 61.478003, "lon": 25.679423, "alt": 16000, "speed": 253.7, "last_seen": "23.12.2026 12:28 UTC"}, {"hex": "781B7B", "flight": "CES232", "lat": 62.480209, "lon": 26.48763, "alt": 37000, "speed": 517.7, "last_seen": "23.12.2026 11:53 UTC"}, {"hex": "4601F4", "flight": "FIN482", "lat": 61.298401, "lon": 25.578134, "alt": 14000, "speed": 255.8, "last_seen": "23.12.2026 08:55 UTC"}];
+const aircraft = [{"hex": "7804C7", "flight": "CSG2519", "lat": 61.0025, "lon": 2.0945, "alt": 34000, "speed": 440.0, "last_seen": "23.12.2026 12:54 UTC"}, {"hex": "461F9B", "flight": "FIN2KK", "lat": 61.507191, "lon": 25.291443, "alt": 24600, "speed": 360.0, "last_seen": "23.12.2026 12:39 UTC"}, {"hex": "4601FC", "flight": "FIN7WD", "lat": 61.313187, "lon": 25.538014, "alt": 16000, "speed": 248.9, "last_seen": "23.12.2026 12:36 UTC"}, {"hex": "78158A", "flight": "DKH1662", "lat": 61.939102, "lon": 27.364909, "alt": 33000, "speed": 525.6, "last_seen": "23.12.2026 12:35 UTC"}, {"hex": "4601F5", "flight": "FIN9LG", "lat": 61.478003, "lon": 25.679423, "alt": 16000, "speed": 253.7, "last_seen": "23.12.2026 12:28 UTC"}, {"hex": "781B7B", "flight": "CES232", "lat": 62.480209, "lon": 26.48763, "alt": 37000, "speed": 517.7, "last_seen": "23.12.2026 11:53 UTC"}, {"hex": "4601F4", "flight": "FIN482", "lat": 61.298401, "lon": 25.578134, "alt": 14000, "speed": 255.8, "last_seen": "23.12.2026 08:55 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
