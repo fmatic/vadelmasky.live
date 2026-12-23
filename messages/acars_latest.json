@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "22.12.2026 12:56 UTC",
-      "source": "ACARS",
-      "flight": "N70366",
-      "tail": "OH-ATO",
-      "freq": 131.825,
-      "level": -40.5,
-      "label": "_d",
-      "msgno": "S87A",
-      "text": "No text"
-    },
-    {
       "time": "22.12.2026 16:45 UTC",
       "source": "ACARS",
       "flight": "N70415",
@@ -329,6 +318,17 @@
       "label": "5V",
       "msgno": "S77A",
       "text": "No text"
+    },
+    {
+      "time": "23.12.2026 12:49 UTC",
+      "source": "ACARS",
+      "flight": "CZ2519",
+      "tail": "B-2072",
+      "freq": 131.825,
+      "level": -40.1,
+      "label": "18",
+      "msgno": "M60A",
+      "text": "POX,CSG2519   ,23DEC26,125404,ZGGG,EGPK,N061.15,E0025.67,339, 324,830,-123.7,-145.0,046,-56.0,152904, 34000,"
     }
   ]
 }
