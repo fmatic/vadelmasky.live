@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "22.12.2026 16:49 UTC",
-      "source": "ACARS",
-      "flight": "N70415",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -31.6,
-      "label": "H1",
-      "msgno": "D04A",
-      "text": "A02/ATR7250002,1,1/A1ATR72,PW127F,REPORT02/B1RT,RC,RV,MODE,AC/B2.ENG,SCR,A,2,009/C1FLT,DATE,GMT,TYP/C20415,221226,1648,09/D1ENGINE,S.N/D2ESN1,ED1499/D3ESN2,ED2152/E1IAS,ALT,TAT/E2214,.17011,-016/F1TORQ,NP,N"
-    },
-    {
-      "time": "22.12.2026 16:49 UTC",
-      "source": "ACARS",
-      "flight": "N70415",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -30.9,
-      "label": "H1",
-      "msgno": "D04B",
-      "text": "A02/ATR7250002,1,1/A1ATR72,PW127F,REPORT02/B1RT,RC,RV,MODE,AC/B2.ENG,SCR,A,2,009/C1FLT,DATE,GMT,TYP/C20415,221226,1648,09/D1ENGINE,S.N/D2ESN1,ED1499/D3ESN2,ED2152/E1IAS,ALT,TAT/E2214,.17011,-016/F1TORQ,NP,NL/F2080.0,082.0,095.4/F3080.0,082.0,094.5/G1NH,ITT,FF,IG/G2096.6,0664.2,378,0102/G3095.7,0653.5,362,0087/H1HPL,HPR,N.H,ACL,ACR/H21,1,1,0,0/I1WGT/I222.18/**.,EOT,...,/"
-    },
-    {
-      "time": "22.12.2026 16:50 UTC",
-      "source": "ACARS",
-      "flight": "N70415",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -28.5,
-      "label": "5V",
-      "msgno": "S94A",
-      "text": "No text"
-    },
-    {
-      "time": "22.12.2026 16:52 UTC",
-      "source": "ACARS",
-      "flight": "N70415",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -25.0,
-      "label": "Q0",
-      "msgno": "S97A",
-      "text": "No text"
-    },
-    {
       "time": "22.12.2026 16:52 UTC",
       "source": "ACARS",
       "flight": "N70415",
@@ -328,6 +284,50 @@
       "level": -43.0,
       "label": "_d",
       "msgno": "S44A",
+      "text": "No text"
+    },
+    {
+      "time": "23.12.2026 13:21 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -32.8,
+      "label": "14",
+      "msgno": "M62A",
+      "text": "POS\r\n23DEC,1321,267,36003,N 61.890,E 26.359,21805,  30,203"
+    },
+    {
+      "time": "23.12.2026 13:22 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -32.1,
+      "label": "B9",
+      "msgno": "M63A",
+      "text": "/ENGM.TI2/024ENGMAFD47"
+    },
+    {
+      "time": "23.12.2026 13:22 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -29.9,
+      "label": "_d",
+      "msgno": "S45A",
+      "text": "No text"
+    },
+    {
+      "time": "23.12.2026 13:22 UTC",
+      "source": "ACARS",
+      "flight": "JD0677",
+      "tail": "B-32MG",
+      "freq": 131.825,
+      "level": -28.7,
+      "label": "_d",
+      "msgno": "S47A",
       "text": "No text"
     }
   ]
