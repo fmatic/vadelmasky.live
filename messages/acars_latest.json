@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "23.12.2026 12:23 UTC",
-      "source": "ACARS",
-      "flight": "N70486",
-      "tail": "OH-ATO",
-      "freq": 131.825,
-      "level": -23.9,
-      "label": "Q0",
-      "msgno": "M30A",
-      "text": "No text"
-    },
-    {
       "time": "23.12.2026 12:28 UTC",
       "source": "ACARS",
       "flight": "N70486",
@@ -329,6 +318,17 @@
       "label": "11",
       "msgno": "M57A",
       "text": "POS\r\nCAS 253,LAT N 62.082,LON E 27.023,ALT 38000,FOB 33880,UTC 151911,PD ----.--,WD 101,WS    3,TAT - 23"
+    },
+    {
+      "time": "24.12.2026 15:23 UTC",
+      "source": "ACARS",
+      "flight": "MU0707",
+      "tail": "B-6537",
+      "freq": 131.725,
+      "level": -29.3,
+      "label": "11",
+      "msgno": "M58A",
+      "text": "POS\r\nCAS 253,LAT N 61.814,LON E 26.080,ALT 37999,FOB 33200,UTC 152311,PD ----.--,WD  72,WS    6,TAT - 23"
     }
   ]
 }
