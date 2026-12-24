@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">1</div>
+        <div class="value">0</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -257,12 +257,12 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">491.1 kt</div>
+        <div class="value">492.0 kt</div>
         <div class="label">Max speed</div>
     </div>
 
     <div class="card">
-        <div class="value">24.12.2026 14:54 UTC</div>
+        <div class="value">24.12.2026 14:59 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -283,10 +283,10 @@ footer {
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>491.1 kt</b></div>
-                    <div><span>Track</span><b>52.2°</b></div>
-                    <div><span>Position</span><b>60.8258, 25.9173</b></div>
-                    <div><span>Last seen</span><b>24.12.2026 14:54 UTC</b></div>
+                    <div><span>Speed</span><b>492.0 kt</b></div>
+                    <div><span>Track</span><b>52.38°</b></div>
+                    <div><span>Position</span><b>60.9920, 26.3604</b></div>
+                    <div><span>Last seen</span><b>24.12.2026 14:56 UTC</b></div>
                 </div>
             </div>
 
@@ -1220,7 +1220,7 @@ footer {
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "781602", "flight": "CES220", "lat": 60.82576, "lon": 25.917316, "alt": 37000, "speed": 491.1, "last_seen": "24.12.2026 14:54 UTC"}, {"hex": "461F6A", "flight": "FIN605", "lat": 61.646164, "lon": 25.040294, "alt": 30425, "speed": 454.2, "last_seen": "24.12.2026 14:32 UTC"}, {"hex": "461F69", "flight": "FIN20G", "lat": 61.255064, "lon": 25.262044, "alt": 16950, "speed": 326.0, "last_seen": "24.12.2026 13:00 UTC"}, {"hex": "461E18", "flight": "FIN6C", "lat": 61.191194, "lon": 25.240987, "alt": 19950, "speed": 358.0, "last_seen": "24.12.2026 13:00 UTC"}, {"hex": "461FA7", "flight": "FIN7DX", "lat": 61.080551, "lon": 25.374887, "alt": 15025, "speed": 309.9, "last_seen": "24.12.2026 12:58 UTC"}, {"hex": "461F9C", "flight": "FIN2KK", "lat": 61.189844, "lon": 25.307617, "alt": 16800, "speed": 321.1, "last_seen": "24.12.2026 12:55 UTC"}, {"hex": "4601F2", "flight": "FIN6MR", "lat": 61.565288, "lon": 26.140645, "alt": 15600, "speed": 271.8, "last_seen": "24.12.2026 12:45 UTC"}, {"hex": "4601F8", "flight": "FIN482", "lat": 61.833023, "lon": 25.913119, "alt": 18400, "speed": 253.7, "last_seen": "24.12.2026 08:53 UTC"}, {"hex": "461F64", "flight": "FIN5ZR", "lat": 61.577042, "lon": 25.226081, "alt": 24050, "speed": 354.0, "last_seen": "24.12.2026 08:39 UTC"}, {"hex": "461F6D", "flight": "FIN434", "lat": 61.686789, "lon": 25.14506, "alt": 27825, "speed": 394.0, "last_seen": "24.12.2026 07:41 UTC"}, {"hex": "4601F7", "flight": "FIN9D", "lat": 61.632111, "lon": 26.081347, "alt": 16025, "speed": 265.3, "last_seen": "24.12.2026 04:18 UTC"}];
+const aircraft = [{"hex": "781602", "flight": "CES220", "lat": 60.992044, "lon": 26.360419, "alt": 37000, "speed": 492.0, "last_seen": "24.12.2026 14:56 UTC"}, {"hex": "461F6A", "flight": "FIN605", "lat": 61.646164, "lon": 25.040294, "alt": 30425, "speed": 454.2, "last_seen": "24.12.2026 14:32 UTC"}, {"hex": "461F69", "flight": "FIN20G", "lat": 61.255064, "lon": 25.262044, "alt": 16950, "speed": 326.0, "last_seen": "24.12.2026 13:00 UTC"}, {"hex": "461E18", "flight": "FIN6C", "lat": 61.191194, "lon": 25.240987, "alt": 19950, "speed": 358.0, "last_seen": "24.12.2026 13:00 UTC"}, {"hex": "461FA7", "flight": "FIN7DX", "lat": 61.080551, "lon": 25.374887, "alt": 15025, "speed": 309.9, "last_seen": "24.12.2026 12:58 UTC"}, {"hex": "461F9C", "flight": "FIN2KK", "lat": 61.189844, "lon": 25.307617, "alt": 16800, "speed": 321.1, "last_seen": "24.12.2026 12:55 UTC"}, {"hex": "4601F2", "flight": "FIN6MR", "lat": 61.565288, "lon": 26.140645, "alt": 15600, "speed": 271.8, "last_seen": "24.12.2026 12:45 UTC"}, {"hex": "4601F8", "flight": "FIN482", "lat": 61.833023, "lon": 25.913119, "alt": 18400, "speed": 253.7, "last_seen": "24.12.2026 08:53 UTC"}, {"hex": "461F64", "flight": "FIN5ZR", "lat": 61.577042, "lon": 25.226081, "alt": 24050, "speed": 354.0, "last_seen": "24.12.2026 08:39 UTC"}, {"hex": "461F6D", "flight": "FIN434", "lat": 61.686789, "lon": 25.14506, "alt": 27825, "speed": 394.0, "last_seen": "24.12.2026 07:41 UTC"}, {"hex": "4601F7", "flight": "FIN9D", "lat": 61.632111, "lon": 26.081347, "alt": 16025, "speed": 265.3, "last_seen": "24.12.2026 04:18 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
