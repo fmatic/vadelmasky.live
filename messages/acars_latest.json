@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "22.12.2026 16:52 UTC",
-      "source": "ACARS",
-      "flight": "N70415",
-      "tail": "OH-ATH",
-      "freq": 131.825,
-      "level": -19.9,
-      "label": "B9",
-      "msgno": "L10A",
-      "text": "/EFKI.TI2/024EFKICE163"
-    },
-    {
       "time": "22.12.2026 16:53 UTC",
       "source": "ACARS",
       "flight": "N70415",
@@ -329,6 +318,17 @@
       "label": "18",
       "msgno": "M99A",
       "text": "POX,CSG2520   ,23DEC26,202922,EGPK,ZGGG,N061.75,E0026.60,329, 719,846,  79.2,-159.8,041,-53.2,054422, 31880,"
+    },
+    {
+      "time": "24.12.2026 03:45 UTC",
+      "source": "ACARS",
+      "flight": "MU0215",
+      "tail": "B-5961",
+      "freq": 131.725,
+      "level": -27.9,
+      "label": "11",
+      "msgno": "M66A",
+      "text": "POS\r\nCAS 266,LAT N 62.154,LON E 25.958,ALT 35993,FOB 49960,UTC 034533,PD ----.--,WD 100,WS    2,TAT - 25"
     }
   ]
 }
