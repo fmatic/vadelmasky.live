@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "23.12.2026 12:28 UTC",
-      "source": "ACARS",
-      "flight": "N70486",
-      "tail": "OH-ATO",
-      "freq": 131.825,
-      "level": -32.9,
-      "label": "5V",
-      "msgno": "S77A",
-      "text": "No text"
-    },
-    {
-      "time": "23.12.2026 12:49 UTC",
-      "source": "ACARS",
-      "flight": "CZ2519",
-      "tail": "B-2072",
-      "freq": 131.825,
-      "level": -40.1,
-      "label": "18",
-      "msgno": "M60A",
-      "text": "POX,CSG2519   ,23DEC26,125404,ZGGG,EGPK,N061.15,E0025.67,339, 324,830,-123.7,-145.0,046,-56.0,152904, 34000,"
-    },
-    {
-      "time": "23.12.2026 13:15 UTC",
-      "source": "ACARS",
-      "flight": "JD0677",
-      "tail": "B-32MG",
-      "freq": 131.825,
-      "level": -43.0,
-      "label": "_d",
-      "msgno": "S44A",
-      "text": "No text"
-    },
-    {
       "time": "23.12.2026 13:21 UTC",
       "source": "ACARS",
       "flight": "JD0677",
@@ -329,6 +296,39 @@
       "label": "11",
       "msgno": "M58A",
       "text": "POS\r\nCAS 253,LAT N 61.814,LON E 26.080,ALT 37999,FOB 33200,UTC 152311,PD ----.--,WD  72,WS    6,TAT - 23"
+    },
+    {
+      "time": "24.12.2026 20:25 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-6537",
+      "freq": 131.725,
+      "level": -34.3,
+      "label": "SA",
+      "msgno": "S21A",
+      "text": "0LS202539V"
+    },
+    {
+      "time": "24.12.2026 20:26 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-6537",
+      "freq": 131.725,
+      "level": -33.8,
+      "label": "H1",
+      "msgno": "C26A",
+      "text": ".1/WRN/WN2612242026  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "24.12.2026 20:27 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-6537",
+      "freq": 131.725,
+      "level": -36.5,
+      "label": "H1",
+      "msgno": "C28A",
+      "text": ".1/FLR/FR2612242026  34361606MMR2   1,IR2,IR1,IR3,MMR1,AFS,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
     }
   ]
 }
