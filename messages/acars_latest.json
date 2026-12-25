@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "23.12.2026 13:22 UTC",
-      "source": "ACARS",
-      "flight": "JD0677",
-      "tail": "B-32MG",
-      "freq": 131.825,
-      "level": -29.9,
-      "label": "_d",
-      "msgno": "S45A",
-      "text": "No text"
-    },
-    {
-      "time": "23.12.2026 13:22 UTC",
-      "source": "ACARS",
-      "flight": "JD0677",
-      "tail": "B-32MG",
-      "freq": 131.825,
-      "level": -28.7,
-      "label": "_d",
-      "msgno": "S47A",
-      "text": "No text"
-    },
-    {
-      "time": "23.12.2026 13:28 UTC",
-      "source": "ACARS",
-      "flight": "JD0677",
-      "tail": "B-32MG",
-      "freq": 131.825,
-      "level": -42.6,
-      "label": "_d",
-      "msgno": "S48A",
-      "text": "No text"
-    },
-    {
-      "time": "23.12.2026 20:29 UTC",
-      "source": "ACARS",
-      "flight": "CZ2520",
-      "tail": "B-2072",
-      "freq": 131.825,
-      "level": -41.2,
-      "label": "18",
-      "msgno": "M99A",
-      "text": "POX,CSG2520   ,23DEC26,202922,EGPK,ZGGG,N061.75,E0026.60,329, 719,846,  79.2,-159.8,041,-53.2,054422, 31880,"
-    },
-    {
       "time": "24.12.2026 03:45 UTC",
       "source": "ACARS",
       "flight": "MU0215",
@@ -329,6 +285,50 @@
       "label": "11",
       "msgno": "M40A",
       "text": "POS\r\nCAS 264,LAT N 61.923,LON E 26.568,ALT 36001,FOB 47200,UTC 110731,PD ----.--,WD 313,WS   33,TAT - 28"
+    },
+    {
+      "time": "25.12.2026 11:41 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2091",
+      "freq": 131.825,
+      "level": -45.4,
+      "label": "H1",
+      "msgno": "E23A",
+      "text": "FUM,R,OPEN,OPEN,OPEN,OPEN,ON,PRESS,ON,PRESS,ON,PRESS,ON,PRESS,OFF,NO PRESS,OFF,NO PRESS,OFF,NO PRESS,OFF,NO PRESS,CLOSED,CLOSED,CLOSED,CLOSED,CLOSED,CLOSED,CLOSED,CLOSED,CLOSED,CLOSED,CLOSED,CLOSED,CLOSED,C"
+    },
+    {
+      "time": "25.12.2026 11:44 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2091",
+      "freq": 131.825,
+      "level": -45.0,
+      "label": "_d",
+      "msgno": "S56A",
+      "text": "No text"
+    },
+    {
+      "time": "25.12.2026 11:44 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2091",
+      "freq": 131.825,
+      "level": -44.8,
+      "label": "H1",
+      "msgno": "E24A",
+      "text": "LGB,R,0,,199,202,0,,,0.0,0.0,,,0.0,0.0,,,203,213,,,213,208,,,0.0,0.0,,,,0.0,0.0,,,200,210,,,207,200,,,0.0,0.0,,,0.0,0.0,,,202,203,,,207,198,,0.0,,0.0,,LOCKED,LOCKED,,,32,16,32,0,0,ANTISKID,25,DEC,26,11,48,5"
+    },
+    {
+      "time": "25.12.2026 11:44 UTC",
+      "source": "ACARS",
+      "flight": "CA1039",
+      "tail": "B-2091",
+      "freq": 131.825,
+      "level": -43.0,
+      "label": "H1",
+      "msgno": "E24B",
+      "text": "LGB,R,0,,199,202,0,,,0.0,0.0,,,0.0,0.0,,,203,213,,,213,208,,,0.0,0.0,,,,0.0,0.0,,,200,210,,,207,200,,,0.0,0.0,,,0.0,0.0,,,202,203,,,207,198,,0.0,,0.0,,LOCKED,LOCKED,,,32,16,32,0,0,ANTISKID,25,DEC,26,11,48,54"
     }
   ]
 }
