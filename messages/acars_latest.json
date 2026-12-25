@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "24.12.2026 12:23 UTC",
-      "source": "ACARS",
-      "flight": "N70366",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -29.4,
-      "label": "B9",
-      "msgno": "L19A",
-      "text": "/EFHK.TI2/024EFHKAFE13"
-    },
-    {
-      "time": "24.12.2026 12:23 UTC",
-      "source": "ACARS",
-      "flight": "N70366",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -29.2,
-      "label": "SA",
-      "msgno": "S40A",
-      "text": "0EV122351V"
-    },
-    {
-      "time": "24.12.2026 12:24 UTC",
-      "source": "ACARS",
-      "flight": "N70366",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -27.6,
-      "label": "B9",
-      "msgno": "L20A",
-      "text": "/EFHK.TI2/024EFHKAFE13"
-    },
-    {
-      "time": "24.12.2026 12:24 UTC",
-      "source": "ACARS",
-      "flight": "N70366",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -29.1,
-      "label": "B9",
-      "msgno": "L21A",
-      "text": "/EFHK.TI2/024EFHKAFE13"
-    },
-    {
       "time": "24.12.2026 12:24 UTC",
       "source": "ACARS",
       "flight": "N70366",
@@ -329,6 +285,50 @@
       "label": "H1",
       "msgno": "C76D",
       "text": "453302 A\r\nDB MULTI-MODE RECEIVER (RIGHT)\r\nEOR\r\n"
+    },
+    {
+      "time": "25.12.2026 18:17 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -35.0,
+      "label": "_d",
+      "msgno": "S07A",
+      "text": "No text"
+    },
+    {
+      "time": "25.12.2026 18:18 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -35.6,
+      "label": "H1",
+      "msgno": "C47A",
+      "text": ".1/WRN/WN2612251818  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "25.12.2026 18:19 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -34.6,
+      "label": "H1",
+      "msgno": "C48A",
+      "text": ".1/FLR/FR2612251818  34361606MMR2   1,IR1,IR3,IR2,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
+    },
+    {
+      "time": "25.12.2026 18:19 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -35.3,
+      "label": "SA",
+      "msgno": "S08A",
+      "text": "0LS181909V"
     }
   ]
 }
