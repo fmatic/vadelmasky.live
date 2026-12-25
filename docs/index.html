@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">25.12.2026 11:49 UTC</div>
+        <div class="value">25.12.2026 11:54 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -286,7 +286,7 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>61.5200, 26.5800</b></div>
-                    <div><span>Last seen</span><b>25.12.2026 11:49 UTC</b></div>
+                    <div><span>Last seen</span><b>25.12.2026 11:54 UTC</b></div>
                 </div>
             </div>
 
@@ -742,6 +742,45 @@ footer {
                         ACARS · Tail B-2091 · 131.825 MHz
                     </div>
                 </div>
+                <div class="acars-meta">25.12.2026 11:51 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label H1 · Msg C76D · Level -42.2 dB
+            </div>
+
+            <div class="acars-text">453302 A
+DB MULTI-MODE RECEIVER (RIGHT)
+EOR
+</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">CA1039</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-2091 · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">25.12.2026 11:51 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label _d · Msg S57A · Level -44.7 dB
+            </div>
+
+            <div class="acars-text">No text</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">CA1039</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-2091 · 131.825 MHz
+                    </div>
+                </div>
                 <div class="acars-meta">25.12.2026 11:47 UTC</div>
             </div>
 
@@ -915,49 +954,12 @@ CAS 264,LAT N 61.923,LON E 26.568,ALT 36001,FOB 47200,UTC 110731,PD ----.--,WD 3
             <div class="acars-text">.1/WRN/WN2612242026  345801006NAV GPS 2 FAULT</div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">MU0708</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-6537 · 131.725 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">24.12.2026 20:25 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label SA · Msg S21A · Level -34.3 dB
-            </div>
-
-            <div class="acars-text">0LS202539V</div>
-        </article>
-        
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">MU0707</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-6537 · 131.725 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">24.12.2026 15:23 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label 11 · Msg M58A · Level -29.3 dB
-            </div>
-
-            <div class="acars-text">POS
-CAS 253,LAT N 61.814,LON E 26.080,ALT 37999,FOB 33200,UTC 152311,PD ----.--,WD  72,WS    6,TAT - 23</div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "780C5B", "flight": "CAO1039", "lat": 61.52, "lon": 26.58, "alt": 32000, "speed": "-", "last_seen": "25.12.2026 11:49 UTC"}, {"hex": "781581", "flight": "CES219", "lat": 61.176636, "lon": 25.382244, "alt": 38000, "speed": 497.9, "last_seen": "25.12.2026 02:38 UTC"}];
+const aircraft = [{"hex": "780C5B", "flight": "CAO1039", "lat": 61.52, "lon": 26.58, "alt": 32000, "speed": "-", "last_seen": "25.12.2026 11:54 UTC"}, {"hex": "781581", "flight": "CES219", "lat": 61.176636, "lon": 25.382244, "alt": 38000, "speed": 497.9, "last_seen": "25.12.2026 02:38 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
