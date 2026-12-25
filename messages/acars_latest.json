@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "23.12.2026 13:21 UTC",
-      "source": "ACARS",
-      "flight": "JD0677",
-      "tail": "B-32MG",
-      "freq": 131.825,
-      "level": -32.8,
-      "label": "14",
-      "msgno": "M62A",
-      "text": "POS\r\n23DEC,1321,267,36003,N 61.890,E 26.359,21805,  30,203"
-    },
-    {
-      "time": "23.12.2026 13:22 UTC",
-      "source": "ACARS",
-      "flight": "JD0677",
-      "tail": "B-32MG",
-      "freq": 131.825,
-      "level": -32.1,
-      "label": "B9",
-      "msgno": "M63A",
-      "text": "/ENGM.TI2/024ENGMAFD47"
-    },
-    {
       "time": "23.12.2026 13:22 UTC",
       "source": "ACARS",
       "flight": "JD0677",
@@ -329,6 +307,28 @@
       "label": "H1",
       "msgno": "C28A",
       "text": ".1/FLR/FR2612242026  34361606MMR2   1,IR2,IR1,IR3,MMR1,AFS,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
+    },
+    {
+      "time": "25.12.2026 11:05 UTC",
+      "source": "ACARS",
+      "flight": "MU0229",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -38.2,
+      "label": "Q0",
+      "msgno": "S29A",
+      "text": "No text"
+    },
+    {
+      "time": "25.12.2026 11:07 UTC",
+      "source": "ACARS",
+      "flight": "MU0229",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -33.1,
+      "label": "11",
+      "msgno": "M40A",
+      "text": "POS\r\nCAS 264,LAT N 61.923,LON E 26.568,ALT 36001,FOB 47200,UTC 110731,PD ----.--,WD 313,WS   33,TAT - 28"
     }
   ]
 }
