@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">25.12.2026 11:59 UTC</div>
+        <div class="value">25.12.2026 12:04 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,30 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN2KK</div>
+                    <div class="meta">ICAO 461FA5 · REG OH-LZP · TYPE A321</div>
+                </div>
+                <div class="alt-badge high">26350 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>408.0 kt</b></div>
+                    <div><span>Track</span><b>181.93°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>25.12.2026 12:04 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZP" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -286,7 +310,7 @@ footer {
                     <div><span>Speed</span><b>- kt</b></div>
                     <div><span>Track</span><b>-°</b></div>
                     <div><span>Position</span><b>61.5200, 26.5800</b></div>
-                    <div><span>Last seen</span><b>25.12.2026 11:59 UTC</b></div>
+                    <div><span>Last seen</span><b>25.12.2026 12:04 UTC</b></div>
                 </div>
             </div>
 
@@ -301,16 +325,16 @@ footer {
                     <div class="flight">FIN8JW</div>
                     <div class="meta">ICAO 461F9A · REG OH-LZE · TYPE A321</div>
                 </div>
-                <div class="alt-badge high">29325 ft</div>
+                <div class="alt-badge mid">22725 ft</div>
             </div>
 
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>482.0 kt</b></div>
-                    <div><span>Track</span><b>182.64°</b></div>
+                    <div><span>Speed</span><b>430.0 kt</b></div>
+                    <div><span>Track</span><b>182.99°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>25.12.2026 11:59 UTC</b></div>
+                    <div><span>Last seen</span><b>25.12.2026 12:02 UTC</b></div>
                 </div>
             </div>
 
@@ -507,30 +531,6 @@ footer {
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZH" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">Unknown</div>
-                    <div class="meta">ICAO 461FA5 · REG OH-LZP · TYPE A321</div>
-                </div>
-                <div class="alt-badge unknown">-</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>- kt</b></div>
-                    <div><span>Track</span><b>-°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>25.12.2026 05:36 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZP" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -983,7 +983,7 @@ CAS 264,LAT N 61.923,LON E 26.568,ALT 36001,FOB 47200,UTC 110731,PD ----.--,WD 3
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "780C5B", "flight": "CAO1039", "lat": 61.52, "lon": 26.58, "alt": 32000, "speed": "-", "last_seen": "25.12.2026 11:59 UTC"}, {"hex": "781581", "flight": "CES219", "lat": 61.176636, "lon": 25.382244, "alt": 38000, "speed": 497.9, "last_seen": "25.12.2026 02:38 UTC"}];
+const aircraft = [{"hex": "780C5B", "flight": "CAO1039", "lat": 61.52, "lon": 26.58, "alt": 32000, "speed": "-", "last_seen": "25.12.2026 12:04 UTC"}, {"hex": "781581", "flight": "CES219", "lat": 61.176636, "lon": 25.382244, "alt": 38000, "speed": 497.9, "last_seen": "25.12.2026 02:38 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
