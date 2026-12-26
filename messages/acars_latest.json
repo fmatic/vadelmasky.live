@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "26.12.2026 05:05 UTC",
-      "source": "ACARS",
-      "flight": "CA3157",
-      "tail": "B-6091",
-      "freq": 131.825,
-      "level": -38.7,
-      "label": "_d",
-      "msgno": "S60A",
-      "text": "No text"
-    },
-    {
       "time": "26.12.2026 05:06 UTC",
       "source": "ACARS",
       "flight": "CA3157",
@@ -329,6 +318,17 @@
       "label": "_d",
       "msgno": "S26A",
       "text": "No text"
+    },
+    {
+      "time": "26.12.2026 15:31 UTC",
+      "source": "ACARS",
+      "flight": "MU0289",
+      "tail": "B-5903",
+      "freq": 131.825,
+      "level": -44.1,
+      "label": "11",
+      "msgno": "M82A",
+      "text": "POS\r\nCAS 262,LAT N 62.586,LON E 28.019,ALT 36002,FOB 39480,UTC 153120,PD ----.--,WD 289,WS   99,TAT - 37"
     }
   ]
 }
