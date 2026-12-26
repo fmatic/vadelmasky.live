@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "25.12.2026 11:47 UTC",
-      "source": "ACARS",
-      "flight": "CA1039",
-      "tail": "B-2091",
-      "freq": 131.825,
-      "level": -42.8,
-      "label": "10",
-      "msgno": "M82A",
-      "text": "POS251151, N 6152,E 2658,817,296,33412,  68,32005, 252,-208,-502,7"
-    },
-    {
-      "time": "25.12.2026 11:51 UTC",
-      "source": "ACARS",
-      "flight": "CA1039",
-      "tail": "B-2091",
-      "freq": 131.825,
-      "level": -44.7,
-      "label": "_d",
-      "msgno": "S57A",
-      "text": "No text"
-    },
-    {
-      "time": "25.12.2026 11:51 UTC",
-      "source": "ACARS",
-      "flight": "CA1039",
-      "tail": "B-2091",
-      "freq": 131.825,
-      "level": -42.2,
-      "label": "H1",
-      "msgno": "C76D",
-      "text": "453302 A\r\nDB MULTI-MODE RECEIVER (RIGHT)\r\nEOR\r\n"
-    },
-    {
-      "time": "25.12.2026 18:17 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -35.0,
-      "label": "_d",
-      "msgno": "S07A",
-      "text": "No text"
-    },
-    {
       "time": "25.12.2026 18:18 UTC",
       "source": "ACARS",
       "flight": "MU0230",
@@ -328,6 +284,50 @@
       "level": -47.4,
       "label": "Q0",
       "msgno": "S40A",
+      "text": "No text"
+    },
+    {
+      "time": "26.12.2026 06:00 UTC",
+      "source": "ACARS",
+      "flight": "N70481",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -43.0,
+      "label": "B9",
+      "msgno": "L08A",
+      "text": "/EFKS.TI2/024EFKSA2D99"
+    },
+    {
+      "time": "26.12.2026 06:00 UTC",
+      "source": "ACARS",
+      "flight": "N70481",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -45.5,
+      "label": "5U",
+      "msgno": "M11A",
+      "text": "  01 WXRQ   0481/26 EFHK/EFKS .OH-ATE\r\n/TYP 1/STA EFKU/STA EFOU/STA EFRO"
+    },
+    {
+      "time": "26.12.2026 06:00 UTC",
+      "source": "ACARS",
+      "flight": "N70481",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -40.8,
+      "label": "_d",
+      "msgno": "S43A",
+      "text": "No text"
+    },
+    {
+      "time": "26.12.2026 06:00 UTC",
+      "source": "ACARS",
+      "flight": "N70481",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -43.8,
+      "label": "_d",
+      "msgno": "S44A",
       "text": "No text"
     }
   ]
