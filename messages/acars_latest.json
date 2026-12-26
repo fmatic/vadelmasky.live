@@ -6,39 +6,6 @@
       "flight": "N7075K",
       "tail": "OH-ATE",
       "freq": 131.825,
-      "level": -32.4,
-      "label": "Q0",
-      "msgno": "M56A",
-      "text": "No text"
-    },
-    {
-      "time": "26.12.2026 17:10 UTC",
-      "source": "ACARS",
-      "flight": "N7075K",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -31.5,
-      "label": "SA",
-      "msgno": "S55A",
-      "text": "0EV171016V"
-    },
-    {
-      "time": "26.12.2026 17:10 UTC",
-      "source": "ACARS",
-      "flight": "N7075K",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -31.3,
-      "label": "80",
-      "msgno": "M57A",
-      "text": "3701 INRANG 075K/26 EFKS/EFHK .OH-ATE\r\n/ETA 1734/ERT     "
-    },
-    {
-      "time": "26.12.2026 17:10 UTC",
-      "source": "ACARS",
-      "flight": "N7075K",
-      "tail": "OH-ATE",
-      "freq": 131.825,
       "level": -30.2,
       "label": "B9",
       "msgno": "L41A",
@@ -329,6 +296,39 @@
       "label": "11",
       "msgno": "M91A",
       "text": "POS\r\nCAS 270,LAT N 61.073,LON E 25.621,ALT 34998,FOB 118720,UTC 204015,PD ----.--,WD 274,WS   69,TAT - 33"
+    },
+    {
+      "time": "26.12.2026 20:45 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-8231",
+      "freq": 131.725,
+      "level": -36.8,
+      "label": "SA",
+      "msgno": "S26A",
+      "text": "0LS204533V"
+    },
+    {
+      "time": "26.12.2026 20:45 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-8231",
+      "freq": 131.725,
+      "level": -35.2,
+      "label": "H1",
+      "msgno": "C55A",
+      "text": ".1/WRN/WN2612262045  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "26.12.2026 20:46 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-8231",
+      "freq": 131.725,
+      "level": -36.0,
+      "label": "H1",
+      "msgno": "C56A",
+      "text": ".1/FLR/FR2612262045  34361606MMR1   1,IR3,MMR2,IR2,IR1,AFS,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
     }
   ]
 }
