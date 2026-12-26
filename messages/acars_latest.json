@@ -6,17 +6,6 @@
       "flight": "N70365",
       "tail": "OH-ATN",
       "freq": 131.825,
-      "level": -42.8,
-      "label": "_d",
-      "msgno": "S33A",
-      "text": "No text"
-    },
-    {
-      "time": "26.12.2026 11:55 UTC",
-      "source": "ACARS",
-      "flight": "N70365",
-      "tail": "OH-ATN",
-      "freq": 131.825,
       "level": -44.1,
       "label": "_d",
       "msgno": "S34A",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "C22A",
       "text": ".1/FLR/FR2612261938  34361606MMR1   1,IR1,IR3,IR2,AFS,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
+    },
+    {
+      "time": "26.12.2026 19:41 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-5903",
+      "freq": 131.825,
+      "level": -41.1,
+      "label": "H1",
+      "msgno": "C23A",
+      "text": ".1/WRN/WN2612261941  345801006NAV GPS 2 FAULT"
     }
   ]
 }
