@@ -237,12 +237,12 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">6</div>
+        <div class="value">7</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
     <div class="card">
-        <div class="value">0</div>
+        <div class="value">1</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">26.12.2026 03:39 UTC</div>
+        <div class="value">26.12.2026 03:44 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,30 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">CES215</div>
+                    <div class="meta">ICAO 780D22 · REG B-5961 · TYPE A332</div>
+                </div>
+                <div class="alt-badge high">38000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>418.0 kt</b></div>
+                    <div><span>Track</span><b>245.92°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>26.12.2026 03:44 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-5961" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -421,6 +445,25 @@ footer {
 <section>
     <h2>Latest ACARS messages</h2>
     <div class="acars-grid">
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">MU0215</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-5961 · 131.725 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">26.12.2026 03:41 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label 11 · Msg M60A · Level -42.1 dB
+            </div>
+
+            <div class="acars-text">POS
+CAS 259,LAT N 62.336,LON E 26.822,ALT 37987,FOB 58600,UTC 034158,PD ----.--,WD 293,WS   56,TAT - 30</div>
+        </article>
         
         <article class="acars-card">
             <div class="acars-head">
@@ -621,24 +664,6 @@ EOR
             </div>
 
             <div class="acars-text">POS251151, N 6152,E 2658,817,296,33412,  68,32005, 252,-208,-502,7</div>
-        </article>
-        
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">CA1039</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-2091 · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">25.12.2026 11:44 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label H1 · Msg E24B · Level -43.0 dB
-            </div>
-
-            <div class="acars-text">LGB,R,0,,199,202,0,,,0.0,0.0,,,0.0,0.0,,,203,213,,,213,208,,,0.0,0.0,,,,0.0,0.0,,,200,210,,,207,200,,,0.0,0.0,,,0.0,0.0,,,202,203,,,207,198,,0.0,,0.0,,LOCKED,LOCKED,,,32,16,32,0,0,ANTISKID,25,DEC,26,11,48,54</div>
         </article>
         
     </div>
