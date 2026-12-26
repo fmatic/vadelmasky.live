@@ -237,7 +237,7 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">9</div>
+        <div class="value">10</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
@@ -247,7 +247,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">0</div>
+        <div class="value">1</div>
         <div class="label">With position</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">26.12.2026 05:09 UTC</div>
+        <div class="value">26.12.2026 05:14 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -274,10 +274,34 @@ footer {
         <article class="aircraft-card">
             <div class="aircraft-top">
                 <div>
+                    <div class="flight">CAO3157</div>
+                    <div class="meta">ICAO 780005 · REG B-6091 · TYPE A332</div>
+                </div>
+                <div class="alt-badge high">36000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>392.0 kt</b></div>
+                    <div><span>Track</span><b>244.34°</b></div>
+                    <div><span>Position</span><b>61.3970, 25.9520</b></div>
+                    <div><span>Last seen</span><b>26.12.2026 05:14 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/B-6091" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
                     <div class="flight">FIN2PC</div>
                     <div class="meta">ICAO 461FAA · REG OH-LZU · TYPE A321</div>
                 </div>
-                <div class="alt-badge high">31400 ft</div>
+                <div class="alt-badge high">31525 ft</div>
             </div>
 
             <div class="aircraft-body">
@@ -286,7 +310,7 @@ footer {
                     <div><span>Speed</span><b>388.0 kt</b></div>
                     <div><span>Track</span><b>6.86°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>26.12.2026 05:09 UTC</b></div>
+                    <div><span>Last seen</span><b>26.12.2026 05:10 UTC</b></div>
                 </div>
             </div>
 
@@ -502,6 +526,24 @@ footer {
                         ACARS · Tail B-6091 · 131.825 MHz
                     </div>
                 </div>
+                <div class="acars-meta">26.12.2026 05:13 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label 10 · Msg M58A · Level -31.1 dB
+            </div>
+
+            <div class="acars-text">POS260513,N 61.397,E 25.952,0605,390875,,,35989,34640</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
+                    <div class="acars-flight">CA3157</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-6091 · 131.825 MHz
+                    </div>
+                </div>
                 <div class="acars-meta">26.12.2026 05:07 UTC</div>
             </div>
 
@@ -692,30 +734,12 @@ footer {
             <div class="acars-text">0EV050433VS</div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">CA3157</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-6091 · 131.825 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">26.12.2026 05:04 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label SA · Msg S58A · Level -36.8 dB
-            </div>
-
-            <div class="acars-text">0EV050433VS</div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [];
+const aircraft = [{"hex": "780005", "flight": "CAO3157", "lat": 61.397, "lon": 25.952, "alt": 36000, "speed": 392.0, "last_seen": "26.12.2026 05:14 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
