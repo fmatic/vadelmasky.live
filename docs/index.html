@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">1</div>
+        <div class="value">2</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">26.12.2026 09:04 UTC</div>
+        <div class="value">26.12.2026 09:09 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -286,11 +286,35 @@ footer {
                     <div><span>Speed</span><b>270.7 kt</b></div>
                     <div><span>Track</span><b>194.55°</b></div>
                     <div><span>Position</span><b>61.6346, 25.8270</b></div>
-                    <div><span>Last seen</span><b>26.12.2026 09:04 UTC</b></div>
+                    <div><span>Last seen</span><b>26.12.2026 09:09 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATE" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN434</div>
+                    <div class="meta">ICAO 461FA9 · REG OH-LZT · TYPE A321</div>
+                </div>
+                <div class="alt-badge high">28175 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>366.0 kt</b></div>
+                    <div><span>Track</span><b>179.82°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>26.12.2026 09:09 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZT" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -363,30 +387,6 @@ footer {
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LXB" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">FIN434</div>
-                    <div class="meta">ICAO 461FA9 · REG OH-LZT · TYPE A321</div>
-                </div>
-                <div class="alt-badge mid">15425 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>366.0 kt</b></div>
-                    <div><span>Track</span><b>179.82°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>26.12.2026 07:30 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZT" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -932,7 +932,7 @@ footer {
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F2", "flight": "FIN482", "lat": 61.634628, "lon": 25.826994, "alt": 17000, "speed": 270.7, "last_seen": "26.12.2026 09:04 UTC"}, {"hex": "780005", "flight": "CAO3157", "lat": 61.397, "lon": 25.952, "alt": 36000, "speed": 392.0, "last_seen": "26.12.2026 05:50 UTC"}];
+const aircraft = [{"hex": "4601F2", "flight": "FIN482", "lat": 61.634628, "lon": 25.826994, "alt": 17000, "speed": 270.7, "last_seen": "26.12.2026 09:09 UTC"}, {"hex": "780005", "flight": "CAO3157", "lat": 61.397, "lon": 25.952, "alt": 36000, "speed": 392.0, "last_seen": "26.12.2026 05:50 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
