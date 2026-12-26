@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "26.12.2026 06:00 UTC",
-      "source": "ACARS",
-      "flight": "N70481",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -43.8,
-      "label": "_d",
-      "msgno": "S44A",
-      "text": "No text"
-    },
-    {
-      "time": "26.12.2026 11:50 UTC",
-      "source": "ACARS",
-      "flight": "N70365",
-      "tail": "OH-ATN",
-      "freq": 131.825,
-      "level": -39.3,
-      "label": "Q0",
-      "msgno": "S29A",
-      "text": "No text"
-    },
-    {
-      "time": "26.12.2026 11:50 UTC",
-      "source": "ACARS",
-      "flight": "N70365",
-      "tail": "OH-ATN",
-      "freq": 131.825,
-      "level": -39.4,
-      "label": "SA",
-      "msgno": "M36A",
-      "text": "0EV114927V"
-    },
-    {
       "time": "26.12.2026 11:51 UTC",
       "source": "ACARS",
       "flight": "N70365",
@@ -329,6 +296,39 @@
       "label": "SA",
       "msgno": "M83A",
       "text": "0EV192045V"
+    },
+    {
+      "time": "26.12.2026 19:31 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-5903",
+      "freq": 131.825,
+      "level": -34.5,
+      "label": "SA",
+      "msgno": "S12A",
+      "text": "0LS193130V"
+    },
+    {
+      "time": "26.12.2026 19:31 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-5903",
+      "freq": 131.825,
+      "level": -34.0,
+      "label": "11",
+      "msgno": "M15A",
+      "text": "POS\r\nCAS 274,LAT N 61.502,LON E 25.783,ALT 35005,FOB 117680,UTC 193137,PD ----.--,WD 282,WS   82,TAT - 32"
+    },
+    {
+      "time": "26.12.2026 19:32 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-5903",
+      "freq": 131.825,
+      "level": -36.3,
+      "label": "_d",
+      "msgno": "S15A",
+      "text": "No text"
     }
   ]
 }
