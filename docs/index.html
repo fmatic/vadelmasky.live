@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">3</div>
+        <div class="value">2</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">26.12.2026 13:59 UTC</div>
+        <div class="value">26.12.2026 14:04 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -286,7 +286,7 @@ footer {
                     <div><span>Speed</span><b>249.5 kt</b></div>
                     <div><span>Track</span><b>198.94°</b></div>
                     <div><span>Position</span><b>62.1450, 26.1024</b></div>
-                    <div><span>Last seen</span><b>26.12.2026 13:59 UTC</b></div>
+                    <div><span>Last seen</span><b>26.12.2026 14:04 UTC</b></div>
                 </div>
             </div>
 
@@ -298,10 +298,34 @@ footer {
         <article class="aircraft-card">
             <div class="aircraft-top">
                 <div>
+                    <div class="flight">FIN7002</div>
+                    <div class="meta">ICAO 461E15 · REG OH-LKF · TYPE E190</div>
+                </div>
+                <div class="alt-badge high">28000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>440.0 kt</b></div>
+                    <div><span>Track</span><b>191.25°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>26.12.2026 14:04 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LKF" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
                     <div class="flight">LEA162D</div>
                     <div class="meta">ICAO 399043 · REG F-HECD · TYPE FA7X</div>
                 </div>
-                <div class="alt-badge mid">24100 ft</div>
+                <div class="alt-badge mid">21700 ft</div>
             </div>
 
             <div class="aircraft-body">
@@ -310,35 +334,11 @@ footer {
                     <div><span>Speed</span><b>486.0 kt</b></div>
                     <div><span>Track</span><b>182.29°</b></div>
                     <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>26.12.2026 13:59 UTC</b></div>
+                    <div><span>Last seen</span><b>26.12.2026 14:01 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/F-HECD" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">Unknown</div>
-                    <div class="meta">ICAO 461E15 · REG OH-LKF · TYPE E190</div>
-                </div>
-                <div class="alt-badge unknown">-</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>- kt</b></div>
-                    <div><span>Track</span><b>-°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>26.12.2026 13:59 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LKF" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -1459,7 +1459,7 @@ footer {
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F6", "flight": "FIN9LG", "lat": 62.145003, "lon": 26.102354, "alt": 22000, "speed": 249.5, "last_seen": "26.12.2026 13:59 UTC"}, {"hex": "4601FB", "flight": "FIN6MR", "lat": 61.094879, "lon": 25.564695, "alt": 16000, "speed": 252.4, "last_seen": "26.12.2026 13:45 UTC"}, {"hex": "4601FF", "flight": "FIN7WD", "lat": 61.350822, "lon": 25.520732, "alt": 20000, "speed": 254.0, "last_seen": "26.12.2026 13:27 UTC"}, {"hex": "780092", "flight": "CAO1153", "lat": 61.129792, "lon": 24.854126, "alt": 36000, "speed": 392.7, "last_seen": "26.12.2026 13:21 UTC"}, {"hex": "4601F2", "flight": "FIN482", "lat": 61.634628, "lon": 25.826994, "alt": 17000, "speed": 270.7, "last_seen": "26.12.2026 09:14 UTC"}, {"hex": "780005", "flight": "CAO3157", "lat": 61.397, "lon": 25.952, "alt": 36000, "speed": 392.0, "last_seen": "26.12.2026 05:50 UTC"}];
+const aircraft = [{"hex": "4601F6", "flight": "FIN9LG", "lat": 62.145003, "lon": 26.102354, "alt": 22000, "speed": 249.5, "last_seen": "26.12.2026 14:04 UTC"}, {"hex": "4601FB", "flight": "FIN6MR", "lat": 61.094879, "lon": 25.564695, "alt": 16000, "speed": 252.4, "last_seen": "26.12.2026 13:45 UTC"}, {"hex": "4601FF", "flight": "FIN7WD", "lat": 61.350822, "lon": 25.520732, "alt": 20000, "speed": 254.0, "last_seen": "26.12.2026 13:27 UTC"}, {"hex": "780092", "flight": "CAO1153", "lat": 61.129792, "lon": 24.854126, "alt": 36000, "speed": 392.7, "last_seen": "26.12.2026 13:21 UTC"}, {"hex": "4601F2", "flight": "FIN482", "lat": 61.634628, "lon": 25.826994, "alt": 17000, "speed": 270.7, "last_seen": "26.12.2026 09:14 UTC"}, {"hex": "780005", "flight": "CAO3157", "lat": 61.397, "lon": 25.952, "alt": 36000, "speed": 392.0, "last_seen": "26.12.2026 05:50 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
