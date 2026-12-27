@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "26.12.2026 21:53 UTC",
-      "source": "ACARS",
-      "flight": "CA1154",
-      "tail": "B-6090",
-      "freq": 131.825,
-      "level": -45.3,
-      "label": "H1",
-      "msgno": "C49A",
-      "text": ".1/FLR/FR2612262152  34363106ATC2   1,ATC1,,,,,,MMR1X2(40RT1X2)/ATC2(1SH2),HARD"
-    },
-    {
-      "time": "26.12.2026 22:04 UTC",
-      "source": "ACARS",
-      "flight": "CA1154",
-      "tail": "B-6090",
-      "freq": 131.825,
-      "level": -45.1,
-      "label": "Q0",
-      "msgno": "S30A",
-      "text": "No text"
-    },
-    {
       "time": "27.12.2026 04:10 UTC",
       "source": "ACARS",
       "flight": "HO1659",
@@ -329,6 +307,28 @@
       "label": "5V",
       "msgno": "S62A",
       "text": "No text"
+    },
+    {
+      "time": "27.12.2026 11:35 UTC",
+      "source": "ACARS",
+      "flight": "MU0229",
+      "tail": "B-5961",
+      "freq": 131.725,
+      "level": -35.8,
+      "label": "11",
+      "msgno": "M52A",
+      "text": "POS\r\nCAS 259,LAT N 61.642,LON E 25.626,ALT 37999,FOB 51920,UTC 113552,PD ----.--,WD 223,WS   85,TAT - 36"
+    },
+    {
+      "time": "27.12.2026 11:38 UTC",
+      "source": "ACARS",
+      "flight": "MU0229",
+      "tail": "B-5961",
+      "freq": 131.725,
+      "level": -46.8,
+      "label": "SA",
+      "msgno": "S77A",
+      "text": "0LS113824VH"
     }
   ]
 }
