@@ -1,94 +1,6 @@
 {
   "messages": [
     {
-      "time": "27.12.2026 12:33 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -40.9,
-      "label": "5V",
-      "msgno": "S92A",
-      "text": "No text"
-    },
-    {
-      "time": "27.12.2026 12:34 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -41.1,
-      "label": "Q0",
-      "msgno": "S95A",
-      "text": "No text"
-    },
-    {
-      "time": "27.12.2026 12:34 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -41.6,
-      "label": "SA",
-      "msgno": "S96A",
-      "text": "0EV123440VS/"
-    },
-    {
-      "time": "27.12.2026 12:35 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -35.1,
-      "label": "H1",
-      "msgno": "D38A",
-      "text": "<330>KEG\r\n9  B-226NDKH1660   CL  29271226103659EBBRZSPD  1594 26\r\n 26074 -52 -298 65 641DKH48ACMF1007\r\nCL103659 -52  3587   84  103  103   00\r\nER123501-319  2166   92   93   93   00\r\nCLS1N3S2N4  216   47   "
-    },
-    {
-      "time": "27.12.2026 12:35 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -34.7,
-      "label": "H1",
-      "msgno": "D38B",
-      "text": "85   54\r\nERS1N3S2N4  210   52    0    0\r\nCL   0 00   71F4499 18   80F\r\nER   0 00   30F3417 18   46F\r\nCL    1    1    2    2    9    9-9999-9999\r\nER  -12  -12  -11  -11  -10   -9-9999-9999\r\nCL  78  82\r\nER  5"
-    },
-    {
-      "time": "27.12.2026 12:35 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -33.1,
-      "label": "H1",
-      "msgno": "D38C",
-      "text": "8  68\r\nCL 6 24572301  172   26  198    0   90   17\r\nER 6 22594 95  102   18  155    0   90   -2\r\nCL 6 24576262  136   20  159    0   90    0\r\nER10 1   0 66   46   42   69    0    0    7\r\nCL10 1   0 74   74 "
-    },
-    {
-      "time": "27.12.2026 12:35 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -32.5,
-      "label": "H1",
-      "msgno": "D38D",
-      "text": "  72   79    0    0   27\r\nER10 1   0 74   52   47   68    0    0   11\r\nCL10 1   0 74   70   69    0   71    0   23\r\nER10 1   0 66   63   62    0   63    0   27\r\nCL-1   22   29   23    0 0)\r\nER-1   36   25  "
-    },
-    {
-      "time": "27.12.2026 12:35 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.725,
-      "level": -46.8,
-      "label": "H1",
-      "msgno": "D38D",
-      "text": "  72   79    0    0   27\r\nER10 1   0 74   52   47   68    0    0   11\r\nCL10 1   0 74   70   69    0   71    0   23\r\nER10 1   0 66   63   62    0   63    0   27\r\nCL-1   22   29   23    0 0)\r\nER-1   36   25  "
-    },
-    {
       "time": "27.12.2026 12:35 UTC",
       "source": "ACARS",
       "flight": "HO1660",
@@ -326,6 +238,94 @@
       "tail": "RA73315",
       "freq": 131.725,
       "level": -43.0,
+      "label": "H1",
+      "msgno": "F34A",
+      "text": "PRG/FNNWS1289/DTURAS,,280,072831,29CD7E"
+    },
+    {
+      "time": "27.12.2026 15:35 UTC",
+      "source": "ACARS",
+      "flight": "N42104",
+      "tail": "RA73315",
+      "freq": 131.725,
+      "level": -43.4,
+      "label": "Q0",
+      "msgno": "S49A",
+      "text": "No text"
+    },
+    {
+      "time": "27.12.2026 15:35 UTC",
+      "source": "ACARS",
+      "flight": "N41289",
+      "tail": "RA73315",
+      "freq": 131.725,
+      "level": -44.7,
+      "label": "H1",
+      "msgno": "F34A",
+      "text": "PRG/FNNWS1289/DTURAS,,280,072831,29CD7E"
+    },
+    {
+      "time": "27.12.2026 15:36 UTC",
+      "source": "ACARS",
+      "flight": "N41289",
+      "tail": "RA73315",
+      "freq": 131.725,
+      "level": -45.3,
+      "label": "H1",
+      "msgno": "F34A",
+      "text": "PRG/FNNWS1289/DTURAS,,280,072831,29CD7E"
+    },
+    {
+      "time": "27.12.2026 15:36 UTC",
+      "source": "ACARS",
+      "flight": "N41289",
+      "tail": "RA73315",
+      "freq": 131.725,
+      "level": -45.5,
+      "label": "H1",
+      "msgno": "F34A",
+      "text": "PRG/FNNWS1289/DTURAS,,280,072831,29CD7E"
+    },
+    {
+      "time": "27.12.2026 15:36 UTC",
+      "source": "ACARS",
+      "flight": "N41289",
+      "tail": "RA73315",
+      "freq": 131.725,
+      "level": -46.1,
+      "label": "H1",
+      "msgno": "F34A",
+      "text": "PRG/FNNWS1289/DTURAS,,280,072831,29CD7E"
+    },
+    {
+      "time": "27.12.2026 15:37 UTC",
+      "source": "ACARS",
+      "flight": "N42104",
+      "tail": "RA73315",
+      "freq": 131.725,
+      "level": -43.6,
+      "label": "Q0",
+      "msgno": "S53A",
+      "text": "No text"
+    },
+    {
+      "time": "27.12.2026 15:37 UTC",
+      "source": "ACARS",
+      "flight": "N41289",
+      "tail": "RA73315",
+      "freq": 131.725,
+      "level": -44.3,
+      "label": "H1",
+      "msgno": "F34A",
+      "text": "PRG/FNNWS1289/DTURAS,,280,072831,29CD7E"
+    },
+    {
+      "time": "27.12.2026 15:38 UTC",
+      "source": "ACARS",
+      "flight": "N41289",
+      "tail": "RA73315",
+      "freq": 131.725,
+      "level": -42.4,
       "label": "H1",
       "msgno": "F34A",
       "text": "PRG/FNNWS1289/DTURAS,,280,072831,29CD7E"
