@@ -6,17 +6,6 @@
       "flight": "HO1660",
       "tail": "B-226N",
       "freq": 131.825,
-      "level": -33.5,
-      "label": "H1",
-      "msgno": "D38F",
-      "text": "    0XXX\r\nER-1-9999-9999-9999    0XXX\r\nCL-1-9999-9999-9999    0XXX\r\nER-1-9999-9999-9999    0XXX\r\nCL-1    0    0    0    0XXX\r\nER-1    0    0    0    0XXX\r\nCL-1-9999-9999-9999    0XXX\r\nER-1-9999-9999-9999   "
-    },
-    {
-      "time": "27.12.2026 12:36 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
       "level": -32.8,
       "label": "5V",
       "msgno": "S97A",
@@ -329,6 +318,17 @@
       "label": "44",
       "msgno": "M92A",
       "text": "00POS02,N62403E025245,370,EFIV,EPRZ,1227,1657,1923,003.4"
+    },
+    {
+      "time": "27.12.2026 18:24 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5961",
+      "freq": 131.725,
+      "level": -38.4,
+      "label": "11",
+      "msgno": "M85A",
+      "text": "POS\r\nCAS 274,LAT N 61.304,LON E 25.902,ALT 35009,FOB 117680,UTC 182418,PD ----.--,WD 203,WS  101,TAT - 31"
     }
   ]
 }
