@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "28.12.2026 06:45 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -28.8,
-      "label": "SA",
-      "msgno": "S36A",
-      "text": "0EV064002V/"
-    },
-    {
       "time": "28.12.2026 06:46 UTC",
       "source": "ACARS",
       "flight": "GR0000",
@@ -329,6 +318,17 @@
       "label": "SA",
       "msgno": "S67A",
       "text": "0LS203425VH"
+    },
+    {
+      "time": "28.12.2026 20:39 UTC",
+      "source": "ACARS",
+      "flight": "MU0708",
+      "tail": "B-5968",
+      "freq": 131.825,
+      "level": -33.8,
+      "label": "H1",
+      "msgno": "C26A",
+      "text": ".1/WRN/WN2612282039  345801006NAV GPS 2 FAULT"
     }
   ]
 }
