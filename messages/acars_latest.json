@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "27.12.2026 18:25 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5961",
-      "freq": 131.725,
-      "level": -35.2,
-      "label": "_d",
-      "msgno": "S48A",
-      "text": "No text"
-    },
-    {
-      "time": "27.12.2026 18:27 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5961",
-      "freq": 131.725,
-      "level": -38.3,
-      "label": "80",
-      "msgno": "M86A",
-      "text": "TXT\r\n  COPY,,,,,,,"
-    },
-    {
       "time": "27.12.2026 18:27 UTC",
       "source": "ACARS",
       "flight": "MU0230",
@@ -329,6 +307,28 @@
       "label": "H1",
       "msgno": "C20A",
       "text": ".1/WRN/WN2612281914  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "28.12.2026 19:15 UTC",
+      "source": "ACARS",
+      "flight": "CA3160",
+      "tail": "B-6091",
+      "freq": 131.825,
+      "level": -30.7,
+      "label": "H1",
+      "msgno": "C21A",
+      "text": ".1/FLR/FR2612281914  34361606MMR1   1,,,,,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
+    },
+    {
+      "time": "28.12.2026 19:15 UTC",
+      "source": "ACARS",
+      "flight": "CA3160",
+      "tail": "B-6091",
+      "freq": 131.825,
+      "level": -30.7,
+      "label": "H1",
+      "msgno": "C21A",
+      "text": ".1/FLR/FR2612281914  34361606MMR1   1,,,,,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
     }
   ]
 }
