@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "28.12.2026 06:46 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -28.9,
-      "label": "5V",
-      "msgno": "S41A",
-      "text": "No text"
-    },
-    {
       "time": "28.12.2026 06:53 UTC",
       "source": "ACARS",
       "flight": "GR0000",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "C29A",
       "text": ".1/FLR/FR2612282042  34361606MMR1   1,IR1,IR3,IR2,AFS,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
+    },
+    {
+      "time": "28.12.2026 21:49 UTC",
+      "source": "ACARS",
+      "flight": "CA1154",
+      "tail": "B-6113",
+      "freq": 131.725,
+      "level": -43.6,
+      "label": "H1",
+      "msgno": "C29A",
+      "text": ".1/FLR/FR2612282148  34361606MMR2   1,,,,,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
     }
   ]
 }
