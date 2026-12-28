@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "27.12.2026 16:57 UTC",
-      "source": "ACARS",
-      "flight": "ZD0000",
-      "tail": "SPVIK",
-      "freq": 131.725,
-      "level": -42.5,
-      "label": "44",
-      "msgno": "M92A",
-      "text": "00POS02,N62403E025245,370,EFIV,EPRZ,1227,1657,1923,003.4"
-    },
-    {
       "time": "27.12.2026 18:24 UTC",
       "source": "ACARS",
       "flight": "MU0230",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "C33A",
       "text": ".1/FLR/FR2612281828  34361606MMR1   1,IR1,IR3,IR2,AFS,MMR2,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
+    },
+    {
+      "time": "28.12.2026 18:30 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-5903",
+      "freq": 131.825,
+      "level": -38.8,
+      "label": "H1",
+      "msgno": "C34A",
+      "text": ".1/FLR/FR2612281829  34363106IR3    1,IR2,,,,,,MMR2-GPSSU2(40RT2-1SN2),HARD"
     }
   ]
 }
