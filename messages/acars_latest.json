@@ -1,61 +1,6 @@
 {
   "messages": [
     {
-      "time": "27.12.2026 18:32 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5961",
-      "freq": 131.725,
-      "level": -37.4,
-      "label": "H1",
-      "msgno": "C45A",
-      "text": ".1/WRN/WN2612271832  345800506NAV GPS 1 FAULT"
-    },
-    {
-      "time": "27.12.2026 18:32 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5961",
-      "freq": 131.725,
-      "level": -39.1,
-      "label": "H1",
-      "msgno": "C46A",
-      "text": ".1/WRN/WN2612271832  345801006NAV GPS 2 FAULT"
-    },
-    {
-      "time": "27.12.2026 18:33 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-5961",
-      "freq": 131.725,
-      "level": -42.2,
-      "label": "H1",
-      "msgno": "C47A",
-      "text": ".1/FLR/FR2612271832  34361606MMR1   1,IR3,IR2,IR1,MMR2,AFS,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
-    },
-    {
-      "time": "28.12.2026 06:45 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -31.3,
-      "label": "Q0",
-      "msgno": "S38A",
-      "text": "No text"
-    },
-    {
-      "time": "28.12.2026 06:45 UTC",
-      "source": "ACARS",
-      "flight": "GR0000",
-      "tail": "OHTFE",
-      "freq": 131.725,
-      "level": -29.3,
-      "label": "Q0",
-      "msgno": "S38A",
-      "text": "No text"
-    },
-    {
       "time": "28.12.2026 06:45 UTC",
       "source": "ACARS",
       "flight": "GR0000",
@@ -329,6 +274,61 @@
       "label": "SA",
       "msgno": "S02A",
       "text": "0LS194915V"
+    },
+    {
+      "time": "28.12.2026 19:55 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-6538",
+      "freq": 131.725,
+      "level": -31.5,
+      "label": "11",
+      "msgno": "M17A",
+      "text": "POS\r\nCAS 258,LAT N 61.805,LON E 27.007,ALT 36998,FOB 116160,UTC 195519,PD ----.--,WD 225,WS   29,TAT - 25"
+    },
+    {
+      "time": "28.12.2026 19:56 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-6538",
+      "freq": 131.725,
+      "level": -33.2,
+      "label": "SA",
+      "msgno": "S06A",
+      "text": "0LS195607V"
+    },
+    {
+      "time": "28.12.2026 19:58 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-6538",
+      "freq": 131.725,
+      "level": -36.3,
+      "label": "H1",
+      "msgno": "C98A",
+      "text": ".1/WRN/WN2612281958  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "28.12.2026 19:58 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-6538",
+      "freq": 131.725,
+      "level": -40.0,
+      "label": "H1",
+      "msgno": "C99A",
+      "text": ".1/WRN/WN2612281958  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "28.12.2026 19:59 UTC",
+      "source": "ACARS",
+      "flight": "MU0290",
+      "tail": "B-6538",
+      "freq": 131.725,
+      "level": -42.6,
+      "label": "H1",
+      "msgno": "C01A",
+      "text": ".1/FLR/FR2612281958  34361606MMR2   1,IR2,IR1,IR3,AFS,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
     }
   ]
 }
