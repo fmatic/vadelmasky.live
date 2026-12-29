@@ -1,94 +1,6 @@
 {
   "messages": [
     {
-      "time": "28.12.2026 20:41 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -36.0,
-      "label": "SA",
-      "msgno": "S71A",
-      "text": "0LS204118VH"
-    },
-    {
-      "time": "28.12.2026 20:42 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -36.9,
-      "label": "H1",
-      "msgno": "C28A",
-      "text": ".1/WRN/WN2612282042  345800506NAV GPS 1 FAULT"
-    },
-    {
-      "time": "28.12.2026 20:43 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -39.4,
-      "label": "11",
-      "msgno": "M64A",
-      "text": "POS\r\nCAS 275,LAT N 61.711,LON E 27.737,ALT 34990,FOB 116520,UTC 204323,PD ----.--,WD 248,WS   22,TAT - 23"
-    },
-    {
-      "time": "28.12.2026 20:43 UTC",
-      "source": "ACARS",
-      "flight": "MU0708",
-      "tail": "B-5968",
-      "freq": 131.825,
-      "level": -37.4,
-      "label": "H1",
-      "msgno": "C29A",
-      "text": ".1/FLR/FR2612282042  34361606MMR1   1,IR1,IR3,IR2,AFS,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
-    },
-    {
-      "time": "28.12.2026 21:49 UTC",
-      "source": "ACARS",
-      "flight": "CA1154",
-      "tail": "B-6113",
-      "freq": 131.725,
-      "level": -43.6,
-      "label": "H1",
-      "msgno": "C29A",
-      "text": ".1/FLR/FR2612282148  34361606MMR2   1,,,,,,,GPS ANTENNA2(43RT2)/    COAX CABLE/MMR2(40RT2),HARD"
-    },
-    {
-      "time": "29.12.2026 03:54 UTC",
-      "source": "ACARS",
-      "flight": "MU0215",
-      "tail": "B-5921",
-      "freq": 131.725,
-      "level": -27.4,
-      "label": "B9",
-      "msgno": "J19A",
-      "text": "/EGLL.TI2/000EGLLAABB2"
-    },
-    {
-      "time": "29.12.2026 03:54 UTC",
-      "source": "ACARS",
-      "flight": "MU0215",
-      "tail": "B-5921",
-      "freq": 131.725,
-      "level": -29.2,
-      "label": "_d",
-      "msgno": "S82A",
-      "text": "No text"
-    },
-    {
-      "time": "29.12.2026 03:54 UTC",
-      "source": "ACARS",
-      "flight": "MU0215",
-      "tail": "B-5921",
-      "freq": 131.725,
-      "level": -33.3,
-      "label": "_d",
-      "msgno": "S83A",
-      "text": "No text"
-    },
-    {
       "time": "29.12.2026 08:02 UTC",
       "source": "ACARS",
       "flight": "GR0000",
@@ -328,6 +240,94 @@
       "level": -48.1,
       "label": "Q0",
       "msgno": "M24A",
+      "text": "No text"
+    },
+    {
+      "time": "29.12.2026 12:45 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATL",
+      "freq": 131.725,
+      "level": -47.4,
+      "label": "_d",
+      "msgno": "S13A",
+      "text": "No text"
+    },
+    {
+      "time": "29.12.2026 12:45 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATL",
+      "freq": 131.825,
+      "level": -28.9,
+      "label": "_d",
+      "msgno": "S13A",
+      "text": "No text"
+    },
+    {
+      "time": "29.12.2026 12:45 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATL",
+      "freq": 131.725,
+      "level": -50.3,
+      "label": "_d",
+      "msgno": "S14A",
+      "text": "No text"
+    },
+    {
+      "time": "29.12.2026 12:45 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATL",
+      "freq": 131.825,
+      "level": -30.9,
+      "label": "_d",
+      "msgno": "S14A",
+      "text": "No text"
+    },
+    {
+      "time": "29.12.2026 12:45 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATL",
+      "freq": 131.825,
+      "level": -30.6,
+      "label": "80",
+      "msgno": "M25A",
+      "text": "3M01 OPNORM 0366/29 EFKU/EFHK .OH-ATL"
+    },
+    {
+      "time": "29.12.2026 12:45 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATL",
+      "freq": 131.825,
+      "level": -30.8,
+      "label": "_d",
+      "msgno": "S15A",
+      "text": "No text"
+    },
+    {
+      "time": "29.12.2026 12:45 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATL",
+      "freq": 131.825,
+      "level": -29.4,
+      "label": "_d",
+      "msgno": "S16A",
+      "text": "No text"
+    },
+    {
+      "time": "29.12.2026 12:48 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATL",
+      "freq": 131.825,
+      "level": -28.0,
+      "label": "5V",
+      "msgno": "S17A",
       "text": "No text"
     }
   ]
