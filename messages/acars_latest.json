@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "30.12.2026 11:28 UTC",
-      "source": "ACARS",
-      "flight": "N70345",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -41.5,
-      "label": "SA",
-      "msgno": "S77A",
-      "text": "0EV112757V"
-    },
-    {
-      "time": "30.12.2026 11:28 UTC",
-      "source": "ACARS",
-      "flight": "N70345",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -43.4,
-      "label": "H1",
-      "msgno": "D09B",
-      "text": "L/F2062.6,082.0,094.5/F3062.6,081.9,093.1/G1NH,ITT,FF,IG/G2095.0,0680.0,304,0101/G3094.2,0639.1,292,0080/H1HPL,HPR,N.H,ACL,ACR/H21,1,1,0,0/I1WGT/I217.72/**.,EOT,...,/"
-    },
-    {
-      "time": "30.12.2026 11:30 UTC",
-      "source": "ACARS",
-      "flight": "N70345",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -45.8,
-      "label": "_d",
-      "msgno": "S78A",
-      "text": "No text"
-    },
-    {
       "time": "30.12.2026 11:30 UTC",
       "source": "ACARS",
       "flight": "N70345",
@@ -329,6 +296,39 @@
       "label": "H1",
       "msgno": "C19A",
       "text": ".1/WRN/WN2612302214  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "30.12.2026 22:15 UTC",
+      "source": "ACARS",
+      "flight": "CA3158",
+      "tail": "B-6115",
+      "freq": 131.825,
+      "level": -28.2,
+      "label": "H1",
+      "msgno": "C20A",
+      "text": ".1/WRN/WN2612302214  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "30.12.2026 22:15 UTC",
+      "source": "ACARS",
+      "flight": "CA3158",
+      "tail": "B-6115",
+      "freq": 131.825,
+      "level": -27.8,
+      "label": "H1",
+      "msgno": "C20A",
+      "text": ".1/WRN/WN2612302214  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "30.12.2026 22:15 UTC",
+      "source": "ACARS",
+      "flight": "CA3158",
+      "tail": "B-6115",
+      "freq": 131.825,
+      "level": -28.7,
+      "label": "H1",
+      "msgno": "C21A",
+      "text": ".1/FLR/FR2612302214  34361606MMR1   1,IR2,MMR2,IR3,IR1,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
     }
   ]
 }
