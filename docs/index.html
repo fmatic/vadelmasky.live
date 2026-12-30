@@ -242,12 +242,12 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">0</div>
+        <div class="value">2</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
     <div class="card">
-        <div class="value">2</div>
+        <div class="value">3</div>
         <div class="label">With position</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">30.12.2026 08:34 UTC</div>
+        <div class="value">30.12.2026 08:39 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,54 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN482</div>
+                    <div class="meta">ICAO 4601F6 · REG OH-ATI · TYPE AT75</div>
+                </div>
+                <div class="alt-badge mid">20000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>268.2 kt</b></div>
+                    <div><span>Track</span><b>198.71°</b></div>
+                    <div><span>Position</span><b>62.2122, 26.1392</b></div>
+                    <div><span>Last seen</span><b>30.12.2026 08:39 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATI" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">BTI7702</div>
+                    <div class="meta">ICAO 502D0D · REG YL-AAQ · TYPE BCS3</div>
+                </div>
+                <div class="alt-badge high">35000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>420.1 kt</b></div>
+                    <div><span>Track</span><b>181.09°</b></div>
+                    <div><span>Position</span><b>61.8492, 25.3057</b></div>
+                    <div><span>Last seen</span><b>30.12.2026 08:39 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/YL-AAQ" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -363,54 +411,6 @@ footer {
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZS" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">BTI7701</div>
-                    <div class="meta">ICAO 502D0D · REG YL-AAQ · TYPE BCS3</div>
-                </div>
-                <div class="alt-badge high">34000 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>434.0 kt</b></div>
-                    <div><span>Track</span><b>358.07°</b></div>
-                    <div><span>Position</span><b>No position</b></div>
-                    <div><span>Last seen</span><b>30.12.2026 06:10 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/YL-AAQ" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">FIN481</div>
-                    <div class="meta">ICAO 4601F6 · REG OH-ATI · TYPE AT75</div>
-                </div>
-                <div class="alt-badge mid">18975 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>292.0 kt</b></div>
-                    <div><span>Track</span><b>17.13°</b></div>
-                    <div><span>Position</span><b>62.3833, 26.4836</b></div>
-                    <div><span>Last seen</span><b>30.12.2026 06:01 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATI" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -907,7 +907,7 @@ footer {
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "461FA8", "flight": "FIN434", "lat": 61.140793, "lon": 25.273655, "alt": 16825, "speed": 326.1, "last_seen": "30.12.2026 07:56 UTC"}, {"hex": "4601F6", "flight": "FIN481", "lat": 62.383255, "lon": 26.483561, "alt": 18975, "speed": 292.0, "last_seen": "30.12.2026 06:01 UTC"}];
+const aircraft = [{"hex": "4601F6", "flight": "FIN482", "lat": 62.212234, "lon": 26.139221, "alt": 20000, "speed": 268.2, "last_seen": "30.12.2026 08:39 UTC"}, {"hex": "502D0D", "flight": "BTI7702", "lat": 61.849228, "lon": 25.305732, "alt": 35000, "speed": 420.1, "last_seen": "30.12.2026 08:39 UTC"}, {"hex": "461FA8", "flight": "FIN434", "lat": 61.140793, "lon": 25.273655, "alt": 16825, "speed": 326.1, "last_seen": "30.12.2026 07:56 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
