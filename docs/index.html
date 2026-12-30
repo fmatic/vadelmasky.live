@@ -237,12 +237,12 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">18</div>
+        <div class="value">19</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
     <div class="card">
-        <div class="value">1</div>
+        <div class="value">2</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -257,12 +257,12 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">464.0 kt</div>
+        <div class="value">466.0 kt</div>
         <div class="label">Max speed</div>
     </div>
 
     <div class="card">
-        <div class="value">30.12.2026 09:24 UTC</div>
+        <div class="value">30.12.2026 09:29 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,30 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN3PX</div>
+                    <div class="meta">ICAO 461FA8 · REG OH-LZS · TYPE A321</div>
+                </div>
+                <div class="alt-badge mid">24850 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>466.0 kt</b></div>
+                    <div><span>Track</span><b>7.21°</b></div>
+                    <div><span>Position</span><b>61.1408, 25.2737</b></div>
+                    <div><span>Last seen</span><b>30.12.2026 09:29 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZS" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -283,14 +307,38 @@ footer {
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>293.8 kt</b></div>
-                    <div><span>Track</span><b>17.63°</b></div>
-                    <div><span>Position</span><b>62.0522, 26.1913</b></div>
-                    <div><span>Last seen</span><b>30.12.2026 09:24 UTC</b></div>
+                    <div><span>Speed</span><b>291.1 kt</b></div>
+                    <div><span>Track</span><b>16.57°</b></div>
+                    <div><span>Position</span><b>62.3729, 26.4030</b></div>
+                    <div><span>Last seen</span><b>30.12.2026 09:29 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATN" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">Unknown</div>
+                    <div class="meta">ICAO 4D20D9 · REG 9H-VCC · TYPE CL35</div>
+                </div>
+                <div class="alt-badge unknown">-</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>- kt</b></div>
+                    <div><span>Track</span><b>-°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>30.12.2026 09:26 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/9H-VCC" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -411,30 +459,6 @@ footer {
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZF" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">FIN434</div>
-                    <div class="meta">ICAO 461FA8 · REG OH-LZS · TYPE A321</div>
-                </div>
-                <div class="alt-badge mid">16825 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>326.1 kt</b></div>
-                    <div><span>Track</span><b>181.23°</b></div>
-                    <div><span>Position</span><b>61.1408, 25.2737</b></div>
-                    <div><span>Last seen</span><b>30.12.2026 07:56 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZS" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -931,7 +955,7 @@ footer {
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601FB", "flight": "FIN7DP", "lat": 62.0522, "lon": 26.191308, "alt": 16975, "speed": 293.8, "last_seen": "30.12.2026 09:24 UTC"}, {"hex": "4601F6", "flight": "FIN482", "lat": 60.948349, "lon": 25.185589, "alt": 17900, "speed": 254.7, "last_seen": "30.12.2026 09:12 UTC"}, {"hex": "502D0D", "flight": "BTI7702", "lat": 60.75621, "lon": 25.274048, "alt": 35000, "speed": 424.0, "last_seen": "30.12.2026 08:55 UTC"}, {"hex": "461FA8", "flight": "FIN434", "lat": 61.140793, "lon": 25.273655, "alt": 16825, "speed": 326.1, "last_seen": "30.12.2026 07:56 UTC"}];
+const aircraft = [{"hex": "461FA8", "flight": "FIN3PX", "lat": 61.140793, "lon": 25.273655, "alt": 24850, "speed": 466.0, "last_seen": "30.12.2026 09:29 UTC"}, {"hex": "4601FB", "flight": "FIN7DP", "lat": 62.372876, "lon": 26.402999, "alt": 16975, "speed": 291.1, "last_seen": "30.12.2026 09:29 UTC"}, {"hex": "4601F6", "flight": "FIN482", "lat": 60.948349, "lon": 25.185589, "alt": 17900, "speed": 254.7, "last_seen": "30.12.2026 09:12 UTC"}, {"hex": "502D0D", "flight": "BTI7702", "lat": 60.75621, "lon": 25.274048, "alt": 35000, "speed": 424.0, "last_seen": "30.12.2026 08:55 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
