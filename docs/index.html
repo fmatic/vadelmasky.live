@@ -242,7 +242,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">0</div>
+        <div class="value">1</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">30.12.2026 12:09 UTC</div>
+        <div class="value">30.12.2026 12:14 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -270,6 +270,30 @@ footer {
 <section>
     <h2>Latest aircraft</h2>
     <div class="aircraft-grid">
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">FIN7WD</div>
+                    <div class="meta">ICAO 4601FB · REG OH-ATN · TYPE AT75</div>
+                </div>
+                <div class="alt-badge mid">16000 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>275.0 kt</b></div>
+                    <div><span>Track</span><b>196.26°</b></div>
+                    <div><span>Position</span><b>62.3047, 26.2357</b></div>
+                    <div><span>Last seen</span><b>30.12.2026 12:14 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATN" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
         
         <article class="aircraft-card">
             <div class="aircraft-top">
@@ -555,30 +579,6 @@ footer {
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-LZS" target="_blank" rel="noopener">
-                Search aircraft photo
-            </a>
-        </article>
-        
-        <article class="aircraft-card">
-            <div class="aircraft-top">
-                <div>
-                    <div class="flight">FIN7DP</div>
-                    <div class="meta">ICAO 4601FB · REG OH-ATN · TYPE AT75</div>
-                </div>
-                <div class="alt-badge mid">16975 ft</div>
-            </div>
-
-            <div class="aircraft-body">
-                <div class="aircraft-silhouette">✈</div>
-                <div class="aircraft-data">
-                    <div><span>Speed</span><b>291.1 kt</b></div>
-                    <div><span>Track</span><b>16.57°</b></div>
-                    <div><span>Position</span><b>62.3729, 26.4030</b></div>
-                    <div><span>Last seen</span><b>30.12.2026 09:31 UTC</b></div>
-                </div>
-            </div>
-
-            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATN" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -953,6 +953,24 @@ footer {
         <article class="acars-card">
             <div class="acars-head">
                 <div>
+                    <div class="acars-flight">HO1660</div>
+                    <div class="acars-meta">
+                        ACARS · Tail B-226N · 131.825 MHz
+                    </div>
+                </div>
+                <div class="acars-meta">30.12.2026 12:13 UTC</div>
+            </div>
+
+            <div class="acars-meta">
+                Label 5V · Msg S43A · Level -48.0 dB
+            </div>
+
+            <div class="acars-text">No text</div>
+        </article>
+        
+        <article class="acars-card">
+            <div class="acars-head">
+                <div>
                     <div class="acars-flight">MU0229</div>
                     <div class="acars-meta">
                         ACARS · Tail B-6538 · 131.725 MHz
@@ -1150,31 +1168,12 @@ CAS 260,LAT N 61.576,LON E 25.409,ALT 37997,FOB 50840,UTC 113200,PD ----.--,WD 2
 CAS 258,LAT N 61.844,LON E 26.301,ALT 37992,FOB 51600,UTC 112759,PD ----.--,WD 247,WS   18,TAT - 23</div>
         </article>
         
-        <article class="acars-card">
-            <div class="acars-head">
-                <div>
-                    <div class="acars-flight">MU0229</div>
-                    <div class="acars-meta">
-                        ACARS · Tail B-6538 · 131.725 MHz
-                    </div>
-                </div>
-                <div class="acars-meta">30.12.2026 11:23 UTC</div>
-            </div>
-
-            <div class="acars-meta">
-                Label 11 · Msg M58A · Level -39.0 dB
-            </div>
-
-            <div class="acars-text">POS
-CAS 260,LAT N 62.103,LON E 27.196,ALT 38002,FOB 52440,UTC 112359,PD ----.--,WD 245,WS   29,TAT - 24</div>
-        </article>
-        
     </div>
 </section>
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F6", "flight": "FIN1KH", "lat": 61.599085, "lon": 25.294902, "alt": 16975, "speed": 282.0, "last_seen": "30.12.2026 12:00 UTC"}, {"hex": "4601FD", "flight": "FIN9LG", "lat": 62.301186, "lon": 26.219823, "alt": 16725, "speed": 261.5, "last_seen": "30.12.2026 12:00 UTC"}, {"hex": "461FA8", "flight": "FIN3PX", "lat": 61.140793, "lon": 25.273655, "alt": 31600, "speed": 466.0, "last_seen": "30.12.2026 09:36 UTC"}, {"hex": "4601FB", "flight": "FIN7DP", "lat": 62.372876, "lon": 26.402999, "alt": 16975, "speed": 291.1, "last_seen": "30.12.2026 09:31 UTC"}, {"hex": "502D0D", "flight": "BTI7702", "lat": 60.75621, "lon": 25.274048, "alt": 35000, "speed": 424.0, "last_seen": "30.12.2026 08:55 UTC"}];
+const aircraft = [{"hex": "4601FB", "flight": "FIN7WD", "lat": 62.304724, "lon": 26.235668, "alt": 16000, "speed": 275.0, "last_seen": "30.12.2026 12:14 UTC"}, {"hex": "4601F6", "flight": "FIN1KH", "lat": 61.599085, "lon": 25.294902, "alt": 16975, "speed": 282.0, "last_seen": "30.12.2026 12:00 UTC"}, {"hex": "4601FD", "flight": "FIN9LG", "lat": 62.301186, "lon": 26.219823, "alt": 16725, "speed": 261.5, "last_seen": "30.12.2026 12:00 UTC"}, {"hex": "461FA8", "flight": "FIN3PX", "lat": 61.140793, "lon": 25.273655, "alt": 31600, "speed": 466.0, "last_seen": "30.12.2026 09:36 UTC"}, {"hex": "502D0D", "flight": "BTI7702", "lat": 60.75621, "lon": 25.274048, "alt": 35000, "speed": 424.0, "last_seen": "30.12.2026 08:55 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
