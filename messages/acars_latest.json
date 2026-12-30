@@ -3,28 +3,6 @@
     {
       "time": "30.12.2026 11:28 UTC",
       "source": "ACARS",
-      "flight": "MU0229",
-      "tail": "B-6538",
-      "freq": 131.725,
-      "level": -33.1,
-      "label": "11",
-      "msgno": "M59A",
-      "text": "POS\r\nCAS 258,LAT N 61.844,LON E 26.301,ALT 37992,FOB 51600,UTC 112759,PD ----.--,WD 247,WS   18,TAT - 23"
-    },
-    {
-      "time": "30.12.2026 11:28 UTC",
-      "source": "ACARS",
-      "flight": "N70345",
-      "tail": "OH-ATE",
-      "freq": 131.825,
-      "level": -40.9,
-      "label": "Q0",
-      "msgno": "M19A",
-      "text": "No text"
-    },
-    {
-      "time": "30.12.2026 11:28 UTC",
-      "source": "ACARS",
       "flight": "N70345",
       "tail": "OH-ATE",
       "freq": 131.825,
@@ -329,6 +307,28 @@
       "label": "10",
       "msgno": "M81A",
       "text": "POS301443,N 62.054,E 28.298,2229,485250,,,34995,117960"
+    },
+    {
+      "time": "30.12.2026 18:14 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-6538",
+      "freq": 131.725,
+      "level": -29.2,
+      "label": "H1",
+      "msgno": "C21A",
+      "text": ".1/WRN/WN2612301814  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "30.12.2026 18:14 UTC",
+      "source": "ACARS",
+      "flight": "MU0230",
+      "tail": "B-6538",
+      "freq": 131.725,
+      "level": -31.0,
+      "label": "SA",
+      "msgno": "S69A",
+      "text": "0LS181458VH"
     }
   ]
 }
