@@ -6,17 +6,6 @@
       "flight": "N70345",
       "tail": "OH-ATE",
       "freq": 131.825,
-      "level": -40.4,
-      "label": "B9",
-      "msgno": "L15A",
-      "text": "/EFJO.TI2/024EFJOA5CB7"
-    },
-    {
-      "time": "30.12.2026 11:28 UTC",
-      "source": "ACARS",
-      "flight": "N70345",
-      "tail": "OH-ATE",
-      "freq": 131.825,
       "level": -41.5,
       "label": "SA",
       "msgno": "S77A",
@@ -329,6 +318,17 @@
       "label": "11",
       "msgno": "M17A",
       "text": "POS\r\nCAS 278,LAT N 61.853,LON E 27.776,ALT 34992,FOB 122200,UTC 181632,PD ----.--,WD 268,WS   32,TAT - 28"
+    },
+    {
+      "time": "30.12.2026 22:14 UTC",
+      "source": "ACARS",
+      "flight": "CA3158",
+      "tail": "B-6115",
+      "freq": 131.825,
+      "level": -29.8,
+      "label": "H1",
+      "msgno": "C19A",
+      "text": ".1/WRN/WN2612302214  345800506NAV GPS 1 FAULT"
     }
   ]
 }
