@@ -54,16 +54,16 @@
     },
     "7815a1": {
       "hex": "7815a1",
-      "flight": "CES709",
+      "flight": "CES710",
       "reg": "B-304N",
       "type": "A359",
-      "lat": null,
-      "lon": null,
-      "alt": 38000,
-      "speed": null,
-      "track": null,
+      "lat": 61.311439,
+      "lon": 25.967509,
+      "alt": 37000,
+      "speed": 504.2,
+      "track": 59.62,
       "seen_first": "2026-12-30T02:47:01.408231",
-      "last_seen": "2026-12-30T02:54:01.196683"
+      "last_seen": "2026-12-30T13:19:01.415527"
     },
     "782159": {
       "hex": "782159",
@@ -141,7 +141,7 @@
       "speed": null,
       "track": null,
       "seen_first": "2026-12-30T04:24:01.202683",
-      "last_seen": "2026-12-30T04:24:01.202683"
+      "last_seen": "2026-12-30T13:15:01.422640"
     },
     "461f36": {
       "hex": "461f36",
@@ -382,18 +382,31 @@
       "flight": "FIN5KR",
       "reg": "OH-LZR",
       "type": "A321",
-      "lat": null,
-      "lon": null,
-      "alt": 22025,
-      "speed": 408.0,
-      "track": 182.11,
+      "lat": 61.296387,
+      "lon": 25.29092,
+      "alt": 17650,
+      "speed": 342.2,
+      "track": 182.01,
       "seen_first": "2026-12-30T13:07:01.439103",
-      "last_seen": "2026-12-30T13:14:02.062068"
+      "last_seen": "2026-12-30T13:17:01.875676"
+    },
+    "461f69": {
+      "hex": "461f69",
+      "flight": "FIN2PD",
+      "reg": "OH-LXH",
+      "type": "A320",
+      "lat": 61.821605,
+      "lon": 25.311381,
+      "alt": 30975,
+      "speed": 409.1,
+      "track": 181.26,
+      "seen_first": "2026-12-30T13:16:01.581673",
+      "last_seen": "2026-12-30T13:19:01.415527"
     }
   },
   "summary": {
-    "total_unique_aircraft": 30,
-    "last_seen_live": 1,
-    "updated": "2026-12-30T13:14:02.062068"
+    "total_unique_aircraft": 31,
+    "last_seen_live": 2,
+    "updated": "2026-12-30T13:19:01.415527"
   }
 }
