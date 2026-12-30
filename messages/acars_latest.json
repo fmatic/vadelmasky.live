@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "30.12.2026 07:26 UTC",
-      "source": "ACARS",
-      "flight": "N42103",
-      "tail": "RA73315",
-      "freq": 131.725,
-      "level": -47.9,
-      "label": "Q0",
-      "msgno": "S97A",
-      "text": "No text"
-    },
-    {
-      "time": "30.12.2026 11:22 UTC",
-      "source": "ACARS",
-      "flight": "N42104",
-      "tail": "RA73315",
-      "freq": 131.725,
-      "level": -46.2,
-      "label": "Q0",
-      "msgno": "S67A",
-      "text": "No text"
-    },
-    {
       "time": "30.12.2026 11:22 UTC",
       "source": "ACARS",
       "flight": "N41289",
@@ -329,6 +307,28 @@
       "label": "SA",
       "msgno": "S66A",
       "text": "0EV122309VS/"
+    },
+    {
+      "time": "30.12.2026 14:39 UTC",
+      "source": "ACARS",
+      "flight": "CA3160",
+      "tail": "B-6113",
+      "freq": 131.725,
+      "level": -36.6,
+      "label": "H1",
+      "msgno": "C24A",
+      "text": ".1/WRN/WN2612301439  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "30.12.2026 14:39 UTC",
+      "source": "ACARS",
+      "flight": "CA3160",
+      "tail": "B-6113",
+      "freq": 131.725,
+      "level": -34.3,
+      "label": "H1",
+      "msgno": "C25A",
+      "text": ".1/WRN/WN2612301439  345800506NAV GPS 1 FAULT"
     }
   ]
 }
