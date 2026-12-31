@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "30.12.2026 12:15 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -42.5,
-      "label": "Q0",
-      "msgno": "S49A",
-      "text": "No text"
-    },
-    {
-      "time": "30.12.2026 12:15 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -40.2,
-      "label": "SA",
-      "msgno": "S50A",
-      "text": "0EV121538VS/"
-    },
-    {
       "time": "30.12.2026 12:16 UTC",
       "source": "ACARS",
       "flight": "HO1660",
@@ -328,6 +306,28 @@
       "level": -44.6,
       "label": "_d",
       "msgno": "S70A",
+      "text": "No text"
+    },
+    {
+      "time": "31.12.2026 12:30 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -43.6,
+      "label": "H1",
+      "msgno": "D15B",
+      "text": "L/F2078.3,081.9,096.1/F3078.4,082.0,094.5/G1NH,ITT,FF,IG/G2095.8,0682.2,379,0089/G3095.5,0650.9,369,0081/H1HPL,HPR,N.H,ACL,ACR/H21,1,1,0,0/I1WGT/I220.30/**.,EOT,...,/"
+    },
+    {
+      "time": "31.12.2026 12:32 UTC",
+      "source": "ACARS",
+      "flight": "N70366",
+      "tail": "OH-ATE",
+      "freq": 131.825,
+      "level": -42.0,
+      "label": "5V",
+      "msgno": "S72A",
       "text": "No text"
     }
   ]
