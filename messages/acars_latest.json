@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "30.12.2026 12:23 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -34.3,
-      "label": "SA",
-      "msgno": "S66A",
-      "text": "0EV122309VS/"
-    },
-    {
       "time": "30.12.2026 14:39 UTC",
       "source": "ACARS",
       "flight": "CA3160",
@@ -329,6 +318,17 @@
       "label": "_d",
       "msgno": "S11A",
       "text": "No text"
+    },
+    {
+      "time": "31.12.2026 18:29 UTC",
+      "source": "ACARS",
+      "flight": "CA3144",
+      "tail": "B-6117",
+      "freq": 131.825,
+      "level": -39.7,
+      "label": "10",
+      "msgno": "M93A",
+      "text": "POS311829,N 61.801,E 27.627,0216,511375,,,37002,111880"
     }
   ]
 }
