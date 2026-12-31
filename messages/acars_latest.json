@@ -1,28 +1,6 @@
 {
   "messages": [
     {
-      "time": "30.12.2026 12:18 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -32.7,
-      "label": "5V",
-      "msgno": "S55A",
-      "text": "No text"
-    },
-    {
-      "time": "30.12.2026 12:19 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -33.1,
-      "label": "Q0",
-      "msgno": "S57A",
-      "text": "No text"
-    },
-    {
       "time": "30.12.2026 12:20 UTC",
       "source": "ACARS",
       "flight": "HO1660",
@@ -329,6 +307,28 @@
       "label": "H1",
       "msgno": "C42A",
       "text": ".1/FLR/FR2612311412  34361606MMR1   1,,,,,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
+    },
+    {
+      "time": "31.12.2026 15:02 UTC",
+      "source": "ACARS",
+      "flight": "MU0216",
+      "tail": "B-6543",
+      "freq": 131.725,
+      "level": -39.6,
+      "label": "11",
+      "msgno": "M71A",
+      "text": "POS\r\nCAS 263,LAT N 61.728,LON E 25.653,ALT 36989,FOB 118360,UTC 150250,PD ----.--,WD 226,WS   52,TAT - 35"
+    },
+    {
+      "time": "31.12.2026 15:04 UTC",
+      "source": "ACARS",
+      "flight": "MU0216",
+      "tail": "B-6543",
+      "freq": 131.725,
+      "level": -40.1,
+      "label": "SA",
+      "msgno": "S60A",
+      "text": "0LS150429V"
     }
   ]
 }
