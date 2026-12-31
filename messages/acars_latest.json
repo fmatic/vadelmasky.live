@@ -6,17 +6,6 @@
       "flight": "N70345",
       "tail": "OH-ATE",
       "freq": 131.825,
-      "level": -45.5,
-      "label": "_d",
-      "msgno": "S79A",
-      "text": "No text"
-    },
-    {
-      "time": "30.12.2026 11:30 UTC",
-      "source": "ACARS",
-      "flight": "N70345",
-      "tail": "OH-ATE",
-      "freq": 131.825,
       "level": -45.8,
       "label": "_d",
       "msgno": "S80A",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "C21A",
       "text": ".1/FLR/FR2612302214  34361606MMR1   1,IR2,MMR2,IR3,IR1,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
+    },
+    {
+      "time": "31.12.2026 03:49 UTC",
+      "source": "ACARS",
+      "flight": "MU0215",
+      "tail": "B-6543",
+      "freq": 131.725,
+      "level": -34.0,
+      "label": "11",
+      "msgno": "M01A",
+      "text": "POS\r\nCAS 256,LAT N 62.191,LON E 26.131,ALT 37996,FOB 55600,UTC 034955,PD ----.--,WD 248,WS   30,TAT - 32"
     }
   ]
 }
