@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "30.12.2026 12:20 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -34.4,
-      "label": "5V",
-      "msgno": "S59A",
-      "text": "No text"
-    },
-    {
-      "time": "30.12.2026 12:21 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -33.1,
-      "label": "Q0",
-      "msgno": "S61A",
-      "text": "No text"
-    },
-    {
-      "time": "30.12.2026 12:22 UTC",
-      "source": "ACARS",
-      "flight": "HO1660",
-      "tail": "B-226N",
-      "freq": 131.825,
-      "level": -37.0,
-      "label": "83",
-      "msgno": "M87A",
-      "text": "EBBR,ZSPD,301222, 61.83,  27.19,35001,287,  54.0, 55600, 55732, 55735"
-    },
-    {
       "time": "30.12.2026 12:23 UTC",
       "source": "ACARS",
       "flight": "HO1660",
@@ -328,6 +295,39 @@
       "level": -42.1,
       "label": "_d",
       "msgno": "S80A",
+      "text": "No text"
+    },
+    {
+      "time": "31.12.2026 15:26 UTC",
+      "source": "ACARS",
+      "flight": "MU0707",
+      "tail": "B-5902",
+      "freq": 131.725,
+      "level": -36.2,
+      "label": "11",
+      "msgno": "M13A",
+      "text": "POS\r\nCAS 253,LAT N 61.768,LON E 25.924,ALT 38002,FOB 40280,UTC 152633,PD ----.--,WD 230,WS   57,TAT - 36"
+    },
+    {
+      "time": "31.12.2026 15:27 UTC",
+      "source": "ACARS",
+      "flight": "MU0707",
+      "tail": "B-5902",
+      "freq": 131.725,
+      "level": -36.5,
+      "label": "B9",
+      "msgno": "J53A",
+      "text": "/ESSA.TI2/000ESSAA63EA"
+    },
+    {
+      "time": "31.12.2026 15:27 UTC",
+      "source": "ACARS",
+      "flight": "MU0707",
+      "tail": "B-5902",
+      "freq": 131.725,
+      "level": -37.1,
+      "label": "_d",
+      "msgno": "S81A",
       "text": "No text"
     }
   ]
