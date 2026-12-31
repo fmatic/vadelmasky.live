@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "30.12.2026 11:31 UTC",
-      "source": "ACARS",
-      "flight": "MU0229",
-      "tail": "B-6538",
-      "freq": 131.725,
-      "level": -42.9,
-      "label": "11",
-      "msgno": "M60A",
-      "text": "POS\r\nCAS 260,LAT N 61.576,LON E 25.409,ALT 37997,FOB 50840,UTC 113200,PD ----.--,WD 247,WS   28,TAT - 23"
-    },
-    {
       "time": "30.12.2026 12:13 UTC",
       "source": "ACARS",
       "flight": "HO1660",
@@ -329,6 +318,17 @@
       "label": "SA",
       "msgno": "S86A",
       "text": "0LH112946VS"
+    },
+    {
+      "time": "31.12.2026 11:32 UTC",
+      "source": "ACARS",
+      "flight": "CA3040",
+      "tail": "B-6092",
+      "freq": 131.825,
+      "level": -39.6,
+      "label": "H1",
+      "msgno": "C87A",
+      "text": ".1/WRN/WN2612311132  345800506NAV GPS 1 FAULT"
     }
   ]
 }
