@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "01.01.2027 10:16 UTC",
-      "source": "ACARS",
-      "flight": "HO1607",
-      "tail": "B-20D1",
-      "freq": 131.825,
-      "level": -40.8,
-      "label": "H1",
-      "msgno": "C17G",
-      "text": "1 01JAN27 ER I 4 PL\r\nDB RIGHT IRU SENSOR\r\nFRC 35323  \r\nFDE 34410900 I 0733 01JAN27\r\nMSG 3462021 I 0734 01JAN27 ER I 2 PL\r\nDB LEFT INTEG SURVEILLANCE SYSTEM PROC UNIT\r\nFRC 6073  \r\nMSG 3462022 I 0734 01JAN27 "
-    },
-    {
-      "time": "01.01.2027 10:16 UTC",
-      "source": "ACARS",
-      "flight": "HO1607",
-      "tail": "B-20D1",
-      "freq": 131.825,
-      "level": -40.7,
-      "label": "5V",
-      "msgno": "S79A",
-      "text": "No text"
-    },
-    {
-      "time": "01.01.2027 10:17 UTC",
-      "source": "ACARS",
-      "flight": "HO1607",
-      "tail": "B-20D1",
-      "freq": 131.825,
-      "level": -45.0,
-      "label": "Q0",
-      "msgno": "S81A",
-      "text": "No text"
-    },
-    {
       "time": "01.01.2027 10:17 UTC",
       "source": "ACARS",
       "flight": "HO1607",
@@ -329,6 +296,39 @@
       "label": "H1",
       "msgno": "C20A",
       "text": ".1/WRN/WN2701011949  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "01.01.2027 19:50 UTC",
+      "source": "ACARS",
+      "flight": "CA3160",
+      "tail": "B-6092",
+      "freq": 131.825,
+      "level": -27.4,
+      "label": "H1",
+      "msgno": "C21A",
+      "text": ".1/FLR/FR2701011949  34361606MMR1   1,IR1,MMR2,IR3,IR2,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
+    },
+    {
+      "time": "01.01.2027 19:50 UTC",
+      "source": "ACARS",
+      "flight": "CA3160",
+      "tail": "B-6092",
+      "freq": 131.825,
+      "level": -29.5,
+      "label": "10",
+      "msgno": "M77A",
+      "text": "POS011950,N 61.863,E 27.443,0336,496750,,,35005,120360"
+    },
+    {
+      "time": "01.01.2027 19:54 UTC",
+      "source": "ACARS",
+      "flight": "CA3160",
+      "tail": "B-6092",
+      "freq": 131.825,
+      "level": -37.8,
+      "label": "SA",
+      "msgno": "S13A",
+      "text": "0LH195443VS"
     }
   ]
 }
