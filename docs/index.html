@@ -237,12 +237,12 @@ footer {
 
 <div class="cards">
     <div class="card">
-        <div class="value">20</div>
+        <div class="value">21</div>
         <div class="label">Unique aircraft today</div>
     </div>
 
     <div class="card">
-        <div class="value">1</div>
+        <div class="value">2</div>
         <div class="label">Aircraft currently visible</div>
     </div>
 
@@ -262,7 +262,7 @@ footer {
     </div>
 
     <div class="card">
-        <div class="value">01.01.2027 08:49 UTC</div>
+        <div class="value">01.01.2027 08:54 UTC</div>
         <div class="label">Last update</div>
     </div>
 </div>
@@ -277,20 +277,44 @@ footer {
                     <div class="flight">FIN7WD</div>
                     <div class="meta">ICAO 4601F4 · REG OH-ATG · TYPE AT75</div>
                 </div>
-                <div class="alt-badge mid">15025 ft</div>
+                <div class="alt-badge mid">15000 ft</div>
             </div>
 
             <div class="aircraft-body">
                 <div class="aircraft-silhouette">✈</div>
                 <div class="aircraft-data">
-                    <div><span>Speed</span><b>261.2 kt</b></div>
-                    <div><span>Track</span><b>198.3°</b></div>
-                    <div><span>Position</span><b>61.6359, 25.7245</b></div>
-                    <div><span>Last seen</span><b>01.01.2027 08:49 UTC</b></div>
+                    <div><span>Speed</span><b>263.3 kt</b></div>
+                    <div><span>Track</span><b>200.91°</b></div>
+                    <div><span>Position</span><b>61.5360, 25.6535</b></div>
+                    <div><span>Last seen</span><b>01.01.2027 08:54 UTC</b></div>
                 </div>
             </div>
 
             <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/OH-ATG" target="_blank" rel="noopener">
+                Search aircraft photo
+            </a>
+        </article>
+        
+        <article class="aircraft-card">
+            <div class="aircraft-top">
+                <div>
+                    <div class="flight">NSZ3DZ</div>
+                    <div class="meta">ICAO 4ACA87 · REG SE-RTG · TYPE B38M</div>
+                </div>
+                <div class="alt-badge high">36325 ft</div>
+            </div>
+
+            <div class="aircraft-body">
+                <div class="aircraft-silhouette">✈</div>
+                <div class="aircraft-data">
+                    <div><span>Speed</span><b>396.0 kt</b></div>
+                    <div><span>Track</span><b>182.29°</b></div>
+                    <div><span>Position</span><b>No position</b></div>
+                    <div><span>Last seen</span><b>01.01.2027 08:54 UTC</b></div>
+                </div>
+            </div>
+
+            <a class="photo-link" href="https://www.jetphotos.com/photo/keyword/SE-RTG" target="_blank" rel="noopener">
                 Search aircraft photo
             </a>
         </article>
@@ -979,7 +1003,7 @@ footer {
 
 <script type="module">
 import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.6.0/dist/maplibre-gl.mjs';
-const aircraft = [{"hex": "4601F4", "flight": "FIN7WD", "lat": 61.635908, "lon": 25.724487, "alt": 15025, "speed": 261.2, "last_seen": "01.01.2027 08:49 UTC"}, {"hex": "461FA3", "flight": "FIN5ZR", "lat": 61.159492, "lon": 25.274251, "alt": 18825, "speed": 383.0, "last_seen": "01.01.2027 08:48 UTC"}];
+const aircraft = [{"hex": "4601F4", "flight": "FIN7WD", "lat": 61.53596, "lon": 25.653483, "alt": 15000, "speed": 263.3, "last_seen": "01.01.2027 08:54 UTC"}, {"hex": "461FA3", "flight": "FIN5ZR", "lat": 61.159492, "lon": 25.274251, "alt": 18825, "speed": 383.0, "last_seen": "01.01.2027 08:48 UTC"}];
 
 const map = new maplibregl.Map({
     container: 'map',
