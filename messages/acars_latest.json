@@ -6,17 +6,6 @@
       "flight": "HO1607",
       "tail": "B-20D1",
       "freq": 131.825,
-      "level": -42.2,
-      "label": "H1",
-      "msgno": "C17D",
-      "text": " 3420111 I 0911 01JAN27 ER I 4 PL\r\nDB LEFT IRU SENSOR\r\nFRC 35322  \r\nFDE 34210800 I 0914 01JAN27\r\nMSG 3420114 I 0914 01JAN27 ER I 1 PL\r\nDB RIGHT AHRU SENSOR\r\nFRC 35322  \r\nMSG 3420123 I 0914 01JAN27 ER I 1 PL"
-    },
-    {
-      "time": "01.01.2027 10:16 UTC",
-      "source": "ACARS",
-      "flight": "HO1607",
-      "tail": "B-20D1",
-      "freq": 131.825,
       "level": -40.8,
       "label": "H1",
       "msgno": "C17E",
@@ -329,6 +318,17 @@
       "label": "H1",
       "msgno": "C91A",
       "text": ".1/WRN/WN2701011830  345801006NAV GPS 2 FAULT"
+    },
+    {
+      "time": "01.01.2027 19:43 UTC",
+      "source": "ACARS",
+      "flight": "CA3160",
+      "tail": "B-6092",
+      "freq": 131.825,
+      "level": -40.1,
+      "label": "SA",
+      "msgno": "S10A",
+      "text": "0LH194331VS"
     }
   ]
 }
