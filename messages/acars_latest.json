@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "31.12.2026 18:30 UTC",
-      "source": "ACARS",
-      "flight": "CA3144",
-      "tail": "B-6117",
-      "freq": 131.825,
-      "level": -39.1,
-      "label": "H1",
-      "msgno": "C17A",
-      "text": ".1/WRN/WN2612311830  345800506NAV GPS 1 FAULT"
-    },
-    {
-      "time": "31.12.2026 19:02 UTC",
-      "source": "ACARS",
-      "flight": "N70520",
-      "tail": "OH-ATO",
-      "freq": 131.825,
-      "level": -44.4,
-      "label": "_d",
-      "msgno": "S39A",
-      "text": "No text"
-    },
-    {
-      "time": "31.12.2026 21:13 UTC",
-      "source": "ACARS",
-      "flight": "CA3056",
-      "tail": "B-6113",
-      "freq": 131.725,
-      "level": -35.9,
-      "label": "H1",
-      "msgno": "C55A",
-      "text": ".1/WRN/WN2612312113  345800506NAV GPS 1 FAULT"
-    },
-    {
       "time": "31.12.2026 21:13 UTC",
       "source": "ACARS",
       "flight": "CA3056",
@@ -326,6 +293,39 @@
       "tail": "RA73315",
       "freq": 131.725,
       "level": -44.4,
+      "label": "B9",
+      "msgno": "M02A",
+      "text": "/ULLI.TI2/040ULLIA8FC4"
+    },
+    {
+      "time": "01.01.2027 08:00 UTC",
+      "source": "ACARS",
+      "flight": "N40256",
+      "tail": "RA73315",
+      "freq": 131.725,
+      "level": -45.0,
+      "label": "B9",
+      "msgno": "M02A",
+      "text": "/ULLI.TI2/040ULLIA8FC4"
+    },
+    {
+      "time": "01.01.2027 08:01 UTC",
+      "source": "ACARS",
+      "flight": "N40283",
+      "tail": "RA73315",
+      "freq": 131.725,
+      "level": -45.9,
+      "label": "Q0",
+      "msgno": "S92A",
+      "text": "No text"
+    },
+    {
+      "time": "01.01.2027 08:02 UTC",
+      "source": "ACARS",
+      "flight": "N40256",
+      "tail": "RA73315",
+      "freq": 131.725,
+      "level": -45.7,
       "label": "B9",
       "msgno": "M02A",
       "text": "/ULLI.TI2/040ULLIA8FC4"
