@@ -1,39 +1,6 @@
 {
   "messages": [
     {
-      "time": "01.01.2027 11:31 UTC",
-      "source": "ACARS",
-      "flight": "MU0229",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -29.5,
-      "label": "_d",
-      "msgno": "S97A",
-      "text": "No text"
-    },
-    {
-      "time": "01.01.2027 11:32 UTC",
-      "source": "ACARS",
-      "flight": "MU0229",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -30.2,
-      "label": "_d",
-      "msgno": "S98A",
-      "text": "No text"
-    },
-    {
-      "time": "01.01.2027 11:32 UTC",
-      "source": "ACARS",
-      "flight": "MU0229",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -30.6,
-      "label": "11",
-      "msgno": "M78A",
-      "text": "POS\r\nCAS 270,LAT N 61.661,LON E 25.685,ALT 36002,FOB 49120,UTC 113233,PD ----.--,WD 197,WS   58,TAT - 33"
-    },
-    {
       "time": "01.01.2027 14:42 UTC",
       "source": "ACARS",
       "flight": "FV6313",
@@ -329,6 +296,39 @@
       "label": "Q0",
       "msgno": "S72A",
       "text": "No text"
+    },
+    {
+      "time": "02.01.2027 14:58 UTC",
+      "source": "ACARS",
+      "flight": "CA3120",
+      "tail": "B-6115",
+      "freq": 131.825,
+      "level": -31.5,
+      "label": "10",
+      "msgno": "M79A",
+      "text": "POS311458,N 61.790,E 27.125,2233,517125,,,35005,114040"
+    },
+    {
+      "time": "02.01.2027 14:59 UTC",
+      "source": "ACARS",
+      "flight": "CA3120",
+      "tail": "B-6115",
+      "freq": 131.825,
+      "level": -34.7,
+      "label": "H1",
+      "msgno": "C31A",
+      "text": ".1/WRN/WN2701021459  345800506NAV GPS 1 FAULT"
+    },
+    {
+      "time": "02.01.2027 14:59 UTC",
+      "source": "ACARS",
+      "flight": "CA3120",
+      "tail": "B-6115",
+      "freq": 131.825,
+      "level": -31.0,
+      "label": "H1",
+      "msgno": "C32A",
+      "text": ".1/WRN/WN2701021459  345801006NAV GPS 2 FAULT"
     }
   ]
 }
