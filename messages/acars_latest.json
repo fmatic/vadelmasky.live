@@ -1,72 +1,6 @@
 {
   "messages": [
     {
-      "time": "01.01.2027 18:30 UTC",
-      "source": "ACARS",
-      "flight": "MU0230",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -44.4,
-      "label": "H1",
-      "msgno": "C91A",
-      "text": ".1/WRN/WN2701011830  345801006NAV GPS 2 FAULT"
-    },
-    {
-      "time": "01.01.2027 19:43 UTC",
-      "source": "ACARS",
-      "flight": "CA3160",
-      "tail": "B-6092",
-      "freq": 131.825,
-      "level": -40.1,
-      "label": "SA",
-      "msgno": "S10A",
-      "text": "0LH194331VS"
-    },
-    {
-      "time": "01.01.2027 19:49 UTC",
-      "source": "ACARS",
-      "flight": "CA3160",
-      "tail": "B-6092",
-      "freq": 131.725,
-      "level": -45.8,
-      "label": "H1",
-      "msgno": "C20A",
-      "text": ".1/WRN/WN2701011949  345801006NAV GPS 2 FAULT"
-    },
-    {
-      "time": "01.01.2027 19:49 UTC",
-      "source": "ACARS",
-      "flight": "CA3160",
-      "tail": "B-6092",
-      "freq": 131.825,
-      "level": -27.8,
-      "label": "H1",
-      "msgno": "C20A",
-      "text": ".1/WRN/WN2701011949  345801006NAV GPS 2 FAULT"
-    },
-    {
-      "time": "01.01.2027 19:50 UTC",
-      "source": "ACARS",
-      "flight": "CA3160",
-      "tail": "B-6092",
-      "freq": 131.825,
-      "level": -27.4,
-      "label": "H1",
-      "msgno": "C21A",
-      "text": ".1/FLR/FR2701011949  34361606MMR1   1,IR1,MMR2,IR3,IR2,,,GPS ANTENNA1(43RT1)/    COAX CABLE/MMR1(40RT1),HARD"
-    },
-    {
-      "time": "01.01.2027 19:50 UTC",
-      "source": "ACARS",
-      "flight": "CA3160",
-      "tail": "B-6092",
-      "freq": 131.825,
-      "level": -29.5,
-      "label": "10",
-      "msgno": "M77A",
-      "text": "POS011950,N 61.863,E 27.443,0336,496750,,,35005,120360"
-    },
-    {
       "time": "01.01.2027 19:54 UTC",
       "source": "ACARS",
       "flight": "CA3160",
@@ -329,6 +263,72 @@
       "label": "QR",
       "msgno": "M56A",
       "text": "URMMURMM1902"
+    },
+    {
+      "time": "02.01.2027 15:55 UTC",
+      "source": "ACARS",
+      "flight": "N70370",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -29.3,
+      "label": "Q0",
+      "msgno": "S43A",
+      "text": "No text"
+    },
+    {
+      "time": "02.01.2027 15:55 UTC",
+      "source": "ACARS",
+      "flight": "N70370",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -27.9,
+      "label": "SA",
+      "msgno": "S44A",
+      "text": "0EV155518V"
+    },
+    {
+      "time": "02.01.2027 15:55 UTC",
+      "source": "ACARS",
+      "flight": "N70370",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -34.0,
+      "label": "B9",
+      "msgno": "L08A",
+      "text": "/EFHK.TI2/024EFHKAFE13"
+    },
+    {
+      "time": "02.01.2027 15:55 UTC",
+      "source": "ACARS",
+      "flight": "N70370",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -30.7,
+      "label": "_d",
+      "msgno": "S45A",
+      "text": "No text"
+    },
+    {
+      "time": "02.01.2027 15:55 UTC",
+      "source": "ACARS",
+      "flight": "N70370",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -31.9,
+      "label": "_d",
+      "msgno": "S46A",
+      "text": "No text"
+    },
+    {
+      "time": "02.01.2027 15:59 UTC",
+      "source": "ACARS",
+      "flight": "N70370",
+      "tail": "OH-ATH",
+      "freq": 131.825,
+      "level": -32.4,
+      "label": "5V",
+      "msgno": "S47A",
+      "text": "No text"
     }
   ]
 }
