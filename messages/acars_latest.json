@@ -1,50 +1,6 @@
 {
   "messages": [
     {
-      "time": "01.01.2027 11:21 UTC",
-      "source": "ACARS",
-      "flight": "N40256",
-      "tail": "RA73315",
-      "freq": 131.725,
-      "level": -44.9,
-      "label": "B9",
-      "msgno": "M02A",
-      "text": "/ULLI.TI2/040ULLIA8FC4"
-    },
-    {
-      "time": "01.01.2027 11:23 UTC",
-      "source": "ACARS",
-      "flight": "N40284",
-      "tail": "RA73315",
-      "freq": 131.725,
-      "level": -46.3,
-      "label": "Q0",
-      "msgno": "S49A",
-      "text": "No text"
-    },
-    {
-      "time": "01.01.2027 11:24 UTC",
-      "source": "ACARS",
-      "flight": "N40256",
-      "tail": "RA73315",
-      "freq": 131.725,
-      "level": -45.9,
-      "label": "B9",
-      "msgno": "M02A",
-      "text": "/ULLI.TI2/040ULLIA8FC4"
-    },
-    {
-      "time": "01.01.2027 11:24 UTC",
-      "source": "ACARS",
-      "flight": "MU0229",
-      "tail": "B-6543",
-      "freq": 131.725,
-      "level": -42.0,
-      "label": "11",
-      "msgno": "M76A",
-      "text": "POS\r\nCAS 268,LAT N 62.140,LON E 27.324,ALT 36007,FOB 50800,UTC 112432,PD ----.--,WD 204,WS   61,TAT - 35"
-    },
-    {
       "time": "01.01.2027 11:24 UTC",
       "source": "ACARS",
       "flight": "N40256",
@@ -329,6 +285,50 @@
       "label": "16",
       "msgno": "M78A",
       "text": "POSA1N62086E 25700,AGAMO  ,062032,340,DETNA  ,075337,-57, 38, 279,819"
+    },
+    {
+      "time": "02.01.2027 07:21 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-227G",
+      "freq": 131.825,
+      "level": -35.0,
+      "label": "16",
+      "msgno": "M88A",
+      "text": "POSA1N61763E 27101,AGAMO  ,070127,340,SALLO  ,084143,-56, 45, 277,837"
+    },
+    {
+      "time": "02.01.2027 07:21 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-227G",
+      "freq": 131.825,
+      "level": -33.2,
+      "label": "Q0",
+      "msgno": "S22A",
+      "text": "No text"
+    },
+    {
+      "time": "02.01.2027 07:24 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-227G",
+      "freq": 131.825,
+      "level": -34.8,
+      "label": "H1",
+      "msgno": "O60A",
+      "text": "SS0340F_538\r\nB-227G  CKK215ZSPDEDDF020127072447ER\r\n29034006830-2737667843168BSM79967A21\r\n4726101332 2601020127 072436\r\n  0 000  0  000)\r\n  0 000  0  000)\r\n10110111111111111\r\n  34004\r\n      ) 0 02N    )16.)\r"
+    },
+    {
+      "time": "02.01.2027 07:24 UTC",
+      "source": "ACARS",
+      "flight": "CK0215",
+      "tail": "B-227G",
+      "freq": 131.825,
+      "level": -34.7,
+      "label": "H1",
+      "msgno": "O60B",
+      "text": "SS0340F_538\r\nB-227G  CKK215ZSPDEDDF020127072447ER\r\n29034006830-2737667843168BSM79967A21\r\n4726101332 2601020127 072436\r\n  0 000  0  000)\r\n  0 000  0  000)\r\n10110111111111111\r\n  34004\r\n      ) 0 02N    )16.)\r\n      ) 0 02N    )16.)\r\n020127072447\r\n111111111111\r\n111111111111"
     }
   ]
 }
