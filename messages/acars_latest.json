@@ -1,17 +1,6 @@
 {
   "messages": [
     {
-      "time": "01.01.2027 10:25 UTC",
-      "source": "ACARS",
-      "flight": "HO1607",
-      "tail": "B-20D1",
-      "freq": 131.825,
-      "level": -46.8,
-      "label": "5V",
-      "msgno": "S01A",
-      "text": "No text"
-    },
-    {
       "time": "01.01.2027 11:21 UTC",
       "source": "ACARS",
       "flight": "N40256",
@@ -329,6 +318,17 @@
       "label": "5V",
       "msgno": "S15A",
       "text": "No text"
+    },
+    {
+      "time": "02.01.2027 06:43 UTC",
+      "source": "ACARS",
+      "flight": "CK0609",
+      "tail": "B-222N",
+      "freq": 131.825,
+      "level": -30.2,
+      "label": "16",
+      "msgno": "M78A",
+      "text": "POSA1N62086E 25700,AGAMO  ,062032,340,DETNA  ,075337,-57, 38, 279,819"
     }
   ]
 }
